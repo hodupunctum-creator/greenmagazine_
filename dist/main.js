@@ -21,7 +21,7 @@ const stories = [
   },
   {
     group: 'meet', category: 'AI 이삭이', title: '이삭이가 콕 집은 2월 영농 이슈',
-    lead: '이달의 영농 키워드', image: 'bee-poster.webp', alt: '벌집 위의 꿀벌들',
+    lead: '이달의 영농 키워드', image: 'bee-poster.webp?v=2', alt: '들판에서 벌통을 살피는 양봉 작업자',
     body: '계절이 바뀌기 시작하는 2월, 농가에서 살펴볼 영농 이슈를 소개합니다.'
   },
   {
