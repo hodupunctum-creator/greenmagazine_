@@ -1,17 +1,17 @@
 const stories = [
   {
-    group: 'feel', navigation: 'next', category: '기술 직감', title: '꿀벌 해충을 찾는 AI, 비전(BeeSion)',
-    lead: '국립농업과학원 김수배 연구사', image: 'beesion.webp', alt: 'BeeSion 장비',
+    group: 'feel', navigation: 'next', href: 'articles/beesion.html', category: '기술 직감', title: '꿀벌 해충을 찾는 AI, 비전(BeeSion)',
+    lead: '국립농업과학원 김수배 연구사', image: '../articles/media/researcher.png', alt: '비전 장치와 김수배 농업연구사',
     body: '벌통을 살피는 새로운 도구는 어떻게 만들어졌을까요? 꿀벌에게 피해를 주는 응애를 AI로 찾아내는 기술, 비전(BeeSion)을 개발한 김수배 연구사를 만납니다.'
   },
   {
-    group: 'feel', navigation: 'next', layout: 'feel-photo', category: '농가 체감', title: '꿀벌 건강검진, 비전으로 30초면 끝!',
-    lead: 'BeeSion 실증 양봉농가 이종윤 대표', image: 'field-team.webp', alt: '양봉 장비를 착용하고 벌통을 살피는 작업자들',
+    group: 'feel', navigation: 'next', layout: 'feel-photo', href: 'articles/farm.html', category: '농가 체감', title: '꿀벌 건강검진, 비전으로 30초면 끝!',
+    lead: 'BeeSion 실증 양봉농가 이종윤 대표', image: '../articles/media/beekeeper.png', alt: '비전을 사용하는 이종윤 대표',
     body: '양봉 현장에서 새로운 기술을 쓰면 무엇이 달라질까요? BeeSion 실증에 참여한 이종윤 대표의 이야기를 통해 꿀벌을 돌보는 하루를 들여다봅니다.'
   },
   {
-    group: 'feel', navigation: 'next', category: '식탁 실감', title: '딸기 한 팩이 식탁에 오르기까지',
-    lead: '꽃가루받이에서 시작해 식탁으로 이어지는 이야기', image: 'strawberry.webp', alt: '딸기',
+    group: 'feel', navigation: 'next', href: 'articles/table.html', category: '식탁 실감', title: '딸기 한 팩이 식탁에 오르기까지',
+    lead: '꽃가루받이에서 시작해 식탁으로 이어지는 이야기', image: '../articles/media/strawberry-art.png', alt: '꿀벌과 딸기꽃 일러스트',
     body: '달콤한 딸기가 열리기까지 농가와 꿀벌은 각각 어떤 일을 할까요? 딸기꽃의 꽃가루받이부터 수확까지, 제철 딸기 한 팩이 식탁에 오르는 길을 따라갑니다.'
   },
   {
@@ -69,8 +69,8 @@ const stories = [
     body: '물고기 양식과 작물 재배를 연결하는 아쿠아포닉스. 이 방식으로 농사를 짓는 서유채농장 홍민정 대표의 귀농 이야기를 소개합니다.'
   },
   {
-    group: 'live', navigation: 'life', id: 'strawberry-price', category: '그린 팩트체크', title: '딸기 한 팩이 금값? 딸기값 폭등의 진실',
-    lead: '소비자가 궁금한 딸기값 이야기', image: 'strawberry.webp', alt: '딸기 열매',
+    group: 'live', navigation: 'life', id: 'strawberry-price', href: 'articles/fact-check.html', category: '그린 팩트체크', title: '올봄 농산물 값 폭등할까?',
+    lead: '날씨 피해와 농산물 가격 사이', image: '../articles/media/fact-illustration.png', alt: '농산물 가격을 살펴보는 소비자 일러스트',
     body: '딸기값은 왜 달라질까요? 출하 시기와 생산 여건에 따라 가격이 움직이는 배경을 짚어봅니다.'
   }
 ];
@@ -264,9 +264,9 @@ function createStoryCard(story) {
   }
   const copy = element('div', 'card-copy');
   const title = element('h3');
-  const button = element('button', 'card-link', story.layout === 'feel-banner' ? story.category : story.title);
-  button.type = 'button';
-  button.addEventListener('click', () => openArticle(story));
+  const button = element(story.href ? 'a' : 'button', 'card-link', story.layout === 'feel-banner' ? story.category : story.title);
+  if (story.href) button.href = story.href;
+  else { button.type = 'button'; button.addEventListener('click', () => openArticle(story)); }
   title.append(button);
   if (story.category !== story.title && story.layout !== 'feel-banner') copy.append(element('p', 'card-tag', story.category));
   copy.append(title);
