@@ -1,7 +1,7 @@
 @font-face {
-  font-family: Paperlogy;
-  src: url('fonts/Paperlogy-8ExtraBold.woff2') format('woff2');
-  font-weight: 800;
+  font-family: 'Pretendard Variable';
+  src: url('fonts/PretendardVariable.woff2') format('woff2');
+  font-weight: 45 920;
   font-display: swap;
 }
 :root {
@@ -16,7 +16,7 @@
   --blue: #2345e5;
   --page: 73rem;
   --gutter: clamp(.95rem, 3.25vw, 2.75rem);
-  font-family: system-ui, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  font-family: 'Pretendard Variable', system-ui, 'Malgun Gothic', sans-serif;
   color: var(--ink);
   background: var(--paper);
 }
@@ -82,7 +82,7 @@ img { display: block; width: 100%; }
 .hero-copy p { margin: 0; letter-spacing: .01em; }
 .hero-copy .hero-subtitle { font-size: clamp(.875rem, 1.6vw, 1.1rem); font-weight: 650; }
 .hero-copy .hero-issue { font-size: .875rem; font-weight: 550; }
-.hero h1 { font-family: Paperlogy, system-ui, sans-serif; font-size: clamp(2.5rem, 6.1vw, 4.85rem); font-weight: 800; line-height: 1.04; letter-spacing: -.055em; margin: .22em 0 .32em; }
+.hero h1 { font-family: inherit; font-size: clamp(2.5rem, 6.1vw, 4.85rem); font-weight: 800; line-height: 1.04; letter-spacing: -.055em; margin: .22em 0 .32em; }
 .hero h1 em { color: inherit; font-style: normal; }
 @supports (-webkit-text-stroke: 1px white) {
   .hero h1 em { color: transparent; -webkit-text-stroke: .021em white; }
@@ -157,11 +157,18 @@ img { display: block; width: 100%; }
 .enjoy-spread .card--enjoy-brief h3 { font-size: clamp(.95rem, 1.46vw, 1.16rem); }
 .enjoy-spread .card--pending { justify-content: center; min-height: 5.6rem; }
 .enjoy-spread .card--pending .card-lead { color: var(--ink); opacity: .75; }
-.enjoy-banner { margin: clamp(.95rem, 2.15vw, 1.8rem) calc(-1 * var(--panel-inset)) 0; background: #eae9e5; }
-.card--enjoy-banner { width: max-content; max-width: calc(100% - 1.8rem); display: grid; grid-template-columns: clamp(8rem, 23vw, 17rem) minmax(0, max-content); align-items: center; gap: clamp(.6rem, 3vw, 2rem); margin-inline: auto; padding: clamp(.55rem, 1.1vw, .9rem) 0; color: #203326; }
-.card--enjoy-banner .image-wrap { aspect-ratio: 4 / 3; border-radius: .25rem; }
-.card--enjoy-banner .card-copy { padding-inline: 0; }
-.card--enjoy-banner .card-tag { color: #236039; }
+.enjoy-banner { margin: clamp(.95rem, 2.15vw, 1.8rem) calc(-1 * var(--panel-inset)) 0; background: #eae9e7; }
+.card--enjoy-banner { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.5fr); align-items: center; gap: clamp(2rem, 5vw, 5rem); padding: clamp(2rem, 4vw, 3.4rem) clamp(1.5rem, 5vw, 4rem); color: #171d27; overflow: visible; }
+.card--enjoy-banner .image-wrap { aspect-ratio: 4 / 3; background: #fce8ed; border-radius: .6rem; }
+.card--enjoy-banner .image-wrap img { object-fit: contain; }
+.card--enjoy-banner .card-copy { padding: 0; }
+.card--enjoy-banner .card-tag { display: inline-block; margin-bottom: 1rem; padding: .42rem .85rem; border-radius: 2rem; background: #182e50; color: #fff; font-size: .875rem; font-weight: 700; }
+.card--enjoy-banner h3 { font-size: clamp(1.75rem, 3.6vw, 3rem); line-height: 1.2; font-weight: 750; letter-spacing: -.04em; }
+.card--enjoy-banner:hover h3 { text-decoration: none; }
+.berry-tags { margin: 1.5rem 0 1.2rem; font-size: .95rem; line-height: 1.65; word-break: keep-all; }
+.berry-cta { display: inline-flex; align-items: center; min-height: 2.8rem; padding: .7rem 1.2rem; border-radius: .2rem; background: #171d27; color: #fff; font-size: 1rem; font-weight: 700; }
+.berry-cta:hover { background: #30415b; }
+@media (max-width: 40rem) { .card--enjoy-banner { grid-template-columns: 1fr; gap: 1.5rem; padding: 1.6rem; } .card--enjoy-banner .image-wrap { width: min(100%, 22rem); margin-inline: auto; } .card--enjoy-banner .card-copy { text-align: center; } .berry-tags { margin-top: 1rem; } }
 
 .live-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.65rem, 1.55vw, 1.35rem); }
 .live-gallery .image-wrap { aspect-ratio: .9; }
