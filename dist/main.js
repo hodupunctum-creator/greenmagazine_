@@ -54,7 +54,7 @@ const stories = [
     body: '경기장에 가는 길에 만날 수 있는 지역의 맛을 소개합니다. 야구 관람과 함께 즐길 로컬푸드를 만나 보세요.'
   },
   {
-    group: 'enjoy', navigation: 'life', id: 'strawberry', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
+    group: 'enjoy', navigation: 'life', id: 'strawberry', href: 'https://hodupunctum-creator.github.io/greenmagazine/', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
     lead: '설향부터 금실까지, 여섯 가지 딸기', image: 'strawberry.webp', alt: '신선한 딸기',
     body: '설향, 킹스베리, 아리향, 비타베리, 죽향, 금실. 비슷해 보이는 딸기도 품종마다 생김새와 향, 식감이 다릅니다.'
   },
@@ -133,7 +133,13 @@ for (const menu of menus) {
   for (const story of stories) {
     if (story.navigation !== menu.dataset.category) continue;
     const item = element('li');
-    const link = element('button', '', story.category);
+    const link = element(story.href ? 'a' : 'button', '', story.category);
+    if (story.href) {
+      link.href = story.href;
+      item.append(link);
+      panel.append(item);
+      continue;
+    }
     link.type = 'button';
     link.addEventListener('click', () => {
       menu.open = false;
@@ -271,6 +277,7 @@ function createStoryCard(story) {
 
 for (const story of stories) {
   if (story.id) {
+    if (story.href) continue;
     document.querySelector(`[data-story="${story.id}"]`).addEventListener('click', () => openArticle(story));
     continue;
   }
