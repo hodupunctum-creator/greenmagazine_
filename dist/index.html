@@ -7,34 +7,49 @@
   <meta name="theme-color" content="#163a2a">
   <title>그린매거진 | 2027년 2월호</title>
   <link rel="preload" href="fonts/Paperlogy-8ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=5">
-  <script src="main.js?v=5" defer></script>
+  <link rel="stylesheet" href="style.css?v=6">
+  <script src="main.js?v=6" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">본문 바로가기</a>
   <header class="masthead" id="top">
     <div class="masthead-inner">
-      <a class="brand" href="#top" aria-label="그린매거진 홈"><span class="brand-mark" aria-hidden="true">g</span>그린매거진</a>
+      <a class="brand" href="#top" aria-label="그린매거진 홈, 2027년 2월호">
+        <img src="media/greenmagazine-wordmark.png" width="188" height="42" alt="그린매거진">
+        <span class="brand-issue" lang="en">February 2027</span>
+      </a>
       <nav aria-label="섹션 메뉴">
-        <details class="menu" data-section="feel">
-          <summary>Feel the Green</summary>
-          <ul class="menu-panel"><li><a class="section-link" href="#feel">섹션 전체 보기</a></li></ul>
+        <details class="menu" data-category="next">
+          <summary>그린 Next</summary>
+          <ul class="menu-panel"><li><a class="section-link" href="#feel">Feel the Green으로 이동</a></li></ul>
         </details>
-        <details class="menu" data-section="meet">
-          <summary>Meet the Green</summary>
-          <ul class="menu-panel"><li><a class="section-link" href="#meet">섹션 전체 보기</a></li></ul>
+        <details class="menu" data-category="special">
+          <summary>그린 Special</summary>
+          <ul class="menu-panel"><li><a class="section-link" href="#feature-card">전지적 농업기술 시점 배너로 이동</a></li></ul>
         </details>
-        <details class="menu" data-section="enjoy">
-          <summary>Enjoy the Green</summary>
-          <ul class="menu-panel"><li><a class="section-link" href="#enjoy">섹션 전체 보기</a></li></ul>
+        <details class="menu" data-category="people">
+          <summary>그린 People</summary>
+          <ul class="menu-panel"><li><a class="section-link" href="#live">Live the Green으로 이동</a></li></ul>
         </details>
-        <details class="menu" data-section="live">
-          <summary>Live the Green</summary>
-          <ul class="menu-panel"><li><a class="section-link" href="#live">섹션 전체 보기</a></li></ul>
+        <details class="menu" data-category="life">
+          <summary>그린 Life</summary>
+          <ul class="menu-panel"><li><a class="section-link" href="#live">Live the Green으로 이동</a></li></ul>
+        </details>
+        <details class="menu" data-category="culture">
+          <summary>그린 Culture</summary>
+          <ul class="menu-panel"><li><a class="section-link" href="#enjoy">Enjoy the Green으로 이동</a></li><li><a class="section-link" href="#meet">Meet the Green으로 이동</a></li></ul>
         </details>
       </nav>
       <div class="reading-tools" aria-label="읽기 도구">
-        <button type="button" id="listen-toggle" aria-pressed="false">음성으로 듣기</button>
+        <div class="audio-tool" aria-label="음성으로 듣기">
+          <span class="audio-label">음성으로 듣기</span>
+          <audio id="issue-audio" preload="auto" data-src="media/issue-intro.mp3"></audio>
+          <div class="audio-player" role="group" aria-label="2월호 소개 음성 재생기">
+            <button type="button" id="listen-toggle" aria-label="2월호 소개 음성 재생" disabled><span id="audio-icon" class="media-glyph" data-state="play" aria-hidden="true"></span></button>
+            <span id="audio-time" class="audio-time">0:00</span>
+            <input id="audio-seek" class="audio-seek" type="range" min="0" max="1" value="0" step="0.1" aria-label="음성 재생 위치" disabled>
+          </div>
+        </div>
         <a href="https://rda.go.kr/board/board.do?mode=list&amp;prgId=syb_webzineEntry">지난호 보기</a>
         <button type="button" id="text-toggle" aria-pressed="false">큰글씨</button>
         <button type="button" id="theme-toggle" aria-pressed="false">다크모드</button>
@@ -51,7 +66,7 @@
         <h1 id="hero-title">Feel the <em>Green.</em></h1>
         <p class="hero-issue">그린매거진 2027년 2월호</p>
       </div>
-      <button class="hero-control" type="button" id="video-toggle" aria-label="메인 영상 재생"><span id="video-icon" aria-hidden="true">▶</span></button>
+      <button class="hero-control" type="button" id="video-toggle" aria-label="메인 영상 재생"><span id="video-icon" class="media-glyph" data-state="play" aria-hidden="true"></span></button>
     </section>
 
     <section class="keywords" aria-label="2월호 키워드">
@@ -59,7 +74,7 @@
         <div class="ticker-row"><div class="ticker-track" data-tag-row="0"></div></div>
         <div class="ticker-row"><div class="ticker-track reverse" data-tag-row="1"></div></div>
       </div>
-      <button class="ticker-control" type="button" id="ticker-toggle" aria-label="해시태그 움직임 일시정지"><span id="ticker-icon" aria-hidden="true">Ⅱ</span></button>
+      <button class="ticker-control" type="button" id="ticker-toggle" aria-label="해시태그 움직임 일시정지"><span id="ticker-icon" class="media-glyph" data-state="pause" aria-hidden="true"></span></button>
     </section>
 
     <section class="section feel" id="feel" aria-labelledby="feel-title">
@@ -146,13 +161,15 @@
 
   <footer class="footer">
     <div class="container footer-artwork">
-      <img src="media/rda-footer.png" width="1584" height="317" alt="농촌진흥청. 상담 시간 평일 오전 9시부터 오후 6시까지, 점심시간 낮 12시부터 오후 1시까지. (우)54875 전주시 덕진구 농생명로 300. Copyright 2020 Rural Development Administration.">
-      <a class="footer-hotspot footer-blog" href="https://blog.naver.com/rda2448" aria-label="농촌진흥청 공식 블로그 농다락"></a>
-      <a class="footer-hotspot footer-instagram" href="https://www.instagram.com/greenmagazine_rda/" aria-label="그린매거진 인스타그램"></a>
-      <a class="footer-hotspot footer-main-phone" href="tel:0632381000" aria-label="농촌진흥청 농업기술 상담 063-238-1000"></a>
-      <a class="footer-hotspot footer-help-phone" href="tel:15448572" aria-label="전국 농업기술 상담 1544-8572"></a>
-      <a class="footer-hotspot footer-rda" href="https://www.rda.go.kr/" aria-label="농촌진흥청 홈페이지"></a>
-      <a class="footer-hotspot footer-subscribe" href="https://www.rda.go.kr/event/mailling/index.jsp" aria-label="그린매거진 구독 신청"></a>
+      <div class="footer-print">
+        <img src="media/rda-footer.png" width="1584" height="317" alt="농촌진흥청. 상담 시간 평일 오전 9시부터 오후 6시까지, 점심시간 낮 12시부터 오후 1시까지. (우)54875 전주시 덕진구 농생명로 300. Copyright 2020 Rural Development Administration.">
+        <a class="footer-hotspot footer-blog" href="https://blog.naver.com/rda2448" aria-label="농촌진흥청 공식 블로그 농다락"></a>
+        <a class="footer-hotspot footer-instagram" href="https://www.instagram.com/greenmagazine_rda/" aria-label="그린매거진 인스타그램"></a>
+        <a class="footer-hotspot footer-main-phone" href="tel:0632381000" aria-label="농촌진흥청 농업기술 상담 063-238-1000"></a>
+        <a class="footer-hotspot footer-help-phone" href="tel:15448572" aria-label="전국 농업기술 상담 1544-8572"></a>
+        <a class="footer-hotspot footer-rda" href="https://www.rda.go.kr/" aria-label="농촌진흥청 홈페이지"></a>
+      </div>
+      <a class="footer-subscribe" href="https://www.rda.go.kr/event/mailling/index.jsp" aria-label="그린매거진 구독 신청"><span class="envelope-icon" aria-hidden="true"></span>구독 신청</a>
     </div>
   </footer>
 

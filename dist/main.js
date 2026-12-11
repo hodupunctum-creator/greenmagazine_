@@ -1,75 +1,75 @@
 const stories = [
   {
-    group: 'feel', category: '기술 직감', title: '꿀벌 해충을 찾는 AI, 비전(BeeSion)',
+    group: 'feel', navigation: 'next', category: '기술 직감', title: '꿀벌 해충을 찾는 AI, 비전(BeeSion)',
     lead: '국립농업과학원 김수배 연구사', image: 'beesion.webp', alt: 'BeeSion 장비',
     body: '벌통을 살피는 새로운 도구는 어떻게 만들어졌을까요? 꿀벌에게 피해를 주는 응애를 AI로 찾아내는 기술, 비전(BeeSion)을 개발한 김수배 연구사를 만납니다.'
   },
   {
-    group: 'feel', layout: 'feel-photo', category: '농가 체감', title: '꿀벌 건강검진, 비전으로 30초면 끝!',
+    group: 'feel', navigation: 'next', layout: 'feel-photo', category: '농가 체감', title: '꿀벌 건강검진, 비전으로 30초면 끝!',
     lead: 'BeeSion 실증 양봉농가 이종윤 대표', image: 'field-team.webp', alt: '양봉 장비를 착용하고 벌통을 살피는 작업자들',
     body: '양봉 현장에서 새로운 기술을 쓰면 무엇이 달라질까요? BeeSion 실증에 참여한 이종윤 대표의 이야기를 통해 꿀벌을 돌보는 하루를 들여다봅니다.'
   },
   {
-    group: 'feel', category: '식탁 실감', title: '딸기 한 팩이 식탁에 오르기까지',
+    group: 'feel', navigation: 'next', category: '식탁 실감', title: '딸기 한 팩이 식탁에 오르기까지',
     lead: '꽃가루받이에서 시작해 식탁으로 이어지는 이야기', image: 'strawberry.webp', alt: '딸기',
     body: '달콤한 딸기가 열리기까지 농가와 꿀벌은 각각 어떤 일을 할까요? 딸기꽃의 꽃가루받이부터 수확까지, 제철 딸기 한 팩이 식탁에 오르는 길을 따라갑니다.'
   },
   {
-    group: 'feature', layout: 'feel-banner', category: '전지적 농업기술 시점', title: '벌통 속 숨은 해충을 찾아라!',
+    group: 'feature', navigation: 'special', layout: 'feel-banner', category: '전지적 농업기술 시점', title: '벌통 속 숨은 해충을 찾아라!',
     lead: 'AI 탐정 비전의 특별한 수사', image: 'detective.webp', alt: '전지적 농업기술 시점 콘텐츠 시안',
     body: '벌통 속에 숨은 작은 해충을 찾아 나선 AI 탐정 비전. 꿀벌응애와 이를 찾아내는 농업기술을 살펴봅니다.'
   },
   {
-    group: 'meet', category: 'AI 이삭이, 이 달의 영농 키워드', title: '이삭이가 콕 집은 2월 영농 이슈',
+    group: 'meet', navigation: 'culture', category: 'AI 이삭이, 이 달의 영농 키워드', title: '이삭이가 콕 집은 2월 영농 이슈',
     lead: '이달의 영농 키워드', image: 'bee-poster.webp?v=2', alt: '들판에서 벌통을 살피는 양봉 작업자',
     body: '계절이 바뀌기 시작하는 2월, 농가에서 살펴볼 영농 이슈를 소개합니다.'
   },
   {
-    group: 'meet', category: '그 맛의 비하인드', title: '굳지 않는 떡의 비밀',
+    group: 'meet', navigation: 'culture', category: '그 맛의 비하인드', title: '굳지 않는 떡의 비밀',
     lead: '떡지순례를 부르는 농업기술', image: 'rice-cake.webp', alt: '떡 이야기 원고 사진',
     body: '굳지 않는 떡은 어떻게 만들까요? 익숙한 먹거리의 식감을 지켜주는 농업기술을 살펴봅니다.'
   },
   {
-    group: 'meet', category: '일상 속 숨은 농업과학 찾기', title: '설 시장 속 농업과학을 찾아라!',
+    group: 'meet', navigation: 'culture', category: '일상 속 숨은 농업과학 찾기', title: '설 시장 속 농업과학을 찾아라!',
     lead: '일상 속 숨은 농업과학 찾기', image: 'market.webp', alt: '농업과학 찾기 시안',
     body: '설 명절 시장에서 만나는 농산물과 먹거리에는 어떤 농업과학이 숨어 있을까요? 장바구니에 담는 익숙한 먹거리부터 살펴봅니다.'
   },
   {
-    group: 'meet', category: '대체불가 K-farming', title: '아프리카 논에서 한국 기술이 자란다',
+    group: 'meet', navigation: 'special', category: '대체불가 K-farming', title: '아프리카 논에서 한국 기술이 자란다',
     lead: '아프리카의 벼농사와 한국 농업기술',
     body: '아프리카의 논에서 만나는 한국의 벼농사 기술을 소개합니다.'
   },
   {
-    group: 'enjoy', id: 'celebrity', category: '셀럽의 식탁', title: '셀럽의 식탁',
+    group: 'enjoy', navigation: 'people', id: 'celebrity', category: '셀럽의 식탁', title: '셀럽의 식탁',
     lead: '콘텐츠 준비 중', body: '원고가 확정되면 이곳에서 읽을 수 있습니다.', pending: true
   },
   {
-    group: 'enjoy', id: 'beauty', category: '트렌드 × 그린', title: '바르지 말고 드세요! 먹는 뷰티가 뜬다',
+    group: 'enjoy', navigation: 'culture', id: 'beauty', category: '트렌드 × 그린', title: '바르지 말고 드세요! 먹는 뷰티가 뜬다',
     lead: '농산물이 만난 새로운 식품 트렌드', image: 'trend.webp', alt: '먹는 뷰티 기사 이미지',
     body: '음료부터 간편하게 먹는 제품까지, 식탁으로 들어온 뷰티 트렌드를 농식품의 관점에서 살펴봅니다.'
   },
   {
-    group: 'enjoy', id: 'baseball', category: '직관은 핑계고! 야구푸드 로컬투어', title: '직관은 핑계고! 야구푸드 로컬투어',
+    group: 'enjoy', navigation: 'culture', id: 'baseball', category: '직관은 핑계고! 야구푸드 로컬투어', title: '직관은 핑계고! 야구푸드 로컬투어',
     lead: '개막 전에 챙기는 야구 푸드와 로컬투어', image: 'baseball.webp', alt: '경기장에서 즐기는 야구장 먹거리',
     body: '경기장에 가는 길에 만날 수 있는 지역의 맛을 소개합니다. 야구 관람과 함께 즐길 로컬푸드를 만나 보세요.'
   },
   {
-    group: 'enjoy', id: 'strawberry', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
+    group: 'enjoy', navigation: 'life', id: 'strawberry', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
     lead: '설향부터 금실까지, 여섯 가지 딸기', image: 'strawberry.webp', alt: '신선한 딸기',
     body: '설향, 킹스베리, 아리향, 비타베리, 죽향, 금실. 비슷해 보이는 딸기도 품종마다 생김새와 향, 식감이 다릅니다.'
   },
   {
-    group: 'live', id: 'healing', category: '치유농장', title: '겨울에도 꽃차가 피어나는 치유농장 온유원',
+    group: 'live', navigation: 'life', id: 'healing', category: '치유농장', title: '겨울에도 꽃차가 피어나는 치유농장 온유원',
     lead: '농촌에서 보내는 느긋한 하루', image: 'farm.webp', alt: '치유농장 온유원 풍경',
     body: '온유원에서는 겨울에도 꽃차를 만날 수 있습니다. 농장의 풍경과 꽃을 매개로 일상에 쉼을 더하는 치유농장 이야기입니다.'
   },
   {
-    group: 'live', id: 'aquaponics', category: '귀농·귀촌 스토리', title: '아쿠아포닉스로 귀농의 길을 열다',
+    group: 'live', navigation: 'people', id: 'aquaponics', category: '귀농·귀촌 스토리', title: '아쿠아포닉스로 귀농의 길을 열다',
     lead: '서유채농장 홍민정 대표', image: 'farmer.webp', alt: '서유채농장의 시설과 재배 작물',
     body: '물고기 양식과 작물 재배를 연결하는 아쿠아포닉스. 이 방식으로 농사를 짓는 서유채농장 홍민정 대표의 귀농 이야기를 소개합니다.'
   },
   {
-    group: 'live', id: 'strawberry-price', category: '그린 팩트체크', title: '딸기 한 팩이 금값? 딸기값 폭등의 진실',
+    group: 'live', navigation: 'life', id: 'strawberry-price', category: '그린 팩트체크', title: '딸기 한 팩이 금값? 딸기값 폭등의 진실',
     lead: '소비자가 궁금한 딸기값 이야기', image: 'strawberry.webp', alt: '딸기 열매',
     body: '딸기값은 왜 달라질까요? 출하 시기와 생산 여건에 따라 가격이 움직이는 배경을 짚어봅니다.'
   }
@@ -131,8 +131,7 @@ for (const menu of menus) {
   const summary = menu.querySelector('summary');
   const panel = menu.querySelector('.menu-panel');
   for (const story of stories) {
-    const section = story.group === 'feature' ? 'feel' : story.group;
-    if (section !== menu.dataset.section) continue;
+    if (story.navigation !== menu.dataset.category) continue;
     const item = element('li');
     const link = element('button', '', story.category);
     link.type = 'button';
@@ -148,7 +147,9 @@ for (const menu of menus) {
     if (!menu.open) return;
     for (const other of menus) if (other !== menu) other.open = false;
   });
-  panel.querySelector('a').addEventListener('click', () => { menu.open = false; });
+  panel.addEventListener('click', (event) => {
+    if (event.target.closest('a')) menu.open = false;
+  });
 }
 
 document.addEventListener('click', (event) => {
@@ -186,40 +187,59 @@ for (const preference of displayPreferences) {
 
 const listenToggle = document.getElementById('listen-toggle');
 const readingStatus = document.getElementById('reading-status');
+const issueAudio = document.getElementById('issue-audio');
+const audioTime = document.getElementById('audio-time');
+const audioSeek = document.getElementById('audio-seek');
 
-function setListening(listening) {
-  listenToggle.textContent = listening ? '듣기 중지' : '음성으로 듣기';
-  listenToggle.setAttribute('aria-pressed', String(listening));
+function syncMediaControl(button, glyph, paused, label) {
+  button.setAttribute('aria-label', `${label} ${paused ? '재생' : '일시정지'}`);
+  glyph.dataset.state = paused ? 'play' : 'pause';
+}
+
+function formatTime(seconds) {
+  const wholeSeconds = Math.floor(seconds);
+  return `${Math.floor(wholeSeconds / 60)}:${String(wholeSeconds % 60).padStart(2, '0')}`;
+}
+
+function syncAudio() {
+  const duration = issueAudio.duration;
+  const current = issueAudio.currentTime;
+  const ready = Number.isFinite(duration) && duration > 0;
+  syncMediaControl(listenToggle, document.getElementById('audio-icon'), issueAudio.paused, '2월호 소개 음성');
+  audioTime.textContent = formatTime(current);
+  listenToggle.disabled = !ready;
+  audioSeek.disabled = !ready;
+  if (!ready) return;
+  audioSeek.max = String(duration);
+  audioSeek.value = String(current);
+  audioSeek.setAttribute('aria-valuetext', `${formatTime(current)} / ${formatTime(duration)}`);
+  audioSeek.style.setProperty('--progress', `${100 * current / duration}%`);
 }
 
 function showReadingError() {
-  readingStatus.textContent = '이 브라우저에서 음성 읽기를 시작할 수 없습니다.';
+  readingStatus.textContent = '음성을 불러오지 못했습니다. 잠시 후 다시 재생해 주세요.';
   readingStatus.hidden = false;
 }
 
+for (const event of ['loadedmetadata', 'durationchange', 'timeupdate', 'play', 'pause', 'ended', 'seeked']) {
+  issueAudio.addEventListener(event, syncAudio);
+}
+issueAudio.addEventListener('error', showReadingError);
+audioSeek.addEventListener('input', () => { issueAudio.currentTime = audioSeek.valueAsNumber; });
 listenToggle.addEventListener('click', () => {
   readingStatus.hidden = true;
-  if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) {
-    showReadingError();
-    return;
-  }
-  if (listenToggle.getAttribute('aria-pressed') === 'true') {
-    window.speechSynthesis.cancel();
-    setListening(false);
-    return;
-  }
-  const titles = stories.filter((story) => !story.pending).map((story) => story.title);
-  const introduction = `그린매거진 2027년 2월호. 꿀벌에서 시작해 식탁으로 이어지는 이야기. 2월의 주요 기사입니다. ${titles.join('. ')}.`;
-  const utterance = new SpeechSynthesisUtterance(introduction);
-  utterance.lang = 'ko-KR';
-  utterance.onend = () => setListening(false);
-  utterance.onerror = (event) => {
-    setListening(false);
-    if (event.error !== 'canceled' && event.error !== 'interrupted') showReadingError();
-  };
-  setListening(true);
-  window.speechSynthesis.speak(utterance);
+  if (issueAudio.paused) issueAudio.play().catch(showReadingError);
+  else issueAudio.pause();
 });
+syncAudio();
+// Load the short introduction once so seeking works without HTTP range support.
+fetch(issueAudio.dataset.src)
+  .then((response) => {
+    if (!response.ok) throw new Error('Could not load issue audio');
+    return response.blob();
+  })
+  .then((audioFile) => { issueAudio.src = URL.createObjectURL(audioFile); })
+  .catch(showReadingError);
 
 function createStoryCard(story) {
   const card = element('article', story.layout ? `card card--${story.layout}` : 'card');
@@ -264,8 +284,7 @@ const tickerToggle = document.getElementById('ticker-toggle');
 
 function setTickerPaused(paused) {
   keywords.classList.toggle('is-paused', paused);
-  tickerToggle.setAttribute('aria-label', paused ? '해시태그 움직임 재생' : '해시태그 움직임 일시정지');
-  document.getElementById('ticker-icon').textContent = paused ? '▶' : 'Ⅱ';
+  syncMediaControl(tickerToggle, document.getElementById('ticker-icon'), paused, '해시태그 움직임');
 }
 
 tickerToggle.addEventListener('click', () => setTickerPaused(!keywords.classList.contains('is-paused')));
@@ -274,8 +293,7 @@ const video = document.getElementById('hero-video');
 const videoToggle = document.getElementById('video-toggle');
 
 function syncVideoToggle() {
-  videoToggle.setAttribute('aria-label', video.paused ? '메인 영상 재생' : '메인 영상 일시정지');
-  document.getElementById('video-icon').textContent = video.paused ? '▶' : 'Ⅱ';
+  syncMediaControl(videoToggle, document.getElementById('video-icon'), video.paused, '메인 영상');
 }
 
 function playVideo() {
