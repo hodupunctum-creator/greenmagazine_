@@ -5,8 +5,8 @@ const stories = [
     body: '벌통을 살피는 새로운 도구는 어떻게 만들어졌을까요? 꿀벌에게 피해를 주는 응애를 AI로 찾아내는 기술, 비전(BeeSion)을 개발한 김수배 연구사를 만납니다.'
   },
   {
-    group: 'feel', category: '농가 체감', title: '꿀벌 건강검진, 비전으로 30초면 끝!',
-    lead: 'BeeSion 실증 양봉농가 이종윤 대표', image: 'beekeeper.webp', alt: '벌통을 살피는 양봉농가',
+    group: 'feel', layout: 'feel-photo', category: '농가 체감', title: '꿀벌 건강검진, 비전으로 30초면 끝!',
+    lead: 'BeeSion 실증 양봉농가 이종윤 대표', image: 'field-team.webp', alt: '양봉 장비를 착용하고 벌통을 살피는 작업자들',
     body: '양봉 현장에서 새로운 기술을 쓰면 무엇이 달라질까요? BeeSion 실증에 참여한 이종윤 대표의 이야기를 통해 꿀벌을 돌보는 하루를 들여다봅니다.'
   },
   {
@@ -15,7 +15,7 @@ const stories = [
     body: '달콤한 딸기가 열리기까지 농가와 꿀벌은 각각 어떤 일을 할까요? 딸기꽃의 꽃가루받이부터 수확까지, 제철 딸기 한 팩이 식탁에 오르는 길을 따라갑니다.'
   },
   {
-    group: 'feature', category: '전지적 농업기술 시점', title: '벌통 속 숨은 해충을 찾아라!',
+    group: 'feature', layout: 'feel-banner', category: '전지적 농업기술 시점', title: '벌통 속 숨은 해충을 찾아라!',
     lead: 'AI 탐정 비전의 특별한 수사', image: 'detective.webp', alt: '전지적 농업기술 시점 콘텐츠 시안',
     body: '벌통 속에 숨은 작은 해충을 찾아 나선 AI 탐정 비전. 꿀벌응애와 이를 찾아내는 농업기술을 살펴봅니다.'
   },
@@ -40,21 +40,21 @@ const stories = [
     body: '아프리카의 논에서 만나는 한국의 벼농사 기술을 소개합니다.'
   },
   {
-    group: 'enjoy', category: '셀럽의 식탁', title: '셀럽의 식탁',
+    group: 'enjoy', layout: 'enjoy-brief', category: '셀럽의 식탁', title: '셀럽의 식탁',
     lead: '콘텐츠 준비 중', body: '원고가 확정되면 이곳에서 읽을 수 있습니다.', pending: true
   },
   {
-    group: 'enjoy', category: '트렌드 × 그린', title: '바르지 말고 드세요! 먹는 뷰티가 뜬다',
+    group: 'enjoy', layout: 'enjoy-lead', category: '트렌드 × 그린', title: '바르지 말고 드세요! 먹는 뷰티가 뜬다',
     lead: '농산물이 만난 새로운 식품 트렌드', image: 'trend.webp', alt: '먹는 뷰티 기사 이미지',
     body: '음료부터 간편하게 먹는 제품까지, 식탁으로 들어온 뷰티 트렌드를 농식품의 관점에서 살펴봅니다.'
   },
   {
-    group: 'enjoy', category: '직관은 핑계고! 야구푸드 로컬투어', title: '직관은 핑계고! 야구푸드 로컬투어',
+    group: 'enjoy', layout: 'enjoy-brief', category: '직관은 핑계고! 야구푸드 로컬투어', title: '직관은 핑계고! 야구푸드 로컬투어',
     lead: '개막 전에 챙기는 야구 푸드와 로컬투어', image: 'baseball.webp', alt: '경기장에서 즐기는 야구장 먹거리',
     body: '경기장에 가는 길에 만날 수 있는 지역의 맛을 소개합니다. 야구 관람과 함께 즐길 로컬푸드를 만나 보세요.'
   },
   {
-    group: 'enjoy', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
+    group: 'enjoy', layout: 'enjoy-banner', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
     lead: '설향부터 금실까지, 여섯 가지 딸기', image: 'strawberry.webp', alt: '신선한 딸기',
     body: '설향, 킹스베리, 아리향, 비타베리, 죽향, 금실. 비슷해 보이는 딸기도 품종마다 생김새와 향, 식감이 다릅니다.'
   },
@@ -221,10 +221,9 @@ listenToggle.addEventListener('click', () => {
   window.speechSynthesis.speak(utterance);
 });
 
-for (const story of stories) {
-  const container = document.getElementById(story.group === 'feature' ? 'feature-card' : `${story.group}-cards`);
-  const card = element('article', 'card');
-  if (story.image) {
+function createStoryCard(story) {
+  const card = element('article', story.layout ? `card card--${story.layout}` : 'card');
+  if (story.image && story.layout !== 'feel-banner') {
     const frame = element('div', 'image-wrap');
     const image = element('img');
     image.src = `media/${story.image}`;
@@ -232,20 +231,35 @@ for (const story of stories) {
     image.loading = 'lazy';
     frame.append(image);
     card.append(frame);
-  } else {
+  } else if (!story.pending && story.layout !== 'feel-banner') {
     const categoryImage = element('div', 'image-wrap text-cover', story.category);
     categoryImage.setAttribute('aria-hidden', 'true');
     card.append(categoryImage);
   }
   const copy = element('div', 'card-copy');
   const title = element('h3');
-  const button = element('button', 'card-link', story.title);
+  const button = element('button', 'card-link', story.layout === 'feel-banner' ? story.category : story.title);
   button.type = 'button';
   button.addEventListener('click', () => openArticle(story));
   title.append(button);
-  copy.append(element('p', 'card-tag', story.category), title);
+  if (story.category !== story.title && story.layout !== 'feel-banner') copy.append(element('p', 'card-tag', story.category));
+  copy.append(title);
+  if (story.pending || ['feel-banner', 'enjoy-lead', 'enjoy-banner'].includes(story.layout)) {
+    copy.append(element('p', 'card-lead', story.layout === 'feel-banner' ? story.title : story.lead));
+  }
   card.append(copy);
-  container.append(card);
+  return card;
+}
+
+for (const story of stories) {
+  const target = story.group === 'feature' ? 'feature-card' : `${story.group}-cards`;
+  if (story.layout === 'enjoy-banner') {
+    document.getElementById('enjoy-feature').append(createStoryCard(story));
+  } else if (story.layout === 'enjoy-lead') {
+    document.getElementById(target).prepend(createStoryCard(story));
+  } else {
+    document.getElementById(target).append(createStoryCard(story));
+  }
 }
 
 const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
