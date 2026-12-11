@@ -20,7 +20,7 @@ const stories = [
     body: '벌통 속에 숨은 작은 해충을 찾아 나선 AI 탐정 비전. 꿀벌응애와 이를 찾아내는 농업기술을 살펴봅니다.'
   },
   {
-    group: 'meet', category: 'AI 이삭이', title: '이삭이가 콕 집은 2월 영농 이슈',
+    group: 'meet', category: 'AI 이삭이, 이 달의 영농 키워드', title: '이삭이가 콕 집은 2월 영농 이슈',
     lead: '이달의 영농 키워드', image: 'bee-poster.webp?v=2', alt: '들판에서 벌통을 살피는 양봉 작업자',
     body: '계절이 바뀌기 시작하는 2월, 농가에서 살펴볼 영농 이슈를 소개합니다.'
   },
@@ -30,9 +30,18 @@ const stories = [
     body: '굳지 않는 떡은 어떻게 만들까요? 익숙한 먹거리의 식감을 지켜주는 농업기술을 살펴봅니다.'
   },
   {
-    group: 'meet', category: '숨은 농업과학 찾기', title: '설 시장 속 농업과학을 찾아라!',
+    group: 'meet', category: '일상 속 숨은 농업과학 찾기', title: '설 시장 속 농업과학을 찾아라!',
     lead: '일상 속 숨은 농업과학 찾기', image: 'market.webp', alt: '농업과학 찾기 시안',
     body: '설 명절 시장에서 만나는 농산물과 먹거리에는 어떤 농업과학이 숨어 있을까요? 장바구니에 담는 익숙한 먹거리부터 살펴봅니다.'
+  },
+  {
+    group: 'meet', category: '대체불가 K-farming', title: '아프리카 논에서 한국 기술이 자란다',
+    lead: '아프리카의 벼농사와 한국 농업기술',
+    body: '아프리카의 논에서 만나는 한국의 벼농사 기술을 소개합니다.'
+  },
+  {
+    group: 'enjoy', category: '셀럽의 식탁', title: '셀럽의 식탁',
+    lead: '콘텐츠 준비 중', body: '원고가 확정되면 이곳에서 읽을 수 있습니다.', pending: true
   },
   {
     group: 'enjoy', category: '트렌드 × 그린', title: '바르지 말고 드세요! 먹는 뷰티가 뜬다',
@@ -40,7 +49,7 @@ const stories = [
     body: '음료부터 간편하게 먹는 제품까지, 식탁으로 들어온 뷰티 트렌드를 농식품의 관점에서 살펴봅니다.'
   },
   {
-    group: 'enjoy', category: '야구푸드 로컬투어', title: '직관은 핑계고! 야구푸드 로컬투어',
+    group: 'enjoy', category: '직관은 핑계고! 야구푸드 로컬투어', title: '직관은 핑계고! 야구푸드 로컬투어',
     lead: '개막 전에 챙기는 야구 푸드와 로컬투어', image: 'baseball.webp', alt: '경기장에서 즐기는 야구장 먹거리',
     body: '경기장에 가는 길에 만날 수 있는 지역의 맛을 소개합니다. 야구 관람과 함께 즐길 로컬푸드를 만나 보세요.'
   },
@@ -94,6 +103,7 @@ for (const [index, tags] of tagRows.entries()) {
 
 const dialog = document.getElementById('article');
 const articleImage = document.getElementById('article-image');
+let articleReturnFocus;
 
 function openArticle(story) {
   document.getElementById('article-category').textContent = story.category;
@@ -110,6 +120,106 @@ function openArticle(story) {
   dialog.showModal();
   dialog.scrollTop = 0;
 }
+
+dialog.addEventListener('close', () => {
+  articleReturnFocus?.focus();
+  articleReturnFocus = undefined;
+});
+
+const menus = [...document.querySelectorAll('.menu')];
+for (const menu of menus) {
+  const summary = menu.querySelector('summary');
+  const panel = menu.querySelector('.menu-panel');
+  for (const story of stories) {
+    const section = story.group === 'feature' ? 'feel' : story.group;
+    if (section !== menu.dataset.section) continue;
+    const item = element('li');
+    const link = element('button', '', story.category);
+    link.type = 'button';
+    link.addEventListener('click', () => {
+      menu.open = false;
+      articleReturnFocus = summary;
+      openArticle(story);
+    });
+    item.append(link);
+    panel.append(item);
+  }
+  menu.addEventListener('toggle', () => {
+    if (!menu.open) return;
+    for (const other of menus) if (other !== menu) other.open = false;
+  });
+  panel.querySelector('a').addEventListener('click', () => { menu.open = false; });
+}
+
+document.addEventListener('click', (event) => {
+  for (const menu of menus) if (!menu.contains(event.target)) menu.open = false;
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || dialog.open) return;
+  const openMenu = menus.find((menu) => menu.open);
+  if (openMenu) {
+    openMenu.open = false;
+    openMenu.querySelector('summary').focus();
+  }
+});
+
+const displayPreferences = [
+  { button: 'text-toggle', name: 'text', value: 'large' },
+  { button: 'theme-toggle', name: 'theme', value: 'dark' }
+];
+
+for (const preference of displayPreferences) {
+  const button = document.getElementById(preference.button);
+  const storageKey = `greenmag-${preference.name}`;
+  function setPreference(enabled) {
+    if (enabled) document.documentElement.dataset[preference.name] = preference.value;
+    else delete document.documentElement.dataset[preference.name];
+    button.setAttribute('aria-pressed', String(enabled));
+  }
+  try { setPreference(localStorage.getItem(storageKey) === preference.value); } catch { /* Storage can be unavailable in private browsing. */ }
+  button.addEventListener('click', () => {
+    const enabled = button.getAttribute('aria-pressed') !== 'true';
+    setPreference(enabled);
+    try { localStorage.setItem(storageKey, enabled ? preference.value : ''); } catch { /* The setting still works in this page. */ }
+  });
+}
+
+const listenToggle = document.getElementById('listen-toggle');
+const readingStatus = document.getElementById('reading-status');
+
+function setListening(listening) {
+  listenToggle.textContent = listening ? '듣기 중지' : '음성으로 듣기';
+  listenToggle.setAttribute('aria-pressed', String(listening));
+}
+
+function showReadingError() {
+  readingStatus.textContent = '이 브라우저에서 음성 읽기를 시작할 수 없습니다.';
+  readingStatus.hidden = false;
+}
+
+listenToggle.addEventListener('click', () => {
+  readingStatus.hidden = true;
+  if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) {
+    showReadingError();
+    return;
+  }
+  if (listenToggle.getAttribute('aria-pressed') === 'true') {
+    window.speechSynthesis.cancel();
+    setListening(false);
+    return;
+  }
+  const titles = stories.filter((story) => !story.pending).map((story) => story.title);
+  const introduction = `그린매거진 2027년 2월호. 꿀벌에서 시작해 식탁으로 이어지는 이야기. 2월의 주요 기사입니다. ${titles.join('. ')}.`;
+  const utterance = new SpeechSynthesisUtterance(introduction);
+  utterance.lang = 'ko-KR';
+  utterance.onend = () => setListening(false);
+  utterance.onerror = (event) => {
+    setListening(false);
+    if (event.error !== 'canceled' && event.error !== 'interrupted') showReadingError();
+  };
+  setListening(true);
+  window.speechSynthesis.speak(utterance);
+});
 
 for (const story of stories) {
   const container = document.getElementById(story.group === 'feature' ? 'feature-card' : `${story.group}-cards`);

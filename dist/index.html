@@ -6,8 +6,9 @@
   <meta name="description" content="농촌진흥청 그린매거진 2027년 2월호. 농업기술과 우리 식탁, 농촌의 이야기를 만납니다.">
   <meta name="theme-color" content="#163a2a">
   <title>그린매거진 | 2027년 2월호</title>
-  <link rel="stylesheet" href="style.css?v=2">
-  <script src="main.js?v=2" defer></script>
+  <link rel="preload" href="fonts/Paperlogy-8ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="main.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">본문 바로가기</a>
@@ -15,12 +16,30 @@
     <div class="masthead-inner">
       <a class="brand" href="#top" aria-label="그린매거진 홈"><span class="brand-mark" aria-hidden="true">g</span>그린매거진</a>
       <nav aria-label="섹션 메뉴">
-        <a href="#feel">Feel the Green</a>
-        <a href="#meet">Meet the Green</a>
-        <a href="#enjoy">Enjoy the Green</a>
-        <a href="#live">Live the Green</a>
+        <details class="menu" data-section="feel">
+          <summary>Feel the Green</summary>
+          <ul class="menu-panel"><li><a class="section-link" href="#feel">섹션 전체 보기</a></li></ul>
+        </details>
+        <details class="menu" data-section="meet">
+          <summary>Meet the Green</summary>
+          <ul class="menu-panel"><li><a class="section-link" href="#meet">섹션 전체 보기</a></li></ul>
+        </details>
+        <details class="menu" data-section="enjoy">
+          <summary>Enjoy the Green</summary>
+          <ul class="menu-panel"><li><a class="section-link" href="#enjoy">섹션 전체 보기</a></li></ul>
+        </details>
+        <details class="menu" data-section="live">
+          <summary>Live the Green</summary>
+          <ul class="menu-panel"><li><a class="section-link" href="#live">섹션 전체 보기</a></li></ul>
+        </details>
       </nav>
-      <span class="issue">2027. 02</span>
+      <div class="reading-tools" aria-label="읽기 도구">
+        <button type="button" id="listen-toggle" aria-pressed="false">음성으로 듣기</button>
+        <a href="https://rda.go.kr/board/board.do?mode=list&amp;prgId=syb_webzineEntry">지난호 보기</a>
+        <button type="button" id="text-toggle" aria-pressed="false">큰글씨</button>
+        <button type="button" id="theme-toggle" aria-pressed="false">다크모드</button>
+        <p id="reading-status" role="status" hidden></p>
+      </div>
     </div>
   </header>
 
