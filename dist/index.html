@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="농촌진흥청 그린매거진 2027년 2월호. 농업기술과 우리 식탁, 농촌의 이야기를 만납니다.">
+  <meta name="theme-color" content="#163a2a">
+  <title>그린매거진 | 2027년 2월호</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header class="masthead" id="top">
+    <div class="masthead-inner">
+      <a class="brand" href="#top" aria-label="그린매거진 홈"><span class="brand-mark" aria-hidden="true">g</span>그린매거진</a>
+      <nav aria-label="섹션 메뉴">
+        <a href="#feel">Feel the Green</a>
+        <a href="#meet">Meet the Green</a>
+        <a href="#enjoy">Enjoy the Green</a>
+        <a href="#live">Live the Green</a>
+      </nav>
+      <span class="issue">2027. 02</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <video id="hero-video" muted loop playsinline preload="metadata" poster="media/bee-poster.webp" aria-label="벌집 위를 움직이는 꿀벌"><source src="media/bee-loop.mp4" type="video/mp4"></video>
+      <div class="hero-copy">
+        <p>2027년 2월호 <span aria-hidden="true">&nbsp;·&nbsp;</span> 그린매거진</p>
+        <h1 id="hero-title">Feel the <em>Green.</em></h1>
+        <p class="hero-subtitle">꿀벌에서 시작해, 식탁으로 이어지는 이야기</p>
+      </div>
+      <button class="hero-control" type="button" id="video-toggle" aria-label="메인 영상 재생"><span id="video-icon" aria-hidden="true">▶</span></button>
+    </section>
+
+    <section class="keywords" aria-label="2월호 키워드">
+      <div class="ticker-window">
+        <div class="ticker-row"><div class="ticker-track" data-tag-row="0"></div></div>
+        <div class="ticker-row"><div class="ticker-track reverse" data-tag-row="1"></div></div>
+      </div>
+      <button class="ticker-control" type="button" id="ticker-toggle" aria-label="해시태그 움직임 일시정지"><span id="ticker-icon" aria-hidden="true">Ⅱ</span></button>
+    </section>
+
+    <section class="section feel" id="feel" aria-labelledby="feel-title">
+      <div class="container">
+        <div class="section-head"><h2 id="feel-title">Feel the Green</h2><p>2월의 기획 <span aria-hidden="true">·</span> 꿀벌과 농업기술</p></div>
+        <div class="cards" id="feel-cards"></div>
+        <div class="feature" id="feature-card"></div>
+      </div>
+    </section>
+    <section class="section meet" id="meet" aria-labelledby="meet-title">
+      <div class="container">
+        <div class="section-head"><h2 id="meet-title">Meet the Green</h2><p>일상에서 만나는 농업과학</p></div>
+        <div class="cards" id="meet-cards"></div>
+      </div>
+    </section>
+    <section class="section enjoy" id="enjoy" aria-labelledby="enjoy-title">
+      <div class="container">
+        <div class="section-head"><h2 id="enjoy-title">Enjoy the Green</h2><p>농업으로 더 풍성해지는 일상</p></div>
+        <div class="cards" id="enjoy-cards"></div>
+      </div>
+    </section>
+    <section class="section live" id="live" aria-labelledby="live-title">
+      <div class="container">
+        <div class="section-head"><h2 id="live-title">Live the Green</h2><p>농촌에서 살아가는 사람들</p></div>
+        <div class="cards" id="live-cards"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">g</span>그린매거진</a><p>농촌진흥청 <span aria-hidden="true">·</span> 2027년 2월호</p></div>
+      <a class="back-top" href="#top">맨 위로</a>
+    </div>
+  </footer>
+
+  <dialog class="article-dialog" id="article" aria-labelledby="article-title">
+    <form method="dialog" class="article-actions"><button aria-label="기사 닫기">닫기 <span aria-hidden="true">×</span></button></form>
+    <article>
+      <div class="article-heading"><p id="article-category"></p><h2 id="article-title"></h2><p id="article-lead"></p></div>
+      <img id="article-image" alt="">
+      <div class="article-body" id="article-body"></div>
+    </article>
+  </dialog>
+</body>
+</html>
