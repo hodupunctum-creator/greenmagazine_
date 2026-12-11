@@ -158,8 +158,8 @@ img { display: block; width: 100%; }
 .enjoy-spread .card--pending { justify-content: center; min-height: 5.6rem; }
 .enjoy-spread .card--pending .card-lead { color: var(--ink); opacity: .75; }
 .enjoy-banner { margin: clamp(.95rem, 2.15vw, 1.8rem) calc(-1 * var(--panel-inset)) 0; background: #eae9e5; }
-.card--enjoy-banner { width: max-content; max-width: calc(100% - 1.8rem); display: grid; grid-template-columns: clamp(5.2rem, 14vw, 10.5rem) minmax(0, max-content); align-items: center; gap: clamp(.6rem, 3vw, 2rem); margin-inline: auto; padding: clamp(.55rem, 1.1vw, .9rem) 0; color: #203326; }
-.card--enjoy-banner .image-wrap { aspect-ratio: 1.3; border-radius: .25rem; }
+.card--enjoy-banner { width: max-content; max-width: calc(100% - 1.8rem); display: grid; grid-template-columns: clamp(8rem, 23vw, 17rem) minmax(0, max-content); align-items: center; gap: clamp(.6rem, 3vw, 2rem); margin-inline: auto; padding: clamp(.55rem, 1.1vw, .9rem) 0; color: #203326; }
+.card--enjoy-banner .image-wrap { aspect-ratio: 4 / 3; border-radius: .25rem; }
 .card--enjoy-banner .card-copy { padding-inline: 0; }
 .card--enjoy-banner .card-tag { color: #236039; }
 
