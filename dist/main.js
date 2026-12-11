@@ -40,36 +40,36 @@ const stories = [
     body: '아프리카의 논에서 만나는 한국의 벼농사 기술을 소개합니다.'
   },
   {
-    group: 'enjoy', layout: 'enjoy-brief', category: '셀럽의 식탁', title: '셀럽의 식탁',
+    group: 'enjoy', id: 'celebrity', category: '셀럽의 식탁', title: '셀럽의 식탁',
     lead: '콘텐츠 준비 중', body: '원고가 확정되면 이곳에서 읽을 수 있습니다.', pending: true
   },
   {
-    group: 'enjoy', layout: 'enjoy-lead', category: '트렌드 × 그린', title: '바르지 말고 드세요! 먹는 뷰티가 뜬다',
+    group: 'enjoy', id: 'beauty', category: '트렌드 × 그린', title: '바르지 말고 드세요! 먹는 뷰티가 뜬다',
     lead: '농산물이 만난 새로운 식품 트렌드', image: 'trend.webp', alt: '먹는 뷰티 기사 이미지',
     body: '음료부터 간편하게 먹는 제품까지, 식탁으로 들어온 뷰티 트렌드를 농식품의 관점에서 살펴봅니다.'
   },
   {
-    group: 'enjoy', layout: 'enjoy-brief', category: '직관은 핑계고! 야구푸드 로컬투어', title: '직관은 핑계고! 야구푸드 로컬투어',
+    group: 'enjoy', id: 'baseball', category: '직관은 핑계고! 야구푸드 로컬투어', title: '직관은 핑계고! 야구푸드 로컬투어',
     lead: '개막 전에 챙기는 야구 푸드와 로컬투어', image: 'baseball.webp', alt: '경기장에서 즐기는 야구장 먹거리',
     body: '경기장에 가는 길에 만날 수 있는 지역의 맛을 소개합니다. 야구 관람과 함께 즐길 로컬푸드를 만나 보세요.'
   },
   {
-    group: 'enjoy', layout: 'enjoy-banner', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
+    group: 'enjoy', id: 'strawberry', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
     lead: '설향부터 금실까지, 여섯 가지 딸기', image: 'strawberry.webp', alt: '신선한 딸기',
     body: '설향, 킹스베리, 아리향, 비타베리, 죽향, 금실. 비슷해 보이는 딸기도 품종마다 생김새와 향, 식감이 다릅니다.'
   },
   {
-    group: 'live', category: '치유농장', title: '겨울에도 꽃차가 피어나는 치유농장 온유원',
+    group: 'live', id: 'healing', category: '치유농장', title: '겨울에도 꽃차가 피어나는 치유농장 온유원',
     lead: '농촌에서 보내는 느긋한 하루', image: 'farm.webp', alt: '치유농장 온유원 풍경',
     body: '온유원에서는 겨울에도 꽃차를 만날 수 있습니다. 농장의 풍경과 꽃을 매개로 일상에 쉼을 더하는 치유농장 이야기입니다.'
   },
   {
-    group: 'live', category: '귀농·귀촌 스토리', title: '아쿠아포닉스로 귀농의 길을 열다',
+    group: 'live', id: 'aquaponics', category: '귀농·귀촌 스토리', title: '아쿠아포닉스로 귀농의 길을 열다',
     lead: '서유채농장 홍민정 대표', image: 'farmer.webp', alt: '서유채농장의 시설과 재배 작물',
     body: '물고기 양식과 작물 재배를 연결하는 아쿠아포닉스. 이 방식으로 농사를 짓는 서유채농장 홍민정 대표의 귀농 이야기를 소개합니다.'
   },
   {
-    group: 'live', category: '그린 팩트체크', title: '딸기 한 팩이 금값? 딸기값 폭등의 진실',
+    group: 'live', id: 'strawberry-price', category: '그린 팩트체크', title: '딸기 한 팩이 금값? 딸기값 폭등의 진실',
     lead: '소비자가 궁금한 딸기값 이야기', image: 'strawberry.webp', alt: '딸기 열매',
     body: '딸기값은 왜 달라질까요? 출하 시기와 생산 여건에 따라 가격이 움직이는 배경을 짚어봅니다.'
   }
@@ -244,22 +244,18 @@ function createStoryCard(story) {
   title.append(button);
   if (story.category !== story.title && story.layout !== 'feel-banner') copy.append(element('p', 'card-tag', story.category));
   copy.append(title);
-  if (story.pending || ['feel-banner', 'enjoy-lead', 'enjoy-banner'].includes(story.layout)) {
-    copy.append(element('p', 'card-lead', story.layout === 'feel-banner' ? story.title : story.lead));
-  }
+  if (story.layout === 'feel-banner') copy.append(element('p', 'card-lead', story.title));
   card.append(copy);
   return card;
 }
 
 for (const story of stories) {
-  const target = story.group === 'feature' ? 'feature-card' : `${story.group}-cards`;
-  if (story.layout === 'enjoy-banner') {
-    document.getElementById('enjoy-feature').append(createStoryCard(story));
-  } else if (story.layout === 'enjoy-lead') {
-    document.getElementById(target).prepend(createStoryCard(story));
-  } else {
-    document.getElementById(target).append(createStoryCard(story));
+  if (story.id) {
+    document.querySelector(`[data-story="${story.id}"]`).addEventListener('click', () => openArticle(story));
+    continue;
   }
+  const target = story.group === 'feature' ? 'feature-card' : `${story.group}-cards`;
+  document.getElementById(target).append(createStoryCard(story));
 }
 
 const motion = window.matchMedia('(prefers-reduced-motion: reduce)');

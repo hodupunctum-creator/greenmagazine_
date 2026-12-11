@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#163a2a">
   <title>그린매거진 | 2027년 2월호</title>
   <link rel="preload" href="fonts/Paperlogy-8ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=4">
-  <script src="main.js?v=4" defer></script>
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="main.js?v=5" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">본문 바로가기</a>
@@ -47,9 +47,9 @@
     <section class="hero" aria-labelledby="hero-title">
       <video id="hero-video" muted loop playsinline preload="metadata" poster="media/bee-poster.webp?v=2" aria-label="벌통을 살피는 양봉 작업자와 꽃에 앉은 벌"><source src="media/bee-loop.mp4?v=2" type="video/mp4"></video>
       <div class="hero-copy">
-        <p>2027년 2월호 <span aria-hidden="true">&nbsp;·&nbsp;</span> 그린매거진</p>
-        <h1 id="hero-title">Feel the <em>Green.</em></h1>
         <p class="hero-subtitle">꿀벌에서 시작해, 식탁으로 이어지는 이야기</p>
+        <h1 id="hero-title">Feel the <em>Green.</em></h1>
+        <p class="hero-issue">그린매거진 2027년 2월호</p>
       </div>
       <button class="hero-control" type="button" id="video-toggle" aria-label="메인 영상 재생"><span id="video-icon" aria-hidden="true">▶</span></button>
     </section>
@@ -78,22 +78,81 @@
     <section class="section enjoy" id="enjoy" aria-labelledby="enjoy-title">
       <div class="container enjoy-panel">
         <div class="section-head"><h2 id="enjoy-title">Enjoy the Green</h2></div>
-        <div class="enjoy-grid" id="enjoy-cards"></div>
-        <div class="enjoy-banner" id="enjoy-feature"></div>
+        <div class="enjoy-spread">
+          <article class="card card--enjoy-lead">
+            <div class="image-wrap"><img src="media/trend.webp" alt="먹는 뷰티 기사 이미지" loading="lazy"></div>
+            <div class="card-copy">
+              <p class="card-tag">트렌드 × 그린</p>
+              <h3><button class="card-link" type="button" data-story="beauty">바르지 말고 드세요! 먹는 뷰티가 뜬다</button></h3>
+            </div>
+          </article>
+          <div class="enjoy-side">
+            <article class="card card--enjoy-brief">
+              <div class="image-wrap"><img src="media/baseball.webp" alt="경기장에서 즐기는 야구장 먹거리" loading="lazy"></div>
+              <div class="card-copy">
+                <p class="card-tag">야구푸드 로컬투어</p>
+                <h3><button class="card-link" type="button" data-story="baseball">직관은 핑계고! 야구푸드 로컬투어</button></h3>
+              </div>
+            </article>
+            <article class="card card--enjoy-brief card--pending">
+              <div class="card-copy">
+                <h3><button class="card-link" type="button" data-story="celebrity">셀럽의 식탁</button></h3>
+                <p class="card-lead">콘텐츠 준비 중</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="enjoy-banner" id="enjoy-feature">
+          <article class="card card--enjoy-banner">
+            <div class="image-wrap"><img src="media/strawberry.webp" alt="딸기 품종을 모아 놓은 이미지" loading="lazy"></div>
+            <div class="card-copy">
+              <p class="card-tag">취향 저격 품종 찾기</p>
+              <h3><button class="card-link" type="button" data-story="strawberry">나만의 딸기 취향 찾기</button></h3>
+              <p class="card-lead">설향부터 금실까지, 여섯 가지 딸기</p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
     <section class="section live" id="live" aria-labelledby="live-title">
       <div class="container">
         <div class="section-head"><h2 id="live-title">Live the Green</h2></div>
-        <div class="live-gallery" id="live-cards"></div>
+        <div class="live-gallery" id="live-cards">
+          <article class="card">
+            <div class="image-wrap"><img src="media/farm.webp" alt="치유농장 온유원 풍경" loading="lazy"></div>
+            <div class="card-copy">
+              <p class="card-tag">치유농장</p>
+              <h3><button class="card-link" type="button" data-story="healing">겨울에도 꽃차가 피어나는 치유농장 온유원</button></h3>
+            </div>
+          </article>
+          <article class="card">
+            <div class="image-wrap"><img src="media/farmer.webp" alt="서유채농장의 시설과 재배 작물" loading="lazy"></div>
+            <div class="card-copy">
+              <p class="card-tag">귀농·귀촌 스토리</p>
+              <h3><button class="card-link" type="button" data-story="aquaponics">아쿠아포닉스로 귀농의 길을 열다</button></h3>
+            </div>
+          </article>
+          <article class="card">
+            <div class="image-wrap"><img src="media/strawberry.webp" alt="딸기 열매" loading="lazy"></div>
+            <div class="card-copy">
+              <p class="card-tag">그린 팩트체크</p>
+              <h3><button class="card-link" type="button" data-story="strawberry-price">딸기 한 팩이 금값? 딸기값 폭등의 진실</button></h3>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <div><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">g</span>그린매거진</a><p>농촌진흥청 <span aria-hidden="true">·</span> 2027년 2월호</p></div>
-      <a class="back-top" href="#top">맨 위로</a>
+    <div class="container footer-artwork">
+      <img src="media/rda-footer.png" width="1584" height="317" alt="농촌진흥청. 상담 시간 평일 오전 9시부터 오후 6시까지, 점심시간 낮 12시부터 오후 1시까지. (우)54875 전주시 덕진구 농생명로 300. Copyright 2020 Rural Development Administration.">
+      <a class="footer-hotspot footer-blog" href="https://blog.naver.com/rda2448" aria-label="농촌진흥청 공식 블로그 농다락"></a>
+      <a class="footer-hotspot footer-instagram" href="https://www.instagram.com/greenmagazine_rda/" aria-label="그린매거진 인스타그램"></a>
+      <a class="footer-hotspot footer-main-phone" href="tel:0632381000" aria-label="농촌진흥청 농업기술 상담 063-238-1000"></a>
+      <a class="footer-hotspot footer-help-phone" href="tel:15448572" aria-label="전국 농업기술 상담 1544-8572"></a>
+      <a class="footer-hotspot footer-rda" href="https://www.rda.go.kr/" aria-label="농촌진흥청 홈페이지"></a>
+      <a class="footer-hotspot footer-subscribe" href="https://www.rda.go.kr/event/mailling/index.jsp" aria-label="그린매거진 구독 신청"></a>
     </div>
   </footer>
 
