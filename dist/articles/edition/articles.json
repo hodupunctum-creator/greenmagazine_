@@ -1,0 +1,103 @@
+[
+  {
+    "slug": "beesion",
+    "cat": "기술 직감",
+    "group": "Feel the Green",
+    "title": "비전(BeeSion)으로 사라지는 꿀벌을 지킨다",
+    "pages": [
+      2,
+      3
+    ],
+    "color": "#e5eee7"
+  },
+  {
+    "slug": "farm",
+    "cat": "농가 체감",
+    "group": "Feel the Green",
+    "title": "꿀벌 건강검진! 이제, AI 비전으로 30초면 끝!",
+    "pages": [
+      4
+    ],
+    "color": "#087b00"
+  },
+  {
+    "slug": "table",
+    "cat": "식탁 실감",
+    "group": "Feel the Green",
+    "title": "꿀벌이 장바구니 물가에 미치는 영향",
+    "pages": [
+      5
+    ],
+    "color": "#fff5d0"
+  },
+  {
+    "slug": "rice-cake",
+    "cat": "그 맛의 비하인드",
+    "group": "Meet the Green",
+    "title": "MZ 떡지순례 부르는 쫄깃한 매력, 굳지 않는 떡 기술",
+    "pages": [
+      6
+    ],
+    "color": "#ffe7a0"
+  },
+  {
+    "slug": "market-science",
+    "cat": "일상 속 숨은 농업과학 찾기",
+    "group": "Meet the Green",
+    "title": "설 시장 풍경 속 숨은 농업과학을 찾아라!",
+    "pages": [
+      7
+    ],
+    "color": "#7d5ba3"
+  },
+  {
+    "slug": "beauty",
+    "cat": "트렌드 × 그린",
+    "group": "Enjoy the Green",
+    "title": "바르지 말고 드세요! 먹는 뷰티가 뜬다",
+    "pages": [
+      8
+    ],
+    "color": "#ffe800"
+  },
+  {
+    "slug": "baseball",
+    "cat": "직관은 핑계고! 야구푸드 로컬투어",
+    "group": "Enjoy the Green",
+    "title": "개막 전에 짜 두는 야구 푸드 & 로컬투어 리스트",
+    "pages": [
+      9
+    ],
+    "color": "#369b42"
+  },
+  {
+    "slug": "strawberry",
+    "cat": "취향 저격 품종 찾기",
+    "group": "Enjoy the Green",
+    "title": "당신의 딸기 취향은?!",
+    "pages": [
+      11
+    ],
+    "color": "#fa5d65"
+  },
+  {
+    "slug": "healing",
+    "cat": "치유농장",
+    "group": "Live the Green",
+    "title": "꽃이 진 계절에도 꽃차가 피어나는 서릿골 꽃 정원",
+    "pages": [
+      12
+    ],
+    "color": "#fcf9e9"
+  },
+  {
+    "slug": "fact-check",
+    "cat": "그린 팩트체크",
+    "group": "Live the Green",
+    "title": "올봄 농산물 값 폭등할까?",
+    "pages": [
+      13
+    ],
+    "color": "#f2e4e5"
+  }
+]

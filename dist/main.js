@@ -25,12 +25,12 @@ const stories = [
     body: '계절이 바뀌기 시작하는 2월, 농가에서 살펴볼 영농 이슈를 소개합니다.'
   },
   {
-    group: 'meet', navigation: 'culture', category: '그 맛의 비하인드', title: '굳지 않는 떡의 비밀',
+    group: 'meet', navigation: 'culture', href: 'articles/rice-cake.html', category: '그 맛의 비하인드', title: '굳지 않는 떡의 비밀',
     lead: '떡지순례를 부르는 농업기술', image: 'rice-cake.webp', alt: '떡 이야기 원고 사진',
     body: '굳지 않는 떡은 어떻게 만들까요? 익숙한 먹거리의 식감을 지켜주는 농업기술을 살펴봅니다.'
   },
   {
-    group: 'meet', navigation: 'culture', category: '일상 속 숨은 농업과학 찾기', title: '설 시장 속 농업과학을 찾아라!',
+    group: 'meet', navigation: 'culture', href: 'articles/market-science.html', category: '일상 속 숨은 농업과학 찾기', title: '설 시장 속 농업과학을 찾아라!',
     lead: '일상 속 숨은 농업과학 찾기', image: 'market.webp', alt: '농업과학 찾기 시안',
     body: '설 명절 시장에서 만나는 농산물과 먹거리에는 어떤 농업과학이 숨어 있을까요? 장바구니에 담는 익숙한 먹거리부터 살펴봅니다.'
   },
@@ -44,22 +44,22 @@ const stories = [
     lead: '콘텐츠 준비 중', body: '원고가 확정되면 이곳에서 읽을 수 있습니다.', pending: true
   },
   {
-    group: 'enjoy', navigation: 'culture', id: 'beauty', category: '트렌드 × 그린', title: '바르지 말고 드세요! 먹는 뷰티가 뜬다',
+    group: 'enjoy', navigation: 'culture', id: 'beauty', href: 'articles/beauty.html', category: '트렌드 × 그린', title: '바르지 말고 드세요! 먹는 뷰티가 뜬다',
     lead: '농산물이 만난 새로운 식품 트렌드', image: 'trend.webp', alt: '먹는 뷰티 기사 이미지',
     body: '음료부터 간편하게 먹는 제품까지, 식탁으로 들어온 뷰티 트렌드를 농식품의 관점에서 살펴봅니다.'
   },
   {
-    group: 'enjoy', navigation: 'culture', id: 'baseball', category: '직관은 핑계고! 야구푸드 로컬투어', title: '직관은 핑계고! 야구푸드 로컬투어',
+    group: 'enjoy', navigation: 'culture', id: 'baseball', href: 'articles/baseball.html', category: '직관은 핑계고! 야구푸드 로컬투어', title: '직관은 핑계고! 야구푸드 로컬투어',
     lead: '개막 전에 챙기는 야구 푸드와 로컬투어', image: 'baseball.webp', alt: '경기장에서 즐기는 야구장 먹거리',
     body: '경기장에 가는 길에 만날 수 있는 지역의 맛을 소개합니다. 야구 관람과 함께 즐길 로컬푸드를 만나 보세요.'
   },
   {
-    group: 'enjoy', navigation: 'life', id: 'strawberry', href: 'https://hodupunctum-creator.github.io/greenmagazine/', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
+    group: 'enjoy', navigation: 'life', id: 'strawberry', href: 'articles/strawberry.html', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
     lead: '설향부터 금실까지, 여섯 가지 딸기', image: 'strawberry.webp', alt: '신선한 딸기',
     body: '설향, 킹스베리, 아리향, 비타베리, 죽향, 금실. 비슷해 보이는 딸기도 품종마다 생김새와 향, 식감이 다릅니다.'
   },
   {
-    group: 'live', navigation: 'life', id: 'healing', category: '치유농장', title: '겨울에도 꽃차가 피어나는 치유농장 온유원',
+    group: 'live', navigation: 'life', id: 'healing', href: 'articles/healing.html', category: '치유농장', title: '겨울에도 꽃차가 피어나는 치유농장 온유원',
     lead: '농촌에서 보내는 느긋한 하루', image: 'farm.webp', alt: '치유농장 온유원 풍경',
     body: '온유원에서는 겨울에도 꽃차를 만날 수 있습니다. 농장의 풍경과 꽃을 매개로 일상에 쉼을 더하는 치유농장 이야기입니다.'
   },
