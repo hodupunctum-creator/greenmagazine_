@@ -31,7 +31,7 @@ const stories = [
   },
   {
     group: 'meet', navigation: 'culture', href: 'market-science.html', category: '일상 속 숨은 농업과학 찾기', title: '설 시장 속 농업과학을 찾아라!',
-    lead: '일상 속 숨은 농업과학 찾기', image: 'market.webp', alt: '농업과학 찾기 시안',
+    lead: '일상 속 숨은 농업과학 찾기', image: '../articles/visuals/market.webp', alt: '농업과학 찾기 시안',
     body: '설 명절 시장에서 만나는 농산물과 먹거리에는 어떤 농업과학이 숨어 있을까요? 장바구니에 담는 익숙한 먹거리부터 살펴봅니다.'
   },
   {
