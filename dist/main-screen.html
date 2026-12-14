@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="농촌진흥청 그린매거진 2027년 2월호. 농업기술과 우리 식탁, 농촌의 이야기를 만납니다.">
+  <meta name="theme-color" content="#163a2a">
+  <title>그린매거진 | 한 화면 메인 시안</title>
+  <link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=1212">
+  <script src="main.js?v=1212" defer></script>
+<link rel="stylesheet" href="main-screen.css?v=1">
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <div class="first-screen" id="top">
+<header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="#top" aria-label="그린매거진 홈, 2027년 2월호">
+        <img src="media/greenmagazine-wordmark.png" width="188" height="42" alt="그린매거진">
+        <span class="brand-issue" lang="en">February 2027</span>
+      </a>
+      <nav aria-label="섹션 메뉴">
+        <details class="menu" data-category="next">
+          <summary>그린 Next</summary>
+          <ul class="menu-panel"><li><a class="section-link" href="#feel">Feel the Green으로 이동</a></li></ul>
+        </details>
+        <details class="menu" data-category="special">
+          <summary>그린 Special</summary>
+          <ul class="menu-panel"><li><a class="section-link" href="#feature-card">전지적 농업기술 시점 배너로 이동</a></li></ul>
+        </details>
+        <details class="menu" data-category="people">
+          <summary>그린 People</summary>
+          <ul class="menu-panel"><li><a class="section-link" href="#live">Live the Green으로 이동</a></li></ul>
+        </details>
+        <details class="menu" data-category="life">
+          <summary>그린 Life</summary>
+          <ul class="menu-panel"><li><a class="section-link" href="#live">Live the Green으로 이동</a></li></ul>
+        </details>
+        <details class="menu" data-category="culture">
+          <summary>그린 Culture</summary>
+          <ul class="menu-panel"><li><a class="section-link" href="#enjoy">Enjoy the Green으로 이동</a></li><li><a class="section-link" href="#meet">Meet the Green으로 이동</a></li></ul>
+        </details>
+      </nav>
+      <div class="reading-tools" aria-label="읽기 도구">
+        <div class="audio-tool" aria-label="음성으로 듣기">
+          <span class="audio-label">음성으로 듣기</span>
+          <audio id="issue-audio" preload="auto" data-src="media/issue-intro.mp3"></audio>
+          <div class="audio-player" role="group" aria-label="2월호 소개 음성 재생기">
+            <button type="button" id="listen-toggle" aria-label="2월호 소개 음성 재생" disabled><span id="audio-icon" class="media-glyph" data-state="play" aria-hidden="true"></span></button>
+            <span id="audio-time" class="audio-time">0:00</span>
+            <input id="audio-seek" class="audio-seek" type="range" min="0" max="1" value="0" step="0.1" aria-label="음성 재생 위치" disabled>
+          </div>
+        </div>
+        <a href="articles/issue.html">이번 호 보기</a><a href="https://rda.go.kr/board/board.do?mode=list&amp;prgId=syb_webzineEntry">지난호 보기</a>
+        <button type="button" id="text-toggle" aria-pressed="false">큰글씨</button>
+        <button type="button" id="theme-toggle" aria-pressed="false">다크모드</button>
+        <p id="reading-status" role="status" hidden></p>
+      </div>
+    </div>
+  </header>
+
+  
+    <section class="hero" aria-labelledby="hero-title">
+      <video id="hero-video" muted loop playsinline preload="metadata" poster="media/bee-poster.webp?v=2" aria-label="벌통을 살피는 양봉 작업자와 꽃에 앉은 벌"><source src="media/bee-loop.mp4?v=2" type="video/mp4"></video>
+      <div class="hero-copy">
+        <p class="hero-subtitle">꿀벌에서 시작해, 식탁으로 이어지는 이야기</p>
+        <h1 id="hero-title">Feel the <em>Green.</em></h1>
+        <p class="hero-issue">그린매거진 2027년 2월호</p>
+      </div>
+      <a class="scroll-cue" href="#feel"><span>아래로 스크롤</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+<button class="hero-control" type="button" id="video-toggle" aria-label="메인 영상 재생"><span id="video-icon" class="media-glyph" data-state="play" aria-hidden="true"></span></button>
+    </section>
+
+    <section class="keywords" aria-label="2월호 키워드">
+      <div class="ticker-window">
+        <div class="ticker-row"><div class="ticker-track" data-tag-row="0"></div></div>
+        <div class="ticker-row"><div class="ticker-track reverse" data-tag-row="1"></div></div>
+      </div>
+      <button class="ticker-control" type="button" id="ticker-toggle" aria-label="해시태그 움직임 일시정지"><span id="ticker-icon" class="media-glyph" data-state="pause" aria-hidden="true"></span></button>
+    </section>
+
+    </div>
+<main id="main">
+<section class="section feel" id="feel" aria-labelledby="feel-title">
+      <div class="container">
+        <div class="section-head"><h2 id="feel-title">Feel the Green</h2></div>
+        <div class="feel-stage" id="feel-cards"></div>
+        <div class="feature-band" id="feature-card"></div>
+      </div>
+    </section>
+    <section class="section meet" id="meet" aria-labelledby="meet-title">
+      <div class="container">
+        <div class="section-head"><h2 id="meet-title">Meet the Green</h2></div>
+        <div class="meet-grid" id="meet-cards"></div>
+      </div>
+    </section>
+    <section class="section enjoy" id="enjoy" aria-labelledby="enjoy-title">
+      <div class="container enjoy-panel">
+        <div class="section-head"><h2 id="enjoy-title">Enjoy the Green</h2></div>
+        <div class="enjoy-spread">
+          <article class="card card--enjoy-lead">
+            <div class="image-wrap"><img src="media/trend.webp" alt="먹는 뷰티 기사 이미지" loading="lazy"></div>
+            <div class="card-copy">
+              <p class="card-tag">트렌드 × 그린</p>
+              <h3><a class="card-link" href="articles/beauty.html" data-story="beauty">바르지 말고 드세요! 먹는 뷰티가 뜬다</a></h3>
+            </div>
+          </article>
+          <div class="enjoy-side">
+            <article class="card card--enjoy-brief">
+              <div class="image-wrap"><img src="media/baseball.webp" alt="경기장에서 즐기는 야구장 먹거리" loading="lazy"></div>
+              <div class="card-copy">
+                <p class="card-tag">야구푸드 로컬투어</p>
+                <h3><a class="card-link" href="articles/baseball.html" data-story="baseball">직관은 핑계고! 야구푸드 로컬투어</a></h3>
+              </div>
+            </article>
+            <article class="card card--enjoy-brief card--pending">
+              <div class="card-copy">
+                <h3><button class="card-link" type="button" data-story="celebrity">셀럽의 식탁</button></h3>
+                <p class="card-lead">콘텐츠 준비 중</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="enjoy-banner" id="enjoy-feature">
+          <article class="card card--enjoy-banner">
+            <div class="image-wrap"><img src="media/berry-code-thumbnail.png" alt="Berry Code 딸기 취향 테스트, 분홍 배경에 네 가지 딸기 사진" loading="lazy"></div>
+            <div class="card-copy">
+              <p class="card-tag">취향 저격 품종 찾기</p>
+              <h3>나만의 딸기 취향 찾기</h3>
+              <p class="berry-editorial"><a href="articles/strawberry.html">딸기 품종 이야기 읽기</a></p><p class="berry-tags">#취향저격 #우리딸기 #딸기품종테스트</p>
+              <a class="berry-cta" href="https://hodupunctum-creator.github.io/greenmagazine/" data-story="strawberry">테스트 시작하기</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section live" id="live" aria-labelledby="live-title">
+      <div class="container">
+        <div class="section-head"><h2 id="live-title">Live the Green</h2></div>
+        <div class="live-gallery" id="live-cards">
+          <article class="card">
+            <div class="image-wrap"><img src="media/farm.webp" alt="치유농장 온유원 풍경" loading="lazy"></div>
+            <div class="card-copy">
+              <p class="card-tag">치유농장</p>
+              <h3><a class="card-link" href="articles/healing.html" data-story="healing">겨울에도 꽃차가 피어나는 치유농장 온유원</a></h3>
+            </div>
+          </article>
+          <article class="card">
+            <div class="image-wrap"><img src="media/farmer.webp" alt="서유채농장의 시설과 재배 작물" loading="lazy"></div>
+            <div class="card-copy">
+              <p class="card-tag">귀농·귀촌 스토리</p>
+              <h3><button class="card-link" type="button" data-story="aquaponics">아쿠아포닉스로 귀농의 길을 열다</button></h3>
+            </div>
+          </article>
+          <article class="card">
+            <div class="image-wrap"><img src="articles/media/fact-illustration.png" alt="날씨 피해와 농산물 가격을 살펴보는 일러스트" loading="lazy"></div>
+            <div class="card-copy">
+              <p class="card-tag">그린 팩트체크</p>
+              <h3><a class="card-link" href="articles/fact-check.html" data-story="strawberry-price">올봄 농산물 값 폭등할까?</a></h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-contact">
+      <div class="container contact-inner">
+        <div class="contact-item"><p>농업기술의 모든 궁금증을 상담해 드립니다</p><a class="contact-number" href="tel:0632381000">063-238-1000</a><span>평일 09:00–18:00</span></div>
+        <div class="contact-item"><p>전국 어디서나 농업기술 상담</p><a class="contact-number" href="tel:15448572">1544-8572</a><span>점심시간 12:00–13:00 · 주말 및 공휴일 휴무</span></div>
+        <div class="footer-social" aria-label="공식 소셜 미디어">
+          <a href="https://blog.naver.com/rda2448" aria-label="농촌진흥청 공식 블로그"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v12H9l-4 4V4Z"/><path d="M9 8h6M9 12h4"/></svg><span>블로그</span></a>
+          <a href="https://www.instagram.com/greenmagazine_rda/" aria-label="그린매거진 인스타그램"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg><span>인스타그램</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <a class="footer-agency" href="https://www.rda.go.kr/">농촌진흥청<span>Rural Development Administration</span></a>
+      <div class="footer-address"><p>(우)54875 전북특별자치도 전주시 덕진구 농생명로 300</p><p>대표전화 063-238-1000 · 팩스 063-238-1766</p><p class="copyright">© Rural Development Administration. All rights reserved.</p></div>
+      <a class="footer-subscribe" href="https://www.rda.go.kr/event/mailling/index.jsp"><span class="envelope-icon" aria-hidden="true"></span>구독 신청</a>
+    </div>
+  </footer>
+
+  <dialog class="article-dialog" id="article" aria-labelledby="article-title">
+    <form method="dialog" class="article-actions"><button aria-label="기사 닫기">닫기 <span aria-hidden="true">×</span></button></form>
+    <article>
+      <div class="article-heading"><p id="article-category"></p><h2 id="article-title"></h2><p id="article-lead"></p></div>
+      <img id="article-image" alt="">
+      <div class="article-body" id="article-body"></div>
+    </article>
+  </dialog>
+</body>
+</html>
