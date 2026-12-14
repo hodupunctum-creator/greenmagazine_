@@ -12,3 +12,24 @@
 @keyframes hint-pulse{50%{background:#fff091a0}}
 @media(max-width:760px){.game-intro{grid-template-columns:1fr;padding:40px 26px;gap:35px}.intro-art{width:230px;order:2}.intro-copy h1{font-size:42px}.game-kicker{font-size:12px}.intro-copy>p:not(.game-kicker){font-size:16px}.intro-copy h1 br:nth-child(2){display:none}.how-to{font-size:14px}.mission-stamp{width:95px;height:95px;left:-20px;top:-15px;font-size:15px}.mission-stamp b{font-size:18px}.play-heading{padding:12px 16px}.play-heading>div{display:block}.play-heading span{font-size:11px}.play-heading h2{font-size:18px;margin-top:4px}.mission-tray{gap:12px;padding:14px 12px}.progress-label{flex-basis:65px}.progress-label>span{font-size:10px}.progress-label>strong{font-size:25px}.progress-label small{font-size:14px}.clue-list{display:flex;overflow-x:auto;gap:14px;padding:2px 3px 8px;scrollbar-width:thin}.clue{flex:0 0 65px;font-size:11px}.clue-pic{width:56px;height:56px}.map-tools{right:10px;bottom:10px}.scene-caption{font-size:11px;padding:6px 12px;top:10px}.market-game dialog{padding:28px 24px}.discovery-dialog h2{font-size:24px}.discovery-dialog #discovery-copy{font-size:16px}.play-screen{height:max(500px,calc(100svh - var(--header-height)))}}
 @media(prefers-reduced-motion:reduce){.spot.hinted{animation:none}}
+
+/* Direct-entry picture search with the supplied side-by-side guide. */
+.play-screen{height:max(600px,calc(100svh - var(--header-height)))}
+.game-board{position:relative;min-height:0;display:grid;grid-template-columns:54% 46%;background:#eee8d3;background-image:radial-gradient(#b6a88e50 1px,transparent 1px);background-size:8px 8px;padding:8px 4% 56px;gap:0}
+.game-board .scene{background:none;height:100%;min-height:0;overflow:hidden}
+.game-board .scene-caption{top:5px;font-size:11px;padding:6px 13px}
+.market-guide{align-self:center;justify-self:center;background:#7957a2;color:white;padding:24px 28px;width:95%;max-width:500px;max-height:100%;overflow:auto}
+.market-guide .game-kicker{font-size:12px;margin:0 0 20px}
+.market-guide h1{font-size:clamp(29px,3.2vw,44px);font-weight:850;letter-spacing:-.055em;line-height:1.13;margin:0 0 20px;word-break:keep-all}
+.market-guide h1 em{font-style:normal;color:#f5ee96}
+.market-guide>p:not(.game-kicker){font-size:13px;line-height:1.8;margin:14px 0;word-break:keep-all}
+.market-guide .how-to{font-size:11px;gap:8px;padding:14px 0 0;margin:15px 0 0;border-bottom:0}
+.market-guide .how-to b{margin-right:10px}
+.game-board .map-tools{right:16px;bottom:12px}
+.mission-tray{padding-top:14px;padding-bottom:14px}
+#game-help .how-to{color:#38224e;border-color:#d7c6df;font-size:15px}
+#game-help .how-to b{color:#7957a2}
+#game-help>p{font-size:16px;line-height:1.8}
+@media(min-width:1400px) and (min-height:850px){.market-guide{padding:32px}.market-guide h1{font-size:48px}.market-guide>p:not(.game-kicker){font-size:15px}.market-guide .how-to{font-size:13px}}
+@media(max-width:760px){.play-screen{height:auto;min-height:0;grid-template-rows:auto auto auto}.game-board{grid-template-columns:1fr;padding:8px 14px 60px;gap:20px}.game-board .scene{height:480px;min-height:360px}.market-guide{width:100%;max-width:500px;max-height:none;padding:24px}.market-guide h1{font-size:34px}.market-guide h1 br{display:none}.market-guide h1 em:before{content:' '}.market-guide .game-kicker{font-size:11px}.market-guide .how-to{font-size:12px}.mission-tray{position:sticky;bottom:0;z-index:5;box-shadow:0 -3px 15px #38224e18}.game-board .map-tools{right:14px}.game-board .scene-caption{font-size:10px}}
+@media(min-width:761px){.play-screen{height:max(720px,calc(100svh - var(--header-height)))}}

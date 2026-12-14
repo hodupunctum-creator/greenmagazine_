@@ -23,7 +23,7 @@ const marketItems = [{"id": 0, "title": "굳지 않는 떡 기술", "short": "�
   function resize() { $('market-game').style.setProperty('--header-height',document.querySelector('.masthead').offsetHeight+'px'); if (!$('play-screen').hidden) fit(); }
   new ResizeObserver(resize).observe(document.querySelector('.masthead'));
   new ResizeObserver(() => { if (!$('play-screen').hidden) fit(); }).observe(scene);
-  function start() { $('game-intro').hidden=true; $('play-screen').hidden=false; window.scrollTo(0,0); requestAnimationFrame(() => { resize(); scene.focus({preventScroll:true}); }); }
+  function start() { window.scrollTo(0,0); requestAnimationFrame(() => { resize(); scene.focus({preventScroll:true}); }); }
   function reset() { found.clear(); render(); zoom=1; px=py=0; spots.forEach(e=>e.classList.remove('hinted')); $('finish').close(); dialog.close(); start(); }
   function show(id,discover=false) {
     current=id; const item=marketItems[id];
@@ -36,8 +36,9 @@ const marketItems = [{"id": 0, "title": "굳지 않는 떡 기술", "short": "�
     $('discovery-next').textContent=found.size===7?'발견 결과 보기':found.has(id)?'계속 찾아보기':'그림에서 찾아보기';
     dialog.showModal();
   }
-  $('start-game').onclick=start;
-  $('help-game').onclick=()=>{ $('play-screen').hidden=true; $('game-intro').hidden=false; $('start-game').textContent='이어서 찾기'; window.scrollTo(0,0); };
+  $('help-game').onclick=()=>$('game-help').showModal();
+  $('close-help').onclick=()=>$('game-help').close();
+  $('continue-game').onclick=()=>$('game-help').close();
   $('restart-game').onclick=reset; $('finish-replay').onclick=reset;
   $('show-result').onclick=()=>$('finish').showModal();
   $('close-finish').onclick=()=>$('finish').close();
@@ -69,5 +70,6 @@ const marketItems = [{"id": 0, "title": "굳지 않는 떡 기술", "short": "�
   spots.forEach((e,i)=>e.addEventListener('click',event=>{if(event.detail===0)show(i,true);}));
   scene.addEventListener('keydown',e=>{if(e.target!==scene)return;const actions={'+':()=>changeZoom(zoom*1.4),'-':()=>changeZoom(zoom/1.4),ArrowLeft:()=>px+=40,ArrowRight:()=>px-=40,ArrowUp:()=>py+=40,ArrowDown:()=>py-=40};if(actions[e.key]){e.preventDefault();actions[e.key]();position();}});
   render();
+  requestAnimationFrame(resize);
 })();
 
