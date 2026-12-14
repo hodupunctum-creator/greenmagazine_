@@ -100,6 +100,16 @@ body.large #content{--body-size:22px}
 #content .trip .food-sprite{width:220px;max-width:100%;margin:auto}
 #content .food-image-note{max-width:1160px;margin:auto;padding:12px 30px;text-align:right;color:#667360;font-size:12px}
 @media(max-width:760px){#content .stadium-hero{min-height:680px;aspect-ratio:auto}#content .stadium-art{object-fit:cover;object-position:center bottom}#content .stadium-title{top:25px;left:22px}#content .stadium-title>p:first-child{font-size:10px;margin-bottom:20px}#content .stadium-title>span{font-size:16px}#content .stadium-title h1{font-size:32px;margin-top:8px}#content .stadium-title>p:last-child{font-size:12px}#content .stadium-food{width:25%}#content .stadium-food .food-sprite{width:100%}#content .stadium-food-label{font-size:10px;padding:3px 5px}#content .spot-food-0,#content .spot-food-1{top:32%}#content .spot-food-2{top:31%}#content .spot-food-4{top:54%}#content .spot-food-5{top:54%}#content .food-grid .food-sprite{margin-bottom:15px}#content .food-image-note{font-size:10px;padding:10px 22px}}
+#content .stadium-hero{aspect-ratio:830/650}
+#content .stadium-title{top:3%;left:3%}
+#content .stadium-title>p:first-child{margin-bottom:10px}
+#content .stadium-title h1{font-size:clamp(32px,3.7vw,54px);margin:5px 0}
+#content .stadium-food{width:17%;transform:translateY(-8%)}
+#content .spot-food-0,#content .spot-food-1{top:18%}
+#content .spot-food-2{top:15%}
+#content .spot-food-3,#content .spot-food-4,#content .spot-food-5{top:40%}
+#content .spot-food-6,#content .spot-food-7,#content .spot-food-8{top:69%}
+@media(max-width:760px){#content .stadium-hero{min-height:570px;aspect-ratio:auto}#content .stadium-food{width:23%}#content .spot-food-0,#content .spot-food-1{top:25%}#content .spot-food-2{top:23%}#content .spot-food-3,#content .spot-food-4,#content .spot-food-5{top:45%}#content .spot-food-6,#content .spot-food-7,#content .spot-food-8{top:70%}}
 
 .produce-sprite{display:block;aspect-ratio:1;background-image:url('visuals/produce-hd.png');background-size:200% 400%;background-repeat:no-repeat;background-position:var(--produce-x) var(--produce-y);width:100%}
 #content.beauty .beauty-collage{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:30px 10px;height:auto;align-content:center}

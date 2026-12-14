@@ -385,3 +385,15 @@ img { display: block; width: 100%; }
 .agri-copy .feature-tags{margin:14px 0}
 @media(max-width:760px){.feel-stage{gap:9px}.feel-stage .card--feel-photo .card-copy{padding:26px 10px 10px;gap:5px}.feel-stage .card--feel-photo .card-copy h3{font-size:14px}.feel-stage .card--feel-photo .card-tag{font-size:10px!important;padding:3px 6px}.agri-feature{height:245px}.agri-poster{width:155px;margin-top:30px}.agri-copy h3{font-size:22px}.enjoy-spread{gap:12px}}
 @media(max-width:460px){.agri-feature{height:220px;grid-template-columns:35% 1fr;gap:5%;padding:0 4%}.agri-poster{width:120px;margin-top:30px}.agri-copy h3{font-size:18px}.agri-copy .feature-label{font-size:10px}.agri-copy .feature-tags{font-size:10px}.agri-copy .feature-action{font-size:11px;padding:8px}.feel-stage .card--feel-photo .card-copy h3{font-size:11px}.feel-stage .card--feel-photo .card-tag{font-size:8px!important}}
+.enjoy-spread .baseball-thumb{overflow:hidden;background:#22863b}
+.enjoy-spread .baseball-thumb>img{object-fit:cover!important;object-position:center 60%!important}
+.baseball-thumb:after{content:'';position:absolute;inset:0;background:linear-gradient(#113f2c85,transparent 46%,#113f2c32);pointer-events:none}
+.baseball-thumb>strong{position:absolute;z-index:2;top:7%;left:6%;color:#fff;font-size:clamp(15px,2vw,27px);line-height:1.22;letter-spacing:-.04em;text-shadow:0 2px 5px #103d2bb0}
+.baseball-thumb .thumb-food{position:absolute;z-index:1;width:27%;aspect-ratio:1;background-image:url('articles/visuals/stadium-foods-hd.png');background-size:300% 400%;background-repeat:no-repeat;filter:drop-shadow(0 6px 5px #072c1a68)}
+.baseball-thumb .thumb-food-chicken{left:2%;bottom:9%;background-position:0 0}
+.baseball-thumb .thumb-food-dumpling{right:4%;bottom:6%;background-position:50% 33.333%}
+.baseball-thumb .thumb-food-ball{right:5%;top:7%;width:18%;background-image:url('articles/visuals/baseball-bread.webp');background-size:contain;background-position:center}
+@media(max-width:640px){.baseball-thumb>strong{font-size:15px}.baseball-thumb .thumb-food{width:23%}}
+.masthead nav{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mega-menu-inner{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:640px){.masthead nav{grid-template-columns:repeat(4,minmax(0,1fr))}.mega-menu-inner{grid-template-columns:repeat(2,minmax(0,1fr))}}
