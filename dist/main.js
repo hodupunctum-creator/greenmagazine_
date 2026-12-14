@@ -1,17 +1,17 @@
 const stories = [
   {
     group: 'feel', navigation: 'next', layout: 'feel-photo', href: 'articles/beesion.html', category: '기술 직감', title: '꿀벌 해충을 찾는 AI, 비전(BeeSion)',
-    lead: '국립농업과학원 김수배 연구사', image: 'edition/beesion.svg', alt: '비전 장치와 김수배 농업연구사',
+    lead: '국립농업과학원 김수배 연구사', image: 'beesion.webp', alt: '비전 장치와 김수배 농업연구사',
     body: '벌통을 살피는 새로운 도구는 어떻게 만들어졌을까요? 꿀벌에게 피해를 주는 응애를 AI로 찾아내는 기술, 비전(BeeSion)을 개발한 김수배 연구사를 만납니다.'
   },
   {
     group: 'feel', navigation: 'next', layout: 'feel-photo', href: 'articles/farm.html', category: '농가 체감', title: '꿀벌 건강검진, 비전으로 30초면 끝!',
-    lead: 'BeeSion 실증 양봉농가 이종윤 대표', image: 'edition/farm.svg', alt: '비전을 사용하는 이종윤 대표',
+    lead: 'BeeSion 실증 양봉농가 이종윤 대표', image: '../articles/visuals/beekeeper.webp', alt: '비전을 사용하는 이종윤 대표',
     body: '양봉 현장에서 새로운 기술을 쓰면 무엇이 달라질까요? BeeSion 실증에 참여한 이종윤 대표의 이야기를 통해 꿀벌을 돌보는 하루를 들여다봅니다.'
   },
   {
     group: 'feel', navigation: 'next', layout: 'feel-photo', href: 'articles/table.html', category: '식탁 실감', title: '딸기 한 팩이 식탁에 오르기까지',
-    lead: '꽃가루받이에서 시작해 식탁으로 이어지는 이야기', image: 'edition/table.svg', alt: '꿀벌과 딸기꽃 일러스트',
+    lead: '꽃가루받이에서 시작해 식탁으로 이어지는 이야기', image: '../articles/visuals/berry-seolhyang.webp', alt: '꿀벌과 딸기꽃 일러스트',
     body: '달콤한 딸기가 열리기까지 농가와 꿀벌은 각각 어떤 일을 할까요? 딸기꽃의 꽃가루받이부터 수확까지, 제철 딸기 한 팩이 식탁에 오르는 길을 따라갑니다.'
   },
   {
@@ -31,7 +31,7 @@ const stories = [
   },
   {
     group: 'meet', navigation: 'culture', href: 'articles/market-science.html', category: '일상 속 숨은 농업과학 찾기', title: '설 시장 속 농업과학을 찾아라!',
-    lead: '일상 속 숨은 농업과학 찾기', image: 'market-wide.svg', alt: '농업과학 찾기 시안',
+    lead: '일상 속 숨은 농업과학 찾기', image: '../articles/visuals/market-illustration-hd.png', alt: '농업과학 찾기 시안',
     body: '설 명절 시장에서 만나는 농산물과 먹거리에는 어떤 농업과학이 숨어 있을까요? 장바구니에 담는 익숙한 먹거리부터 살펴봅니다.'
   },
   {

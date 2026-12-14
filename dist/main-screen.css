@@ -12,3 +12,11 @@ html{scroll-behavior:smooth}
 @media(max-width:40rem){.first-screen .hero h1{font-size:clamp(2.5rem,10vw,4rem)}.first-screen .hero-copy{padding-bottom:3rem}.scroll-cue{font-size:.75rem;bottom:.7rem}}
 @media(max-height:520px){.first-screen .hero-copy{padding:.5rem 1rem 2rem}.first-screen .hero h1{font-size:clamp(2rem,8vh,3rem);margin:.1em 0}.first-screen .hero-subtitle,.first-screen .hero-issue{font-size:.75rem}.first-screen .scroll-cue{bottom:.2rem}.first-screen .ticker-window{padding-block:.35rem;gap:.25rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Let the main video run behind the softly separated menu bar. */
+.first-screen{position:relative;grid-template-rows:minmax(0,1fr) auto}
+.first-screen .masthead{position:absolute;top:0;left:0;right:0;z-index:50;background:#f8faf7d9;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff77}
+.first-screen .masthead-inner{background:transparent}
+.first-screen .hero{grid-row:1}
+.first-screen .hero-copy{padding-top:105px}
+@media(max-width:640px){.first-screen .hero-copy{padding-top:145px}.first-screen .masthead{background:#f8faf7e8}}
