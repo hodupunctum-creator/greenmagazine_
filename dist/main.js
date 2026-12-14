@@ -26,17 +26,17 @@ const stories = [
   },
   {
     group: 'meet', navigation: 'culture', href: 'articles/rice-cake.html', category: '그 맛의 비하인드', title: '굳지 않는 떡의 비밀',
-    lead: '떡지순례를 부르는 농업기술', image: 'edition/rice-cake.svg', alt: '떡 이야기 원고 사진',
+    lead: '떡지순례를 부르는 농업기술', image: 'rice-cake-wide.png', alt: '떡 이야기 원고 사진',
     body: '굳지 않는 떡은 어떻게 만들까요? 익숙한 먹거리의 식감을 지켜주는 농업기술을 살펴봅니다.'
   },
   {
     group: 'meet', navigation: 'culture', href: 'articles/market-science.html', category: '일상 속 숨은 농업과학 찾기', title: '설 시장 속 농업과학을 찾아라!',
-    lead: '일상 속 숨은 농업과학 찾기', image: 'edition/market-science.svg', alt: '농업과학 찾기 시안',
+    lead: '일상 속 숨은 농업과학 찾기', image: 'market-wide.svg', alt: '농업과학 찾기 시안',
     body: '설 명절 시장에서 만나는 농산물과 먹거리에는 어떤 농업과학이 숨어 있을까요? 장바구니에 담는 익숙한 먹거리부터 살펴봅니다.'
   },
   {
     group: 'meet', navigation: 'special', category: '대체불가 K-farming', title: '아프리카 논에서 한국 기술이 자란다',
-    lead: '아프리카의 벼농사와 한국 농업기술',
+    lead: '아프리카의 벼농사와 한국 농업기술', image: 'k-farming-wide.png', alt: '논에서 벼를 살펴보는 농업인과 연구자 일러스트',
     body: '아프리카의 논에서 만나는 한국의 벼농사 기술을 소개합니다.'
   },
   {
@@ -246,7 +246,7 @@ fetch(issueAudio.dataset.src)
 function createStoryCard(story) {
   if (story.layout === 'feel-banner') {
     const banner = element('article', 'agri-feature');
-    banner.innerHTML = `<div class="agri-poster"><img src="media/beesion-detective-poster.png" alt="AI 탐정 비전의 특별한 수사, 딸기와 꿀벌, 돋보기를 든 탐정 캐릭터" loading="lazy"></div><div class="agri-copy"><p class="feature-label">전지적 농업기술 시점</p><h3>벌통 속 숨은 해충,<br>AI 탐정 비전의<br>특별한 수사</h3><p class="feature-tags">#스마트양봉 #꿀벌응애 #BeeSion</p><button class="feature-action" type="button">이야기 살펴보기 <span aria-hidden="true">→</span></button></div>`;
+    banner.innerHTML = `<div class="agri-poster"><img src="media/beesion-detective-poster.png" alt="AI 탐정 비전의 특별한 수사, 딸기와 꿀벌, 돋보기를 든 탐정 캐릭터" loading="lazy"></div><div class="agri-copy"><p class="feature-label">전지적 농업기술 시점</p><h3>벌통 속 숨은 해충,<br>AI 탐정 비전의 특별한 수사</h3><p class="feature-tags">#스마트양봉 #꿀벌응애 #BeeSion</p><button class="feature-action" type="button">이야기 살펴보기 <span aria-hidden="true">→</span></button></div>`;
     banner.querySelector('button').addEventListener('click', () => openArticle(story));
     return banner;
   }
