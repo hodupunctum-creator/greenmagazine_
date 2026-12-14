@@ -241,3 +241,38 @@ img { display: block; width: 100%; }
   .enjoy-spread .card--enjoy-brief .image-wrap { aspect-ratio: 1.62; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
+
+/* Matched photographic cover cards and two editorial feature banners. */
+.feel-stage{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.feel-stage .card--feel-photo{margin-top:0;min-height:0;aspect-ratio:3/4.3;transform:none}
+.feel-stage .card:nth-child(3){transform:none}
+.feel-stage .card--feel-photo .image-wrap{aspect-ratio:auto}
+.feel-stage .card--feel-photo .card-copy{padding:4rem 1.1rem 1.3rem;min-height:0;background:linear-gradient(transparent,#102018b8 32%,#102018f2)}
+.feel-stage .card--feel-photo .card-tag{color:#dfff94}
+.feel-stage .card--feel-photo h3{color:white}
+.feel-stage .card--feel-photo:first-child img{object-position:center 40%}
+.feature-band{display:block;padding:0;background:#eeece8}
+.agri-feature{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);align-items:center;gap:clamp(2rem,5vw,5rem);padding:clamp(2rem,4vw,3.5rem) clamp(1.5rem,5vw,4.5rem);color:#192222}
+.agri-poster{width:min(100%,290px);margin:auto;aspect-ratio:1122/1402;border:9px solid #232b29;border-radius:30px;overflow:hidden;box-shadow:0 12px 22px #15201b20}
+.agri-poster img{width:100%;height:100%;object-fit:contain}
+.feature-label{display:inline-block;margin:0 0 1rem;padding:.4rem .85rem;border-radius:2rem;background:#193b2b;color:white;font-size:.85rem;font-weight:750}
+.agri-copy h3,.berry-feature h3{margin:0;font-size:clamp(1.8rem,3.4vw,3rem);line-height:1.3;letter-spacing:-.045em;font-weight:800}
+.feature-tags{font-size:.95rem;margin:1.5rem 0 1.2rem;line-height:1.7}
+.feature-action{display:inline-flex;align-items:center;gap:1rem;border:0;border-radius:3px;background:#192522;color:white;padding:.85rem 1.15rem;font:700 1rem 'Pretendard Variable',sans-serif;cursor:pointer;text-decoration:none}
+.feature-action:hover{background:#315342}
+.enjoy-banner{background:#fff1ec}
+.berry-feature{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.25fr);gap:clamp(2rem,4vw,4rem);padding:clamp(1.5rem,4vw,3.5rem);align-items:center;color:#4b1720}
+.berry-feature .feature-label{background:#d8344f}
+.berry-feature-copy>p:not(.feature-label){line-height:1.75}
+.berry-feature .feature-action{background:#d52948}
+.berry-story-link{display:block;width:fit-content;margin-top:1rem;font-size:.9rem;text-decoration:underline;text-underline-offset:4px}
+.berry-preview{padding:1.5rem;background-color:#f5595e;background-image:linear-gradient(#ffffff22 1px,transparent 1px),linear-gradient(90deg,#ffffff22 1px,transparent 1px);background-size:25px 25px;min-width:0;color:white}
+.berry-preview-top{display:flex;justify-content:space-between;font-size:.65rem;font-weight:750;border-bottom:1px solid #ffffff80;padding-bottom:.7rem;color:#4b1720}
+.berry-preview>p{font-size:.85rem;margin:1.1rem 0 .4rem;font-weight:700}
+.berry-preview>strong{font-size:clamp(1.8rem,3vw,2.7rem);line-height:1.15;letter-spacing:-.05em;-webkit-text-stroke:1px #44191d;paint-order:stroke fill;text-shadow:2px 2px #44191d}
+.berry-preview-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem;margin-top:1.7rem}
+.berry-preview-notes>div{position:relative;background:white;color:#c82348;padding:.8rem .3rem .7rem;text-align:center}
+.berry-preview-notes>div::before{content:'';position:absolute;top:-7px;left:25%;width:50%;height:13px;background:#dc264899;transform:rotate(-8deg)}
+.berry-preview-notes img{height:72px;object-fit:contain;margin-bottom:.3rem}
+.berry-preview-notes b{display:block;font-size:1rem}.berry-preview-notes small{display:block;font-size:.65rem;line-height:1.4;margin-top:.3rem;color:#633137}
+@media(max-width:40rem){.feel-stage{grid-template-columns:1fr;gap:1rem;padding:1rem}.feel-stage .card--feel-photo{aspect-ratio:4/3}.feel-stage .card--feel-photo h3{font-size:1.3rem}.feel-stage .card--feel-photo .card-tag{font-size:.9rem}.agri-feature,.berry-feature{grid-template-columns:1fr;padding:1.75rem 1.25rem;gap:1.75rem}.agri-poster{width:220px}.agri-copy,.berry-feature-copy{text-align:center}.agri-copy h3,.berry-feature h3{font-size:1.9rem}.berry-story-link{margin-inline:auto}.berry-preview{max-width:440px;width:100%;margin:auto}.berry-preview>strong{font-size:2.7rem}}

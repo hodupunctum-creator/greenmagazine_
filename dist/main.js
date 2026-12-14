@@ -1,6 +1,6 @@
 const stories = [
   {
-    group: 'feel', navigation: 'next', href: 'articles/beesion.html', category: '기술 직감', title: '꿀벌 해충을 찾는 AI, 비전(BeeSion)',
+    group: 'feel', navigation: 'next', layout: 'feel-photo', href: 'articles/beesion.html', category: '기술 직감', title: '꿀벌 해충을 찾는 AI, 비전(BeeSion)',
     lead: '국립농업과학원 김수배 연구사', image: '../articles/media/researcher.png', alt: '비전 장치와 김수배 농업연구사',
     body: '벌통을 살피는 새로운 도구는 어떻게 만들어졌을까요? 꿀벌에게 피해를 주는 응애를 AI로 찾아내는 기술, 비전(BeeSion)을 개발한 김수배 연구사를 만납니다.'
   },
@@ -10,13 +10,13 @@ const stories = [
     body: '양봉 현장에서 새로운 기술을 쓰면 무엇이 달라질까요? BeeSion 실증에 참여한 이종윤 대표의 이야기를 통해 꿀벌을 돌보는 하루를 들여다봅니다.'
   },
   {
-    group: 'feel', navigation: 'next', href: 'articles/table.html', category: '식탁 실감', title: '딸기 한 팩이 식탁에 오르기까지',
+    group: 'feel', navigation: 'next', layout: 'feel-photo', href: 'articles/table.html', category: '식탁 실감', title: '딸기 한 팩이 식탁에 오르기까지',
     lead: '꽃가루받이에서 시작해 식탁으로 이어지는 이야기', image: '../articles/media/strawberry-art.png', alt: '꿀벌과 딸기꽃 일러스트',
     body: '달콤한 딸기가 열리기까지 농가와 꿀벌은 각각 어떤 일을 할까요? 딸기꽃의 꽃가루받이부터 수확까지, 제철 딸기 한 팩이 식탁에 오르는 길을 따라갑니다.'
   },
   {
     group: 'feature', navigation: 'special', layout: 'feel-banner', category: '전지적 농업기술 시점', title: '벌통 속 숨은 해충을 찾아라!',
-    lead: 'AI 탐정 비전의 특별한 수사', image: 'detective.webp', alt: '전지적 농업기술 시점 콘텐츠 시안',
+    lead: 'AI 탐정 비전의 특별한 수사', image: 'beesion-detective-poster.png', alt: '전지적 농업기술 시점 콘텐츠 시안',
     body: '벌통 속에 숨은 작은 해충을 찾아 나선 AI 탐정 비전. 꿀벌응애와 이를 찾아내는 농업기술을 살펴봅니다.'
   },
   {
@@ -248,6 +248,12 @@ fetch(issueAudio.dataset.src)
   .catch(showReadingError);
 
 function createStoryCard(story) {
+  if (story.layout === 'feel-banner') {
+    const banner = element('article', 'agri-feature');
+    banner.innerHTML = `<div class="agri-poster"><img src="media/beesion-detective-poster.png" alt="AI 탐정 비전의 특별한 수사, 딸기와 꿀벌, 돋보기를 든 탐정 캐릭터" loading="lazy"></div><div class="agri-copy"><p class="feature-label">전지적 농업기술 시점</p><h3>벌통 속 숨은 해충,<br>AI 탐정 비전의<br>특별한 수사</h3><p class="feature-tags">#스마트양봉 #꿀벌응애 #BeeSion</p><button class="feature-action" type="button">이야기 살펴보기 <span aria-hidden="true">→</span></button></div>`;
+    banner.querySelector('button').addEventListener('click', () => openArticle(story));
+    return banner;
+  }
   const card = element('article', story.layout ? `card card--${story.layout}` : 'card');
   if (story.image && story.layout !== 'feel-banner') {
     const frame = element('div', 'image-wrap');
