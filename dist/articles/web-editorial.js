@@ -1,3 +1,4 @@
+(() => {
 const progress = document.querySelector('.reading-progress i');
 function updateProgress() {
   const height = document.documentElement.scrollHeight - innerHeight;
@@ -22,3 +23,5 @@ document.querySelectorAll('.image-zoom').forEach(link => link.addEventListener('
   document.getElementById('zoom-art').src = link.href;
   dialog.showModal();
 }));
+
+})();

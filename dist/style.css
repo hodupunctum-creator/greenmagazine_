@@ -276,3 +276,17 @@ img { display: block; width: 100%; }
 .berry-preview-notes img{height:72px;object-fit:contain;margin-bottom:.3rem}
 .berry-preview-notes b{display:block;font-size:1rem}.berry-preview-notes small{display:block;font-size:.65rem;line-height:1.4;margin-top:.3rem;color:#633137}
 @media(max-width:40rem){.feel-stage{grid-template-columns:1fr;gap:1rem;padding:1rem}.feel-stage .card--feel-photo{aspect-ratio:4/3}.feel-stage .card--feel-photo h3{font-size:1.3rem}.feel-stage .card--feel-photo .card-tag{font-size:.9rem}.agri-feature,.berry-feature{grid-template-columns:1fr;padding:1.75rem 1.25rem;gap:1.75rem}.agri-poster{width:220px}.agri-copy,.berry-feature-copy{text-align:center}.agri-copy h3,.berry-feature h3{font-size:1.9rem}.berry-story-link{margin-inline:auto}.berry-preview{max-width:440px;width:100%;margin:auto}.berry-preview>strong{font-size:2.7rem}}
+
+/* Designed issue covers, composed from the supplied magazine artwork. */
+.card:has(img[src*="media/edition/"]),.card:has(img[src*="edition/"]){border-radius:0}
+.image-wrap:has(img[src*="edition/"]){aspect-ratio:4/5!important;height:auto;background:#f7f3e5}
+.image-wrap img[src*="edition/"]{width:100%;height:100%;object-fit:contain!important;object-position:center!important}
+.feel-stage .card--feel-photo{aspect-ratio:4/5}
+.feel-stage .card--feel-photo .image-wrap{height:100%}
+.feel-stage .card--feel-photo .card-copy{position:absolute;inset:0;margin:0;padding:0;background:none;min-height:0}
+.feel-stage .card--feel-photo .card-copy h3,.feel-stage .card--feel-photo .card-tag{font-size:0;color:transparent;margin:0}
+.feel-stage .card--feel-photo .card-link{display:block;width:100%;height:100%;position:absolute;inset:0}
+.enjoy-spread .card--enjoy-lead .image-wrap:has(img[src*="edition/"]){aspect-ratio:4/5!important}
+.enjoy-spread .card--enjoy-brief .image-wrap:has(img[src*="edition/"]){aspect-ratio:1.15!important}
+.enjoy-spread .card--enjoy-brief img[src*="edition/"]{object-fit:cover!important;object-position:center 30%!important}
+@media(max-width:640px){.feel-stage{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:16px 10px}.feel-stage .card--feel-photo{aspect-ratio:4/5}.enjoy-spread .card--enjoy-brief .image-wrap:has(img[src*="edition/"]){aspect-ratio:4/5!important}}
