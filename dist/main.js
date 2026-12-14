@@ -50,7 +50,7 @@ const stories = [
   },
   {
     group: 'enjoy', navigation: 'enjoy', id: 'baseball', href: 'articles/baseball.html', category: '직관은 핑계고! 야구푸드 로컬투어', title: '직관은 핑계고! 야구푸드 로컬투어',
-    lead: '개막 전에 챙기는 야구 푸드와 로컬투어', image: '../articles/visuals/baseball-field.svg', alt: '선수들이 뛰는 야구장 일러스트',
+    lead: '개막 전에 챙기는 야구 푸드와 로컬투어', image: 'baseball-feature.webp', alt: '야구 선수 세 명이 뛰는 경기장과 야구장 먹거리 일러스트',
     body: '경기장에 가는 길에 만날 수 있는 지역의 맛을 소개합니다. 야구 관람과 함께 즐길 로컬푸드를 만나 보세요.'
   },
   {
@@ -257,10 +257,6 @@ function createStoryCard(story) {
     image.alt = story.alt;
     image.loading = 'lazy';
     frame.append(image);
-    if (story.id === 'baseball') {
-      frame.classList.add('baseball-thumb');
-      frame.insertAdjacentHTML('beforeend', '<strong>야구 푸드<br>& 로컬투어</strong><span class="thumb-food thumb-food-chicken" aria-hidden="true"></span><span class="thumb-food thumb-food-dumpling" aria-hidden="true"></span><span class="thumb-food thumb-food-ball" aria-hidden="true"></span>');
-    }
     card.append(frame);
   } else if (!story.pending && story.layout !== 'feel-banner') {
     const categoryImage = element('div', 'image-wrap text-cover', story.category);
