@@ -33,3 +33,9 @@
 @media(min-width:1400px) and (min-height:850px){.market-guide{padding:32px}.market-guide h1{font-size:48px}.market-guide>p:not(.game-kicker){font-size:15px}.market-guide .how-to{font-size:13px}}
 @media(max-width:760px){.play-screen{height:auto;min-height:0;grid-template-rows:auto auto auto}.game-board{grid-template-columns:1fr;padding:8px 14px 60px;gap:20px}.game-board .scene{height:480px;min-height:360px}.market-guide{width:100%;max-width:500px;max-height:none;padding:24px}.market-guide h1{font-size:34px}.market-guide h1 br{display:none}.market-guide h1 em:before{content:' '}.market-guide .game-kicker{font-size:11px}.market-guide .how-to{font-size:12px}.mission-tray{position:sticky;bottom:0;z-index:5;box-shadow:0 -3px 15px #38224e18}.game-board .map-tools{right:14px}.game-board .scene-caption{font-size:10px}}
 @media(min-width:761px){.play-screen{height:max(720px,calc(100svh - var(--header-height)))}}
+/* Give the original drawing sufficient real layout pixels, without scaling a small composited layer. */
+.scene-paper{will-change:auto;backface-visibility:visible}
+.scene-paper>img{image-rendering:auto}
+@media(min-width:761px){.play-screen{height:auto;min-height:0;grid-template-rows:auto auto auto}.game-board{grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr);gap:25px;padding:14px max(22px,4vw) 60px}.game-board .scene{height:clamp(660px,76vw,900px);min-height:660px}.market-guide{width:100%;max-width:440px;max-height:none;overflow:visible;padding:28px}.market-guide h1{font-size:clamp(31px,3vw,44px)}.mission-tray{position:sticky;bottom:0;z-index:10;box-shadow:0 -4px 15px #38224e15}}
+@media(max-width:760px){.game-board{padding-inline:8px}.game-board .scene{height:clamp(490px,138vw,750px);min-height:490px}.game-board .market-guide{width:calc(100% - 24px)}.scene-paper{box-shadow:none}}
+

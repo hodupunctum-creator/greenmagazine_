@@ -54,7 +54,7 @@ const stories = [
     body: '경기장에 가는 길에 만날 수 있는 지역의 맛을 소개합니다. 야구 관람과 함께 즐길 로컬푸드를 만나 보세요.'
   },
   {
-    group: 'enjoy', navigation: 'life', id: 'strawberry', href: 'strawberry.html', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
+    group: 'enjoy', navigation: 'life', id: 'strawberry', href: '../strawberry-test/index.html', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
     lead: '설향부터 금실까지, 여섯 가지 딸기', image: 'strawberry.webp', alt: '신선한 딸기',
     body: '설향, 킹스베리, 아리향, 비타베리, 죽향, 금실. 비슷해 보이는 딸기도 품종마다 생김새와 향, 식감이 다릅니다.'
   },
@@ -108,48 +108,45 @@ dialog.addEventListener('close', () => {
 });
 
 const menus = [...document.querySelectorAll('.menu')];
-for (const menu of menus) {
-  const summary = menu.querySelector('summary');
-  const panel = menu.querySelector('.menu-panel');
-  for (const story of stories) {
-    if (story.navigation !== menu.dataset.category) continue;
-    const item = element('li');
-    const link = element(story.href ? 'a' : 'button', '', story.category);
-    if (story.href) {
-      link.href = story.href;
-      item.append(link);
-      panel.append(item);
-      continue;
-    }
-    link.type = 'button';
-    link.addEventListener('click', () => {
-      menu.open = false;
-      articleReturnFocus = summary;
-      openArticle(story);
-    });
-    item.append(link);
-    panel.append(item);
-  }
-  menu.addEventListener('toggle', () => {
-    if (!menu.open) return;
-    for (const other of menus) if (other !== menu) other.open = false;
-  });
-  panel.addEventListener('click', (event) => {
-    if (event.target.closest('a')) menu.open = false;
-  });
+const masthead = document.querySelector('.masthead');
+const navigation = masthead.querySelector('nav');
+const mega = document.createElement('div');
+mega.className = 'mega-menu'; mega.id = 'mega-menu'; mega.hidden = true;
+const megaInner = document.createElement('div'); megaInner.className = 'mega-menu-inner';
+mega.append(megaInner); masthead.append(mega);
+let menuTrigger;
+const menuButtons = [];
+function setMega(open, trigger) {
+  if(trigger) menuTrigger=trigger;
+  mega.hidden=!open; masthead.classList.toggle('mega-open',open);
+  menuButtons.forEach(b=>b.setAttribute('aria-expanded',String(open)));
 }
-
-document.addEventListener('click', (event) => {
-  for (const menu of menus) if (!menu.contains(event.target)) menu.open = false;
-});
-document.addEventListener('keydown', (event) => {
-  if (event.key !== 'Escape' || dialog.open) return;
-  const openMenu = menus.find((menu) => menu.open);
-  if (openMenu) {
-    openMenu.open = false;
-    openMenu.querySelector('summary').focus();
+for (const old of menus) {
+  const label=old.querySelector('summary').textContent.trim(), category=old.dataset.category;
+  const button=element('button','mega-trigger',label);
+  button.type='button'; button.setAttribute('aria-controls','mega-menu'); button.setAttribute('aria-expanded','false');
+  old.replaceWith(button); menuButtons.push(button);
+  const column=element('section','mega-column');
+  column.setAttribute('aria-label',label);
+  const title=element('h2','mega-column-title',label);column.append(title);
+  const list=element('ul','mega-links');column.append(list);megaInner.append(column);
+  for (const story of stories.filter(s=>s.navigation===category)) {
+    const li=element('li');const link=element(story.href?'a':'button','',story.category);
+    if(story.href)link.href=story.href;
+    else {link.type='button';link.addEventListener('click',()=>{articleReturnFocus=button;openArticle(story);});}
+    link.addEventListener('click',()=>setMega(false));li.append(link);list.append(li);
   }
-});
+  button.addEventListener('click',()=>setMega(true,button));
+  button.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')setMega(true,button);});
+  button.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();setMega(true,button);column.querySelector('a,button')?.focus();}});
+}
+masthead.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&!masthead.contains(document.activeElement))setMega(false);});
+masthead.addEventListener('focusout',()=>{requestAnimationFrame(()=>{if(!masthead.contains(document.activeElement))setMega(false);});});
+document.addEventListener('click',e=>{if(!masthead.contains(e.target))setMega(false);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!mega.hidden){setMega(false);menuTrigger?.focus();}});
+const subscribe=element('a','subscribe-top','구독신청');subscribe.href='https://www.rda.go.kr/event/mailling/index.jsp';
+masthead.querySelector('.reading-tools').prepend(subscribe);
+
 
 const displayPreferences = [
   { button: 'text-toggle', name: 'text', value: 'large' },

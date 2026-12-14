@@ -290,3 +290,27 @@ img { display: block; width: 100%; }
 .enjoy-spread .card--enjoy-brief .image-wrap:has(img[src*="edition/"]){aspect-ratio:1.15!important}
 .enjoy-spread .card--enjoy-brief img[src*="edition/"]{object-fit:cover!important;object-position:center 30%!important}
 @media(max-width:640px){.feel-stage{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:16px 10px}.feel-stage .card--feel-photo{aspect-ratio:4/5}.enjoy-spread .card--enjoy-brief .image-wrap:has(img[src*="edition/"]){aspect-ratio:4/5!important}}
+/* Full-width multi-column navigation, shared by the home and article pages. */
+.masthead{z-index:40}
+.masthead-inner{grid-template-columns:160px minmax(0,1fr);gap:8px 26px;padding:12px 0 8px;border-bottom:0}
+.masthead .brand{width:148px}.masthead .brand-issue{font-size:11px}
+.masthead .mega-trigger{border:0;background:none;color:var(--ink);text-align:left;font-size:16px;font-weight:700;padding:16px 12px;white-space:nowrap}
+.masthead .mega-trigger:hover,.masthead .mega-trigger:focus-visible,.masthead.mega-open .mega-trigger[aria-expanded=true]:hover{color:#197243;text-decoration:underline;text-underline-offset:6px}
+.mega-menu{position:absolute;left:0;right:0;top:100%;background:color-mix(in srgb,var(--surface) 96%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);box-shadow:0 12px 20px #1933210b;z-index:20}
+.mega-menu-inner{width:min(calc(100% - var(--gutter)*2),var(--page));margin:auto;padding:24px 0 38px 186px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.mega-column{min-width:0;padding:0 12px}.mega-column-title{display:none}
+.mega-links{list-style:none;margin:0;padding:0;display:grid;gap:14px;align-content:start}
+.mega-links a,.mega-links button{display:block;width:100%;border:0;background:none;padding:0;text-align:left;font-size:14px;line-height:1.55;word-break:keep-all;color:var(--ink)}
+.mega-links a:hover,.mega-links button:hover{color:#197243;text-decoration:underline;text-underline-offset:4px}
+.reading-tools .subscribe-top{border:1px solid #7e8d81;border-radius:3px;font-weight:500}
+@media(max-width:900px){.masthead-inner{grid-template-columns:130px minmax(0,1fr);gap:6px 16px}.masthead .brand{width:125px}.masthead .mega-trigger{font-size:13px;padding:13px 6px}.mega-menu-inner{padding-left:146px}.mega-column{padding:0 6px}.mega-links a,.mega-links button{font-size:12px}}
+@media(max-width:640px){.masthead-inner{grid-template-columns:1fr}.masthead nav{grid-column:1;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;gap:0}.masthead .mega-trigger{font-size:11px;padding:12px 2px;text-align:center}.mega-menu-inner{padding:20px 6px 25px;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 15px;max-height:65svh;overflow:auto}.mega-column-title{display:block;font-size:13px;font-weight:800;margin:0 0 12px;color:var(--green)}.mega-links{gap:12px}.mega-links a,.mega-links button{font-size:13px}.reading-tools{justify-self:start}.masthead .brand{width:135px}}
+
+/* A real phone silhouette, with bezel, inset screen, notch and hardware buttons. */
+.agri-poster{position:relative;width:270px;aspect-ratio:9/18.8;padding:11px 7px;border:4px solid #213d48;border-radius:42px;background:#090f13;overflow:visible;box-shadow:inset 0 0 0 2px #6e8995,0 2px 0 1px #060c0f,0 20px 24px #10201730}
+.agri-poster img{width:100%;height:100%;object-fit:contain;background:#ffd9dc;border-radius:30px}
+.agri-poster:before{content:'';position:absolute;z-index:2;top:10px;left:50%;transform:translateX(-50%);width:104px;height:25px;border-radius:0 0 17px 17px;background:#090f13;box-shadow:0 0 0 1px #101c23}
+.agri-poster:after{content:'';position:absolute;top:16px;left:50%;transform:translateX(-50%);width:35px;height:4px;background:#28343a;border-radius:5px;z-index:3;box-shadow:34px 1px 0 -1px #365b6e}
+.agri-feature{padding-block:42px}.agri-poster{outline:1px solid #71868e;outline-offset:1px}
+@media(max-width:640px){.agri-poster{width:235px}.agri-feature{padding-block:30px}}
+

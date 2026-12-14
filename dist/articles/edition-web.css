@@ -82,3 +82,29 @@
 body.large #content{--body-size:22px}
 @media(max-width:760px){#content .hero-inner,#content.rice .hero-inner{grid-template-columns:1fr;min-height:0}#content .hero-copy{padding:32px 24px 30px}#content .category{margin-bottom:30px;font-size:12px;gap:12px}#content .category>span{font-size:12px;padding-left:12px}#content .hero h1{font-size:40px}#content .hero-art{padding:0 24px 30px}#content .intro{font-size:19px;padding:35px 24px}#content .article-index{margin:0 24px 40px;gap:12px;padding:18px 0;font-size:12px}#content .article-index>span{width:100%}#content .prose{margin:45px auto}#content .prose h2{font-size:28px}#content.tech .hero-inner{border-left:10px solid #a9c4b2}#content.tech .hero-copy:after{display:none}#content.tech .hero-art{padding:0 24px 0}#content.tech .hero-photo{height:400px}#content.rice .hero-copy{border:0}#content.beauty .hero h1{font-size:55px}#content.beauty .hero-art{padding:0 20px}#content.baseball .stadium-section{padding:40px 22px}#content.healing .hero-copy{padding-right:24px}#content.healing .healing-art{height:440px}#content.healing .pullquote{padding:45px 30px}#content.fact .hero-copy:before{writing-mode:horizontal-tb;font-size:40px;top:auto;bottom:-20px;right:24px}#content .related-grid img{height:auto}#content .hero-photo{height:400px}}
 #content .hero::after{display:none} #content .hero-copy p{color:inherit} #content .hero-copy .category{margin-bottom:50px} #content .hero-copy .kicker{margin-bottom:18px} #content .hero-copy .byline{margin-top:30px} #content .hero-inner{width:100%} @media(max-width:760px){#content .hero-copy .category{margin-bottom:28px}}
+
+#content.baseball .baseball-field-hero{background:#329c43;padding:0;overflow:hidden}
+#content .stadium-hero{position:relative;width:100%;max-width:1300px;aspect-ratio:830/737;margin:auto;isolation:isolate;background:repeating-linear-gradient(90deg,#369c45 0 75px,#31953f 75px 150px)}
+#content .stadium-art{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;z-index:-1}
+#content .stadium-title{position:absolute;left:4%;top:4%;color:white}
+#content .stadium-title>p:first-child{font-size:13px;margin-bottom:25px;font-weight:650}
+#content .stadium-title>span{font-size:22px;color:#fff36a;font-weight:700}
+#content .stadium-title h1{font-size:clamp(34px,4.2vw,62px);font-weight:800;line-height:1.15;margin:12px 0 18px;color:white;letter-spacing:-.05em}
+#content .stadium-title>p:last-child{font-size:15px}
+.food-sprite{display:block;background-image:url('visuals/stadium-foods-hd.png');background-repeat:no-repeat;background-size:300% 400%;background-position:var(--food-x) var(--food-y);aspect-ratio:1;width:100%}
+#content .stadium-food{position:absolute;left:var(--food-left);top:var(--food-top);width:20%;display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none}
+#content .stadium-food .food-sprite{width:88%;filter:drop-shadow(0 8px 6px #14461f35);transition:transform .2s}
+#content .stadium-food:hover .food-sprite{transform:translateY(-5px)}
+#content .stadium-food-label{font-size:clamp(10px,1.3vw,17px);color:#fff785;font-weight:750;line-height:1.4;padding:4px 10px;background:#1b672dc9;border-radius:3px}
+#content .food-grid .food-sprite{width:100%;max-width:260px;margin:0 auto 22px}
+#content .trip .food-sprite{width:220px;max-width:100%;margin:auto}
+#content .food-image-note{max-width:1160px;margin:auto;padding:12px 30px;text-align:right;color:#667360;font-size:12px}
+@media(max-width:760px){#content .stadium-hero{min-height:680px;aspect-ratio:auto}#content .stadium-art{object-fit:cover;object-position:center bottom}#content .stadium-title{top:25px;left:22px}#content .stadium-title>p:first-child{font-size:10px;margin-bottom:20px}#content .stadium-title>span{font-size:16px}#content .stadium-title h1{font-size:32px;margin-top:8px}#content .stadium-title>p:last-child{font-size:12px}#content .stadium-food{width:25%}#content .stadium-food .food-sprite{width:100%}#content .stadium-food-label{font-size:10px;padding:3px 5px}#content .spot-food-0,#content .spot-food-1{top:32%}#content .spot-food-2{top:31%}#content .spot-food-4{top:54%}#content .spot-food-5{top:54%}#content .food-grid .food-sprite{margin-bottom:15px}#content .food-image-note{font-size:10px;padding:10px 22px}}
+
+.produce-sprite{display:block;aspect-ratio:1;background-image:url('visuals/produce-hd.png');background-size:200% 400%;background-repeat:no-repeat;background-position:var(--produce-x) var(--produce-y);width:100%}
+#content.beauty .beauty-collage{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:30px 10px;height:auto;align-content:center}
+#content.beauty .beauty-collage .produce-sprite{position:static;width:100%;height:auto;aspect-ratio:1;transform:none;filter:none}
+#content.beauty .beauty-collage .starburst{top:45%;left:44%;font-size:80px}
+#content .product-art .produce-sprite{width:min(100%,320px);height:auto;aspect-ratio:1;margin:auto}
+#content .food-image-note{max-width:1160px;margin:auto;padding:12px 30px;text-align:right;color:#667360;font-size:12px}
+@media(max-width:760px){#content.beauty .beauty-collage{height:auto;min-height:300px;padding:10px 0}#content.beauty .hero-art{height:auto}#content .product-art .produce-sprite{max-width:280px}}

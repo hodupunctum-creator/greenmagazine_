@@ -15,7 +15,8 @@ const marketItems = [{"id": 0, "title": "굳지 않는 떡 기술", "short": "�
   function position() {
     const bx = Math.max(0,(width*zoom-scene.clientWidth)/2+15), by = Math.max(0,(width*1201/874*zoom-scene.clientHeight)/2+15);
     px = Math.max(-bx,Math.min(bx,px)); py = Math.max(-by,Math.min(by,py));
-    paper.style.transform = `translate(calc(-50% + ${px}px),calc(-50% + ${py}px)) scale(${zoom})`;
+    paper.style.width = Math.round(width * zoom) + 'px';
+    paper.style.transform = `translate(calc(-50% + ${Math.round(px)}px),calc(-50% + ${Math.round(py)}px))`;
     $('zoom-value').textContent = Math.round(zoom*100)+'%';
     $('zoom-out').disabled = zoom <= 1; $('zoom-in').disabled = zoom >= 4;
   }
