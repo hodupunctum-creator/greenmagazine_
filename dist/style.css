@@ -314,3 +314,28 @@ img { display: block; width: 100%; }
 .agri-feature{padding-block:42px}.agri-poster{outline:1px solid #71868e;outline-offset:1px}
 @media(max-width:640px){.agri-poster{width:235px}.agri-feature{padding-block:30px}}
 
+
+/* Consistent thumbnail frames and compact feature, December layout revision. */
+.feel-stage{background:#edf3e8}
+.meet-grid .image-wrap,.meet-grid .image-wrap:has(img[src*="edition/"]){aspect-ratio:4/5!important;height:auto;position:relative}
+.meet-grid .image-wrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.meet-grid .image-wrap img[src*="edition/"]{object-fit:contain!important}
+.enjoy-spread{grid-template-columns:repeat(2,minmax(0,1fr))}
+.enjoy-spread .image-wrap,.enjoy-spread .card--enjoy-lead .image-wrap:has(img[src*="edition/"]),.enjoy-spread .card--enjoy-brief .image-wrap:has(img[src*="edition/"]){aspect-ratio:4/5!important;position:relative;height:auto}
+.enjoy-spread .image-wrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain!important;object-position:center!important}
+.agri-feature{grid-template-columns:minmax(190px,.8fr) minmax(0,1.4fr);gap:clamp(2rem,5vw,5rem);padding:22px clamp(24px,6vw,80px)}
+.agri-poster{width:165px;border-radius:28px;padding:7px 4px;border-width:3px;box-shadow:inset 0 0 0 1px #6e8995,0 2px 0 1px #060c0f,0 12px 18px #10201720}
+.agri-poster img{border-radius:20px}
+.agri-poster:before{top:6px;width:65px;height:16px;border-radius:0 0 10px 10px}
+.agri-poster:after{top:10px;width:23px;height:3px;box-shadow:22px 1px 0 -1px #365b6e}
+.agri-copy h3{font-size:clamp(25px,3vw,38px);line-height:1.3}
+.agri-copy .feature-tags{margin-block:20px}
+.reading-tools #text-toggle,.reading-tools #theme-toggle{width:38px;height:34px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:0;background:transparent;color:var(--ink)}
+.reading-tools #theme-toggle{border-left:1px solid var(--line);border-radius:0}
+.type-icon{position:relative;font-size:20px;font-weight:600;line-height:1;padding-right:7px;padding-bottom:7px}
+.type-icon span{position:absolute;font-size:12px;right:0;bottom:0}
+.contrast-icon{display:block;width:19px;height:19px;border:2px solid currentColor;border-radius:50%;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+.reading-tools button[aria-pressed="true"]{outline:1px solid var(--green);outline-offset:1px}
+@media(max-width:640px){.agri-feature{grid-template-columns:145px minmax(0,1fr);padding:24px 16px;gap:20px}.agri-poster{width:135px}.agri-copy{text-align:left}.agri-copy h3{font-size:22px}.agri-copy .feature-tags{font-size:11px;margin-block:14px}.agri-copy .feature-action{font-size:12px;padding:10px}.enjoy-spread{grid-template-columns:1fr 1fr;gap:12px}.enjoy-side{grid-template-columns:1fr}.enjoy-spread .card h3{font-size:14px}.enjoy-spread .card-copy{padding:10px}.enjoy-spread .card--pending{min-height:70px}}
+@media(max-width:380px){.agri-feature{grid-template-columns:110px minmax(0,1fr);gap:16px}.agri-poster{width:105px}.agri-copy h3{font-size:19px}}
+.enjoy-spread{align-items:start}

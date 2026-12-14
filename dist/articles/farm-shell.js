@@ -144,8 +144,7 @@ masthead.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&!masthe
 masthead.addEventListener('focusout',()=>{requestAnimationFrame(()=>{if(!masthead.contains(document.activeElement))setMega(false);});});
 document.addEventListener('click',e=>{if(!masthead.contains(e.target))setMega(false);});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!mega.hidden){setMega(false);menuTrigger?.focus();}});
-const subscribe=element('a','subscribe-top','구독신청');subscribe.href='https://www.rda.go.kr/event/mailling/index.jsp';
-masthead.querySelector('.reading-tools').prepend(subscribe);
+
 
 
 const displayPreferences = [
