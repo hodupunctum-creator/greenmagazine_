@@ -78,4 +78,7 @@
 .event-dialog>p:not(.event-dialog-kicker){font-size:16px;line-height:1.7;color:#574963}
 .event-dialog .game-primary{margin-top:24px;background:#7855a2;color:#fff}
 @media(max-width:760px){.play-heading{min-height:62px;padding:12px 16px}.play-heading h2{font-size:19px}.game-board{grid-template-columns:1fr;gap:22px;padding:16px 12px 32px}.game-board .scene{height:clamp(490px,138vw,750px);min-height:490px}.game-board .market-guide{width:100%;padding:30px 18px 44px}.market-guide:before{right:7%;top:10%;font-size:48px}.market-guide:after{bottom:4%}.market-guide h1{font-size:clamp(31px,8vw,42px)}.mission-tray{position:sticky;bottom:0;z-index:10}.clue{color:#463853}}
+.market-guide-doodle{position:absolute;right:1%;top:33%;width:clamp(94px,11vw,160px);height:auto;color:#f0e2ff;opacity:.5;transform:rotate(12deg);pointer-events:none}
+.market-guide .game-kicker,.market-guide h1,.market-guide>p,.market-event-callout{position:relative;z-index:1}
+@media(max-width:760px){.market-guide-doodle{right:2%;top:18%;width:105px;opacity:.24}}
 
