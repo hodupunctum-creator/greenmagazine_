@@ -37,6 +37,9 @@ const marketItems = [{"id": 0, "title": "굳지 않는 떡 기술", "short": "�
     $('discovery-next').textContent=found.size===7?'발견 결과 보기':found.has(id)?'계속 찾아보기':'그림에서 찾아보기';
     dialog.showModal();
   }
+  $('event-open').onclick=()=>$('event-info').showModal();
+  $('event-close').onclick=()=>$('event-info').close();
+  $('event-continue').onclick=()=>$('event-info').close();
   $('help-game').onclick=()=>$('game-help').showModal();
   $('close-help').onclick=()=>$('game-help').close();
   $('continue-game').onclick=()=>$('game-help').close();

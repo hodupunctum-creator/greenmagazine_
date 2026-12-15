@@ -39,3 +39,43 @@
 @media(min-width:761px){.play-screen{height:auto;min-height:0;grid-template-rows:auto auto auto}.game-board{grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr);gap:25px;padding:14px max(22px,4vw) 60px}.game-board .scene{height:clamp(660px,76vw,900px);min-height:660px}.market-guide{width:100%;max-width:440px;max-height:none;overflow:visible;padding:28px}.market-guide h1{font-size:clamp(31px,3vw,44px)}.mission-tray{position:sticky;bottom:0;z-index:10;box-shadow:0 -4px 15px #38224e15}}
 @media(max-width:760px){.game-board{padding-inline:8px}.game-board .scene{height:clamp(490px,138vw,750px);min-height:490px}.game-board .market-guide{width:calc(100% - 24px)}.scene-paper{box-shadow:none}}
 
+/* Picture search: a white control frame around a two-column purple stage. */
+.market-game{background:#fff;color:#292239}
+.play-screen{background:#fff}
+.play-heading{min-height:68px;padding:12px clamp(20px,4vw,64px);background:#fff;color:#342744;border-bottom:1px solid #e8e1ee}
+.play-heading span{color:#765c92;font-weight:750}
+.play-heading h2{color:#35264a;font-family:'Paperlogy',sans-serif;font-size:22px}
+.play-heading .quiet{color:#644888;border-color:#c9b9d7;border-radius:999px;padding:8px 17px}
+.game-board{grid-template-columns:minmax(0,1.65fr) minmax(320px,1fr);gap:clamp(20px,3vw,54px);align-items:stretch;padding:clamp(22px,3vw,48px) clamp(18px,4vw,68px) 52px;background:#73509d;background-image:radial-gradient(#ffffff20 1px,transparent 1px),linear-gradient(135deg,#70509b,#8b62ac);background-size:19px 19px,auto}
+.game-board .scene{height:clamp(660px,70vw,940px);min-height:660px;border-radius:18px;background:#9671b4;box-shadow:0 16px 36px #34204d42}
+.game-board .scene-paper{box-shadow:0 8px 18px #2a174a30}
+.game-board .scene-caption{background:#fffaf1;color:#57426c}
+.market-guide{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;align-self:stretch;justify-self:stretch;width:100%;max-width:none;min-width:0;max-height:none;overflow:visible;padding:clamp(24px,4vw,60px) clamp(12px,2vw,34px);background:transparent;color:#fff}
+.market-guide:before{content:'✳';position:absolute;right:6%;top:9%;font-size:clamp(38px,5vw,76px);line-height:1;color:#f8ed9e;transform:rotate(-16deg);opacity:.95;pointer-events:none}
+.market-guide:after{content:'✦  ✦';position:absolute;right:11%;bottom:8%;font-size:28px;color:#d5f0b0;letter-spacing:12px;transform:rotate(15deg);pointer-events:none}
+.market-guide .game-kicker{display:inline-block;margin:0 0 22px;padding:7px 12px;border:1px solid #ffffff78;border-radius:999px;color:#fff;font-size:12px}
+.market-guide h1{font-family:'Paperlogy',sans-serif;font-size:clamp(34px,3.3vw,54px);line-height:1.12;margin:0 0 22px;max-width:600px}
+.market-guide h1 em{color:#fff09a}
+.market-guide>p:not(.game-kicker){font-size:clamp(14px,1.2vw,17px);line-height:1.85;margin:0 0 16px}
+.market-guide .how-to{display:none}
+.market-event-callout{width:100%;max-width:440px;margin-top:28px;padding-top:24px;border-top:1px solid #ffffff70}
+.market-event-callout .event-spark{display:inline-block;color:#fff09a;font-size:25px;line-height:1}
+.market-event-callout p{margin:7px 0 18px;font-size:clamp(18px,1.7vw,24px);line-height:1.4}
+.market-event-callout strong{font-weight:850;color:#fff09a}
+.event-join{display:inline-flex;align-items:center;justify-content:center;gap:20px;min-height:50px;padding:12px 22px;border:0;border-radius:999px;background:#fff09a;color:#3e2b59;font-size:16px;font-weight:850;box-shadow:0 7px 0 #3c285b78}
+.event-join:hover,.event-join:focus-visible{background:#fffac5;transform:translateY(-2px)}
+.mission-tray{background:#fff;color:#3c2d50;border-top:1px solid #e6ddec;box-shadow:0 -4px 18px #2d17452a}
+.progress-label small{color:#8b719e}
+.progress-label .quiet{color:#6e5683}
+.clue{color:#463853}
+.clue-pic{border-color:#eadff2;background:#f6f0e9}
+.clue.found .clue-pic{border-color:#8251a3}
+.result-button{background:#72509d;color:#fff}
+.event-dialog{text-align:center}
+.market-game .event-dialog{width:min(90vw,430px);background:#fffdf5;padding:36px 30px}
+.event-dialog-kicker{color:#7957a2;font-size:12px;font-weight:850;letter-spacing:.13em}
+.event-dialog h2{margin:13px 0 18px;color:#342445;font-size:29px}
+.event-dialog>p:not(.event-dialog-kicker){font-size:16px;line-height:1.7;color:#574963}
+.event-dialog .game-primary{margin-top:24px;background:#7855a2;color:#fff}
+@media(max-width:760px){.play-heading{min-height:62px;padding:12px 16px}.play-heading h2{font-size:19px}.game-board{grid-template-columns:1fr;gap:22px;padding:16px 12px 32px}.game-board .scene{height:clamp(490px,138vw,750px);min-height:490px}.game-board .market-guide{width:100%;padding:30px 18px 44px}.market-guide:before{right:7%;top:10%;font-size:48px}.market-guide:after{bottom:4%}.market-guide h1{font-size:clamp(31px,8vw,42px)}.mission-tray{position:sticky;bottom:0;z-index:10}.clue{color:#463853}}
+
