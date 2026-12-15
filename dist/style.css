@@ -495,3 +495,9 @@ img { display: block; width: 100%; }
 :root[data-text='large'] .agri-poster{align-self:center;margin-block:0}
 @media(max-width:760px){:root[data-text='large'] .agri-feature{min-height:245px}}
 @media(max-width:460px){:root[data-text='large'] .agri-feature{min-height:220px}}
+
+/* Give the editorial feature a finished card treatment and enough space for its CTA. */
+.section.feel .agri-feature{height:auto;min-height:330px;overflow:visible;padding:26px clamp(22px,5vw,62px);border:1px solid #d6e8ce;border-radius:24px;background:linear-gradient(135deg,#f9fce9 0%,#eaf6eb 100%);box-shadow:0 16px 30px #0e432d28}
+.section.feel .agri-poster{margin:0 auto}
+@media(max-width:760px){.section.feel .agri-feature{min-height:0;padding:24px;border-radius:18px}}
+@media(max-width:460px){.section.feel .agri-feature{padding:18px 14px;border-radius:15px}}
