@@ -501,3 +501,10 @@ img { display: block; width: 100%; }
 .section.feel .agri-poster{margin:0 auto}
 @media(max-width:760px){.section.feel .agri-feature{min-height:0;padding:24px;border-radius:18px}}
 @media(max-width:460px){.section.feel .agri-feature{padding:18px 14px;border-radius:15px}}
+
+/* Keep the article artwork in proportion with the editorial feature text. */
+.section.feel .agri-feature{grid-template-columns:minmax(240px,38%) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.section.feel .agri-poster{width:min(100%,285px);aspect-ratio:1122/1402}
+.section.feel .agri-copy{min-width:0}
+@media(max-width:760px){.section.feel .agri-feature{grid-template-columns:minmax(160px,34%) minmax(0,1fr);gap:20px}.section.feel .agri-poster{width:min(100%,220px)}}
+@media(max-width:460px){.section.feel .agri-feature{grid-template-columns:minmax(105px,34%) minmax(0,1fr);gap:12px}.section.feel .agri-poster{width:100%}}
