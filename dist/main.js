@@ -36,7 +36,7 @@ const stories = [
   },
   {
     group: 'meet', navigation: 'meet', category: '대체불가 K-farming', title: '아프리카 논에서 한국 기술이 자란다',
-    lead: '아프리카의 벼농사와 한국 농업기술', image: 'k-farming-people.png', alt: '아프리카 논에서 벼를 살펴보는 농업인과 연구자 일러스트',
+    lead: '아프리카의 벼농사와 한국 농업기술', image: 'k-farming-flat.webp', alt: '아프리카 논에서 벼를 살펴보는 농업인과 연구자 일러스트',
     body: '아프리카의 논에서 만나는 한국의 벼농사 기술을 소개합니다.'
   },
   {
@@ -54,7 +54,7 @@ const stories = [
     body: '경기장에 가는 길에 만날 수 있는 지역의 맛을 소개합니다. 야구 관람과 함께 즐길 로컬푸드를 만나 보세요.'
   },
   {
-    group: 'enjoy', navigation: 'enjoy', id: 'strawberry', href: 'strawberry-test/index.html', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
+    group: 'enjoy', navigation: 'enjoy', id: 'strawberry', href: 'https://hodupunctum-creator.github.io/greenmagazine/', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
     lead: '설향부터 금실까지, 여섯 가지 딸기', image: 'edition/strawberry.svg', alt: '신선한 딸기',
     body: '설향, 킹스베리, 아리향, 비타베리, 죽향, 금실. 비슷해 보이는 딸기도 품종마다 생김새와 향, 식감이 다릅니다.'
   },
@@ -76,8 +76,8 @@ const stories = [
 ];
 
 const tagRows = [
-  ['BeeSion', '꽃가루받이', 'AI이삭이', '굳지않는떡', '숨은농업과학찾기', '먹는뷰티'],
-  ['야구푸드', '취향저격딸기', '치유농장', '태안귀농', '딸기값팩트체크', '꿀벌응애']
+  ['BeeSion', '꽃가루받이', '굳지않는떡', '숨은농업과학찾기', '먹는뷰티'],
+  ['야구푸드', '취향저격딸기', '치유농장', '그린팩트체크', '꿀벌응애']
 ];
 
 function element(tagName, className, text) {
@@ -91,14 +91,7 @@ for (const [index, tags] of tagRows.entries()) {
   const track = document.querySelector(`[data-tag-row="${index}"]`);
   const group = element('div', 'ticker-group');
   group.append(...tags.map((tag) => element('span', 'tag', `#${tag}`)));
-  for (const tag of tags) {
-    const repeat = element('span', 'tag tag-repeat', `#${tag}`);
-    repeat.setAttribute('aria-hidden', 'true');
-    group.append(repeat);
-  }
-  const duplicate = group.cloneNode(true);
-  duplicate.setAttribute('aria-hidden', 'true');
-  track.append(group, duplicate);
+  track.append(group);
 }
 
 const dialog = document.getElementById('article');
@@ -292,10 +285,10 @@ const tickerToggle = document.getElementById('ticker-toggle');
 
 function setTickerPaused(paused) {
   keywords.classList.toggle('is-paused', paused);
-  syncMediaControl(tickerToggle, document.getElementById('ticker-icon'), paused, '해시태그 움직임');
+  if (tickerToggle) syncMediaControl(tickerToggle, document.getElementById('ticker-icon'), paused, '해시태그 움직임');
 }
 
-tickerToggle.addEventListener('click', () => setTickerPaused(!keywords.classList.contains('is-paused')));
+if (tickerToggle) tickerToggle.addEventListener('click', () => setTickerPaused(!keywords.classList.contains('is-paused')));
 
 const video = document.getElementById('hero-video');
 const videoToggle = document.getElementById('video-toggle');
@@ -317,7 +310,7 @@ videoToggle.addEventListener('click', () => {
 
 function applyMotionPreference() {
   keywords.classList.toggle('was-reduced', motion.matches);
-  setTickerPaused(motion.matches);
+  setTickerPaused(true);
   if (motion.matches) video.pause();
   else playVideo();
 }

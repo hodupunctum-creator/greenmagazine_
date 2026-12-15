@@ -397,3 +397,13 @@ img { display: block; width: 100%; }
 .masthead nav{grid-template-columns:repeat(4,minmax(0,1fr))}
 .mega-menu-inner{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:640px){.masthead nav{grid-template-columns:repeat(4,minmax(0,1fr))}.mega-menu-inner{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* December 2026 editorial refinements */
+.meet-grid .card:nth-child(3) .image-wrap:after{top:8px;left:8px;width:70px;height:70px;transform:rotate(-8deg)}
+.keywords{background:#e9f1e7;color:#174a31}
+.ticker-window{max-width:var(--page);margin:auto;padding:12px 20px;gap:8px}
+.ticker-row{overflow:visible}
+.ticker-track,.ticker-track.reverse{animation:none!important;transform:none!important;width:100%;justify-content:center}
+.ticker-group{min-width:0;width:auto;flex-wrap:wrap;justify-content:center;gap:7px;padding:0}
+.tag{background:#fff;color:#195b3d;border:1px solid #c9dcc7;font-size:13px;padding:6px 12px}
+.enjoy-spread .card--enjoy-lead .image-wrap{background:#ffdf00}
+.enjoy-spread .card--enjoy-lead .image-wrap img[src*="beauty-8-0"]{object-fit:contain!important;object-position:center;width:100%;height:100%}
