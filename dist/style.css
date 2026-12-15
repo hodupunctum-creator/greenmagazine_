@@ -454,3 +454,8 @@ img { display: block; width: 100%; }
 .live-gallery .card-subcopy{margin:.45rem 0 0;color:#526659;font-size:clamp(.75rem,1vw,.9rem);line-height:1.55;word-break:keep-all}
 .live-gallery .card h3{line-height:1.4}
 @media(max-width:640px){.section.enjoy .enjoy-spread{grid-template-columns:1fr 1fr;gap:12px}.section.enjoy .card--enjoy-lead .image-wrap{aspect-ratio:4/5!important}.section.enjoy .card--enjoy-brief .image-wrap{aspect-ratio:8/5!important}.section.enjoy .card-copy{padding:9px 0}.section.enjoy .card h3{font-size:14px}.section.enjoy .card-lead{font-size:11px}}
+
+/* Give the Enjoy heading room above the cards and at the section boundary. */
+.section.enjoy{padding-block:clamp(3rem,5vw,4.5rem)}
+.section.enjoy .section-head{margin-bottom:clamp(1.5rem,2.5vw,2.5rem)}
+@media(max-width:640px){.section.enjoy{padding-block:2.25rem}.section.enjoy .section-head{margin-bottom:1.4rem}}
