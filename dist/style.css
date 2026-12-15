@@ -432,3 +432,25 @@ img { display: block; width: 100%; }
   .meet-grid .card:nth-child(3) .image-wrap:after{display:none}
   .meet-grid .card:nth-child(3) .card-tag:after{content:' · 7가지 미션'}
 }
+
+/* December editorial polish: complete section backgrounds and clear hierarchy. */
+.hero video{transform:scale(1.23);transform-origin:center top;object-position:center 43%}
+.section.feel{background:#f3f6f0;padding-bottom:clamp(1.25rem,2.75vw,2.2rem)}
+.section.feel .feel-stage{background:transparent}
+.section.enjoy{background:#e8f3e2}
+.section.enjoy .enjoy-panel{background:transparent;padding:0}
+.section.enjoy .enjoy-spread{max-width:none;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);align-items:start;gap:clamp(16px,2.5vw,34px)}
+.section.enjoy .card--enjoy-lead .image-wrap{aspect-ratio:4/3!important;background:#e9dfd0}
+.section.enjoy .card--enjoy-lead .image-wrap img{object-fit:cover!important}
+.section.enjoy .enjoy-side{gap:clamp(12px,1.5vw,22px)}
+.section.enjoy .card--enjoy-brief .image-wrap{aspect-ratio:8/5!important}
+.section.enjoy .card-copy{padding:12px 0 4px;background:transparent}
+.section.enjoy .card{background:transparent}
+.section.enjoy .enjoy-banner{margin:clamp(1.5rem,3vw,2.8rem) 0 0;background:#fff0e9}
+.section.enjoy .berry-feature{background:#fff0e9}
+:root[data-theme='dark'] .section.feel{background:#1b2922}
+:root[data-theme='dark'] .section.enjoy{background:#203325}
+:root[data-theme='dark'] .section.enjoy .enjoy-banner,:root[data-theme='dark'] .section.enjoy .berry-feature{background:#352a2d}
+.live-gallery .card-subcopy{margin:.45rem 0 0;color:#526659;font-size:clamp(.75rem,1vw,.9rem);line-height:1.55;word-break:keep-all}
+.live-gallery .card h3{line-height:1.4}
+@media(max-width:640px){.section.enjoy .enjoy-spread{grid-template-columns:1fr 1fr;gap:12px}.section.enjoy .card--enjoy-lead .image-wrap{aspect-ratio:4/5!important}.section.enjoy .card--enjoy-brief .image-wrap{aspect-ratio:8/5!important}.section.enjoy .card-copy{padding:9px 0}.section.enjoy .card h3{font-size:14px}.section.enjoy .card-lead{font-size:11px}}

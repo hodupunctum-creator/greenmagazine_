@@ -10,7 +10,7 @@ const stories = [
     body: '양봉 현장에서 새로운 기술을 쓰면 무엇이 달라질까요? BeeSion 실증에 참여한 이종윤 대표의 이야기를 통해 꿀벌을 돌보는 하루를 들여다봅니다.'
   },
   {
-    group: 'feel', navigation: 'feel', layout: 'feel-photo', href: 'articles/table.html', category: '식탁 실감', title: '딸기 한 팩이 식탁에 오르기까지',
+    group: 'feel', navigation: 'feel', layout: 'feel-photo', href: 'articles/table.html', category: '식탁 실감', title: '꿀벌이 장바구니 물가에 미치는 영향',
     lead: '꽃가루받이에서 시작해 식탁으로 이어지는 이야기', image: 'strawberry-harvest.webp', alt: '딸기 온실에서 수확한 딸기 한 상자',
     body: '달콤한 딸기가 열리기까지 농가와 꿀벌은 각각 어떤 일을 할까요? 딸기꽃의 꽃가루받이부터 수확까지, 제철 딸기 한 팩이 식탁에 오르는 길을 따라갑니다.'
   },
@@ -36,7 +36,7 @@ const stories = [
   },
   {
     group: 'meet', navigation: 'meet', category: '대체불가 K-farming', title: '아프리카 논에서 한국 기술이 자란다',
-    lead: '아프리카의 벼농사와 한국 농업기술', image: 'k-farming-flat.webp', alt: '아프리카 논에서 벼를 살펴보는 농업인과 연구자 일러스트',
+    lead: '아프리카의 벼농사와 한국 농업기술', image: 'k-farming-field-photo.png', alt: '아프리카 논에서 벼를 살펴보는 농업인과 연구자의 연출 사진',
     body: '아프리카의 논에서 만나는 한국의 벼농사 기술을 소개합니다.'
   },
   {
@@ -64,9 +64,9 @@ const stories = [
     body: '온유원에서는 겨울에도 꽃차를 만날 수 있습니다. 농장의 풍경과 꽃을 매개로 일상에 쉼을 더하는 치유농장 이야기입니다.'
   },
   {
-    group: 'live', navigation: 'live', id: 'aquaponics', category: '귀농·귀촌 스토리', title: '아쿠아포닉스로 귀농의 길을 열다',
-    lead: '서유채농장 홍민정 대표', image: 'farmer.webp', alt: '서유채농장의 시설과 재배 작물',
-    body: '물고기 양식과 작물 재배를 연결하는 아쿠아포닉스. 이 방식으로 농사를 짓는 서유채농장 홍민정 대표의 귀농 이야기를 소개합니다.'
+    group: 'live', navigation: 'live', id: 'aquaponics', category: '귀농·귀촌 스토리', title: '친구 따라 귀농한 MZ 여성농부의 토마토 판로 개척기',
+    lead: '친구 따라 귀농한', image: 'tomato-farmer-placeholder.png', alt: '토마토 농장을 살피는 여성 농부의 연출 이미지',
+    body: '토마토 판로를 개척하는 MZ 여성농부의 이야기를 준비하고 있습니다. 취재 사진과 원고가 확정되면 이곳에 반영됩니다.'
   },
   {
     group: 'live', navigation: 'live', id: 'strawberry-price', href: 'articles/fact-check.html', category: '그린 팩트체크', title: '올봄 농산물 값 폭등할까?',
