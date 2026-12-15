@@ -16,3 +16,53 @@
 main .mast .section-chip{display:inline-block;margin:0 0 15px;padding:7px 15px;border:1px solid currentColor;border-radius:999px;font:800 13px/1.4 Pretendard,Arial,sans-serif}
 main .mast .header-lead{max-width:720px;margin:20px auto 0;padding-top:16px;border-top:1px solid currentColor;font:500 16px/1.7 Pretendard,Arial,sans-serif;word-break:keep-all}
 @media(max-width:760px){#content .hero-inner{min-height:0!important}#content .hero-copy .hero-lead{font-size:14px}#content.baseball .stadium-title .hero-lead{display:none}.story-hero .story-hero-copy>p:last-child{font-size:15px}}
+
+/* The same split editorial header is used across every article. */
+#content.tech{--hero-left:#416e65;--hero-right:#e4eee8;--hero-ink:#fff}
+#content.table-story{--hero-left:#e6ad42;--hero-right:#fff3d0;--hero-ink:#342515}
+#content.rice{--hero-left:#ae724d;--hero-right:#f9e8d1;--hero-ink:#fff}
+#content.beauty{--hero-left:#f6d52b;--hero-right:#fff3a5;--hero-ink:#25200c}
+#content.strawberry{--hero-left:#d94960;--hero-right:#ffe4e5;--hero-ink:#fff}
+#content.healing{--hero-left:#4b8251;--hero-right:#e5f1d8;--hero-ink:#fff}
+#content.fact{--hero-left:#c9774e;--hero-right:#f5e4d9;--hero-ink:#fff}
+#content.baseball{--hero-left:#2e914d;--hero-right:#dcedcf;--hero-ink:#fff}
+#content .hero{background:linear-gradient(110deg,var(--hero-left) 0 56%,var(--hero-right) 56%)!important;min-height:0!important}
+#content .hero::after,#content .hero-copy::before,#content .hero-copy::after{display:none!important}
+#content .hero-inner,#content.rice .hero-inner,#content.table-story .hero-inner,#content.healing .hero-inner{max-width:1220px;min-height:460px!important;height:auto!important;display:grid;grid-template-columns:1.04fr .96fr!important;gap:4%;padding:34px 28px;align-items:center}
+#content .hero-copy,#content.healing .hero-copy,#content.beauty .hero-copy{padding:18px 10px!important;background:none!important;color:var(--hero-ink)!important}
+#content .hero h1,#content .hero h1 span,#content .hero .kicker,#content .hero .byline,#content .hero .category,#content .hero .hero-lead{color:var(--hero-ink)!important;text-shadow:none!important;-webkit-text-stroke:0!important}
+#content .hero h1{font-size:clamp(36px,4vw,54px)!important;line-height:1.17!important;letter-spacing:-.055em!important}
+#content .hero .category{font-size:13px!important}
+#content .hero-art,#content.table-story .hero-art,#content.baseball .hero-art{height:380px!important;max-height:none!important;min-height:0!important;margin:10px 16px 16px 0!important;padding:0!important;display:flex!important;align-items:center;justify-content:center;overflow:hidden!important;background:var(--hero-right);border:9px solid #fff;box-shadow:16px 16px 0 #102d252d;transform:rotate(1.5deg)}
+#content .hero-art img,#content .hero-photo,#content.tech .hero-photo,#content.fact .hero-photo,#content .plant-art{max-width:100%;max-height:100%;min-height:0!important;width:100%;height:100%!important;margin:0!important;padding:0!important;object-fit:cover}
+#content .plant-art,#content.fact .hero-photo{object-fit:contain!important}
+#content .hero-art .beauty-collage,#content .hero-art .berry-collage,#content .hero-art .rice-collage,#content .hero-art .healing-art{width:100%;height:100%;max-height:none}
+#content .hero-copy .hero-lead{border-color:color-mix(in srgb,var(--hero-ink),transparent 50%)}
+.story-hero--isak{background:linear-gradient(110deg,#6eb9ad 0 56%,#d8eee5 56%)}
+.story-hero--farmer{background:linear-gradient(110deg,#269049 0 56%,#dff0d2 56%)}
+.story-hero .story-hero-inner{max-width:1220px;min-height:460px;padding:36px 28px;gap:4%}
+.story-hero .story-hero-copy{padding:0 12px}
+.story-hero .story-hero-art{height:380px;min-height:0;margin-right:16px;border:9px solid white;box-shadow:16px 16px 0 #163b2c37;transform:rotate(1.5deg);overflow:hidden;background:#e5f3e0}
+.story-hero .story-hero-art img,.story-hero--farmer .story-hero-art img{width:100%;height:100%;max-height:none;border:0;box-shadow:none;object-fit:cover}
+.story-hero--isak .story-hero-art img{object-fit:contain}
+.story-hero--farmer .story-hero-art img{object-position:center 37%}
+.story-hero .story-kicker{border:1px solid currentColor}
+.agri-hero{background:linear-gradient(110deg,#d67a82 0 56%,#fce5e3 56%)}
+.agri-hero .agri-hero-inner{max-width:1220px;min-height:460px;padding:36px 28px;gap:4%;grid-template-columns:1.04fr .96fr}
+.agri-hero .agri-hero-copy{color:#fff;padding:0 12px}
+.agri-hero .agri-hero h1,.agri-hero h1 em,.agri-hero .agri-subtitle{color:#fff}
+.agri-hero .agri-hero-art{width:100%;max-width:none;height:380px;margin:0 16px 0 0;transform:rotate(1.5deg);filter:none;background:#fbe7e4;border:9px solid #fff;box-shadow:16px 16px 0 #592b2537;overflow:hidden}
+.agri-hero .agri-hero-art img{width:100%;height:100%;object-fit:contain;border:0;border-radius:0}
+.agri-hero .agri-deck{border-color:#fff8}
+main .mast{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:4%;align-items:center;min-height:460px;padding:36px max(28px,calc((100vw - 1220px)/2));background:linear-gradient(110deg,#2f914d 0 56%,#dfeeda 56%)}
+main .mast .head-inner{max-width:none;width:100%;margin:0;color:#fff}
+main .mast .folio,main .mast .tags{display:none}
+main .mast h1{color:#fff;font-size:clamp(34px,3.9vw,54px);line-height:1.16}
+main .mast h1 span{color:#fff}
+main .mast .subcopy{color:#fff;font-size:17px}
+main .mast .header-lead{margin:18px 0 0;padding-top:15px;color:#fff;border-color:#fff8;font-size:15px}
+main .mast .head-frame{width:100%;height:380px;margin-right:16px;transform:rotate(1.5deg);border:9px solid #fff;box-shadow:16px 16px 0 #173d2938;overflow:hidden;background:#e2eddb}
+main .mast .portrait{width:100%;height:100%;margin:0;background:none}
+main .mast .portrait>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 45%}
+main .mast .section-chip{color:#fff}
+@media(max-width:760px){#content .hero{background:linear-gradient(var(--hero-left) 0 55%,var(--hero-right) 55%)!important}#content .hero-inner,#content.rice .hero-inner,#content.table-story .hero-inner,#content.healing .hero-inner{grid-template-columns:1fr!important;padding:28px 22px 40px;gap:18px;min-height:0!important}#content .hero-art,#content.table-story .hero-art,#content.baseball .hero-art{height:300px!important;max-width:480px;width:calc(100% - 20px);margin:0 auto 16px!important}#content .hero h1{font-size:clamp(32px,8vw,46px)!important}.story-hero--isak{background:linear-gradient(#6eb9ad 0 55%,#d8eee5 55%)}.story-hero--farmer{background:linear-gradient(#269049 0 55%,#dff0d2 55%)}.story-hero .story-hero-inner,.agri-hero .agri-hero-inner{grid-template-columns:1fr;padding:28px 22px 40px;gap:22px;min-height:0}.story-hero .story-hero-art,.agri-hero .agri-hero-art{height:300px;width:calc(100% - 20px);max-width:480px;margin:0 auto 16px}.agri-hero{background:linear-gradient(#d67a82 0 55%,#fce5e3 55%)}main .mast{grid-template-columns:1fr;padding:28px 22px 40px;gap:24px;background:linear-gradient(#2f914d 0 55%,#dfeeda 55%)}main .mast .head-frame{height:320px;max-width:480px;width:calc(100% - 20px);margin:0 auto 16px}}

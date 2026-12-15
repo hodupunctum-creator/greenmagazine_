@@ -16,7 +16,7 @@ for (const name of pages) {
   const filename = path.join(dir, name);
   let html = fs.readFileSync(filename, 'utf8');
   if (!html.includes('article-headers.css')) {
-    html = html.replace('</head>', '<link rel="stylesheet" href="article-headers.css?v=1215-1"></head>');
+    html = html.replace('</head>', '<link rel="stylesheet" href="article-headers.css?v=1215-3"></head>');
   }
   const lead = leads[name];
   if (lead && !html.includes('class="hero-lead"')) {
