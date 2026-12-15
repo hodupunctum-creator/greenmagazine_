@@ -165,4 +165,9 @@ main .related-grid h3{margin-top:5px;font-size:17px;line-height:1.45;font-weight
 .story-hero--isak .story-hero-art{width:min(100%,340px);height:auto;aspect-ratio:1;border-radius:18px;background:#6eb9ad}
 .story-hero--isak .story-hero-art img{object-fit:cover}
 @media(max-width:760px){#content.table-story .hero-art{width:min(calc(100% - 20px),390px);height:auto!important;aspect-ratio:1}.story-hero--isak .story-hero-art{width:min(calc(100% - 20px),340px);height:auto;aspect-ratio:1}}
+#content.baseball .stadium-section,#content.baseball .trip{position:relative}
+#content.baseball .stadium-section::before,#content.baseball .trip::before{content:'';position:absolute;background-position:center;background-repeat:no-repeat;background-size:contain;pointer-events:none;z-index:1}
+#content.baseball .stadium-section::before{right:5%;top:12px;width:clamp(110px,13vw,170px);height:170px;background-image:url('visuals/baseball-runner-cutout.png')}
+#content.baseball .trip::before{right:3%;top:18px;width:clamp(140px,17vw,210px);height:120px;background-image:url('visuals/baseball-fielder-cutout.png')}
+@media(max-width:760px){#content.baseball .stadium-section::before,#content.baseball .trip::before{display:none}}
 @media(max-width:540px){main .related{padding:24px 16px}main .related-grid{grid-template-columns:1fr}main .related-grid img{height:auto;aspect-ratio:16/9}}

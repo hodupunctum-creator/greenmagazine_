@@ -116,11 +116,24 @@ const megaInner = document.createElement('div'); megaInner.className = 'mega-men
 mega.append(megaInner); masthead.append(mega);
 let menuTrigger;
 const menuButtons = [];
+function alignMega() {
+  if (window.innerWidth <= 640) { megaInner.removeAttribute('style'); return; }
+  const first = menuButtons[0]?.getBoundingClientRect();
+  const last = menuButtons.at(-1)?.getBoundingClientRect();
+  if (!first || !last) return;
+  const panel = mega.getBoundingClientRect();
+  megaInner.style.width = `${last.right - first.left}px`;
+  megaInner.style.marginLeft = `${first.left - panel.left}px`;
+  megaInner.style.marginRight = '0';
+  megaInner.style.padding = '24px 0 38px';
+}
 function setMega(open, trigger) {
   if(trigger) menuTrigger=trigger;
   mega.hidden=!open; masthead.classList.toggle('mega-open',open);
+  if (open) alignMega();
   menuButtons.forEach(b=>b.setAttribute('aria-expanded',String(open)));
 }
+window.addEventListener('resize', () => { if (!mega.hidden) alignMega(); });
 for (const old of menus) {
   const label=old.querySelector('summary').textContent.trim(), category=old.dataset.category;
   const button=element('button','mega-trigger',label);
