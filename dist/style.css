@@ -424,10 +424,10 @@ img { display: block; width: 100%; }
 .berry-preview-photo:nth-of-type(4){right:6%;top:7%;transform:rotate(3deg)}
 .berry-preview-photo:nth-of-type(5){right:8%;top:38%;transform:rotate(-3deg)}
 .berry-preview-photo:nth-of-type(6){right:6%;bottom:6%;transform:rotate(2deg)}
-.berry-preview-title{position:absolute;left:24%;right:24%;top:12%;bottom:9%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:'Jua','Paperlogy',sans-serif}
-.berry-preview-title small{display:inline-block;margin-bottom:4cqw;padding:1cqw 2cqw;border-radius:.4cqw;background:#e5383f;color:white;font:700 2.7cqw 'Pretendard Variable',sans-serif}
-.berry-preview-title strong{font:400 7.2cqw/1.03 'Jua','Paperlogy',sans-serif;letter-spacing:-.05em;white-space:nowrap}
-.berry-preview-title em{margin-top:4cqw;font:400 2.7cqw/1.25 'Jua','Paperlogy',sans-serif;font-style:normal}
+.berry-preview-title{position:absolute;left:23%;right:23%;top:10%;bottom:8%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:'Paperlogy',sans-serif;color:#351c22}
+.berry-preview-title small{display:inline-block;margin-bottom:3.5cqw;padding:1.1cqw 2.1cqw;border-radius:999px;background:#cf294d;color:white;font:800 2.55cqw/1.2 'Paperlogy',sans-serif;white-space:nowrap}
+.berry-preview-title strong{font:800 7.1cqw/1.12 'Paperlogy',sans-serif;letter-spacing:-.075em;white-space:nowrap}
+.berry-preview-title em{margin-top:3.8cqw;font:600 2.8cqw/1.4 'Paperlogy',sans-serif;font-style:normal;word-break:keep-all}
 @media(max-width:1000px){
   .meet-grid .card:nth-child(3) .image-wrap:after{display:none}
   .meet-grid .card:nth-child(3) .card-tag:after{content:' · 7가지 미션'}
