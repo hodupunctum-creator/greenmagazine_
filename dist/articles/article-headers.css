@@ -79,6 +79,11 @@ main .mast .section-chip{color:#fff}
 @media(max-width:760px){#content .hero{background:linear-gradient(var(--hero-left) 0 55%,var(--hero-right) 55%)!important}#content .hero-inner,#content.rice .hero-inner,#content.table-story .hero-inner,#content.healing .hero-inner{grid-template-columns:1fr!important;padding:28px 22px 40px;gap:18px;min-height:0!important}#content .hero-art,#content.table-story .hero-art,#content.baseball .hero-art{height:300px!important;max-width:480px;width:calc(100% - 20px);margin:0 auto 16px!important}#content .hero h1{font-size:clamp(32px,8vw,46px)!important}.story-hero--isak{background:linear-gradient(#6eb9ad 0 55%,#d8eee5 55%)}.story-hero--farmer{background:linear-gradient(#269049 0 55%,#dff0d2 55%)}.story-hero .story-hero-inner,.agri-hero .agri-hero-inner{grid-template-columns:1fr;padding:28px 22px 40px;gap:22px;min-height:0}.story-hero .story-hero-art,.agri-hero .agri-hero-art{height:300px;width:calc(100% - 20px);max-width:480px;margin:0 auto 16px}.agri-hero{background:linear-gradient(#d67a82 0 55%,#fce5e3 55%)}main .mast{grid-template-columns:1fr;padding:28px 22px 40px;gap:24px;background:linear-gradient(#2f914d 0 55%,#dfeeda 55%)}main .mast .head-frame{height:320px;max-width:480px;width:calc(100% - 20px);margin:0 auto 16px}}
 @media(max-width:760px){#content.table-story .feature-split.interview-yellow{grid-template-columns:1fr;gap:24px}#content.baseball .hero-copy .kicker{margin-top:14px}}
 
+/* The detective poster stays portrait, so its frame has no letterboxed sides. */
+.agri-hero .agri-hero-art{width:min(100%,330px);max-width:330px;height:auto;aspect-ratio:1122/1402;margin:0 auto;justify-self:center}
+.agri-hero .agri-hero-art img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){.agri-hero .agri-hero-art{width:min(72vw,330px);height:auto;margin:0 auto}}
+
 /* Keep the complete interview photograph inside a rounded, full-bleed frame. */
 .story-hero--farmer .story-hero-art{width:min(100%,390px);height:auto;min-height:0;aspect-ratio:1;margin:0 auto;border:0;border-radius:18px;overflow:hidden;box-shadow:16px 16px 0 #163b2c37}
 .story-hero--farmer .story-hero-art img{display:block;width:100%;height:100%;max-height:none;object-fit:cover;object-position:center;background:transparent}

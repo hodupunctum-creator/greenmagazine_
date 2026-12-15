@@ -55,3 +55,26 @@
 .agri-dossier-side>p{font-size:15px;font-weight:900;color:#a7443f;text-align:center}
 .agri-dossier-side img{display:block;width:100%;margin-top:20px;border-radius:16px}
 @media(max-width:760px){.agri-dossier{padding:48px 20px}.agri-dossier-inner{grid-template-columns:1fr;gap:20px}.agri-dossier-side{padding-top:0}.agri-dossier h2{font-size:36px}}
+
+/* The case file and the numerical summary share one scale and reading order. */
+.agri-dossier-inner{display:block;max-width:1120px}
+.agri-dossier-copy{max-width:780px;margin-bottom:32px}
+.agri-dossier-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.agri-dossier-panels figure{min-width:0;margin:0}
+.agri-dossier-panels figcaption{min-height:42px;margin-bottom:12px;color:#a7443f;font-size:15px;font-weight:900;text-align:center}
+.agri-dossier-visual{display:grid;place-items:center;width:100%;aspect-ratio:4/3;padding:16px;border:1px solid #efd3cb;border-radius:18px;background:#fff9f6}
+.agri-dossier-visual img{display:block;width:100%;height:100%;object-fit:contain}
+
+/* A single vertical comic strip keeps the ten scenes in sequence. */
+.agri-detail .chapter,.agri-detail .chapter--green,.agri-detail .chapter--ending{padding:0;background:#fff8f3}
+.agri-detail .chapter-heading{display:none}
+.agri-detail .scene,.agri-detail .scene:nth-of-type(even){display:flex;flex-direction:column;gap:0;direction:ltr;width:min(100%,780px);max-width:none;margin:0 auto}
+.agri-detail .scene-art,.agri-detail .scene:nth-of-type(even) .scene-art{width:100%;max-width:none;margin:0;padding:0;background:none;box-shadow:none;transform:none}
+.agri-detail .scene-art img{width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.agri-detail .scene-copy{width:100%;max-width:none;margin:0;padding:12px 24px 28px;background:#fff8f3}
+.agri-detail .scene-number{margin:0 0 4px;font-size:11px}
+.agri-detail .scene-eyebrow{display:none}
+.agri-detail .scene-copy h3{margin:0 0 5px;font-size:clamp(21px,2.4vw,27px)}
+.agri-detail .scene-copy>p:last-child{margin:0;font-size:15px;line-height:1.6}
+.agri-detail .agri-end{margin:0 auto;padding-block:55px}
+@media(max-width:760px){.agri-dossier-panels{grid-template-columns:1fr}.agri-dossier-visual{max-width:540px;margin:auto}.agri-detail .scene-copy{padding:10px 16px 23px}.agri-detail .scene-copy>p:last-child{font-size:14px}}
