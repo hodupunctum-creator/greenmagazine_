@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Jua&display=swap');
 @font-face {
   font-family: 'Pretendard Variable';
   src: url('fonts/PretendardVariable.woff2') format('woff2');
@@ -413,6 +414,20 @@ img { display: block; width: 100%; }
 .berry-preview-link{display:block;min-width:0;aspect-ratio:4/3;overflow:hidden;background:#fdebf0;border-radius:3px}
 .berry-preview-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
 .berry-preview-link:focus-visible{outline:3px solid #c72c4d;outline-offset:4px}
+.berry-preview-link{position:relative;container-type:inline-size;background:#fde9ed;color:#2b1a1e;text-decoration:none;isolation:isolate}
+.berry-preview-link::before,.berry-preview-link::after{content:'';position:absolute;width:24%;aspect-ratio:1;background:#f5bd3a;border-radius:45%;z-index:-1}
+.berry-preview-link::before{left:-12%;top:-17%}.berry-preview-link::after{right:-14%;bottom:-20%;background:#51bd8d}
+.berry-preview-photo{position:absolute;display:block;width:20%;height:25%;object-fit:cover;border:.55cqw solid white;border-radius:1.5cqw;box-shadow:0 .5cqw 1cqw #8f54602b}
+.berry-preview-photo:nth-of-type(1){left:6%;top:7%;transform:rotate(-4deg)}
+.berry-preview-photo:nth-of-type(2){left:8%;top:38%;transform:rotate(3deg)}
+.berry-preview-photo:nth-of-type(3){left:6%;bottom:6%;transform:rotate(-2deg)}
+.berry-preview-photo:nth-of-type(4){right:6%;top:7%;transform:rotate(3deg)}
+.berry-preview-photo:nth-of-type(5){right:8%;top:38%;transform:rotate(-3deg)}
+.berry-preview-photo:nth-of-type(6){right:6%;bottom:6%;transform:rotate(2deg)}
+.berry-preview-title{position:absolute;left:24%;right:24%;top:12%;bottom:9%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:'Jua','Paperlogy',sans-serif}
+.berry-preview-title small{display:inline-block;margin-bottom:4cqw;padding:1cqw 2cqw;border-radius:.4cqw;background:#e5383f;color:white;font:700 2.7cqw 'Pretendard Variable',sans-serif}
+.berry-preview-title strong{font:400 7.2cqw/1.03 'Jua','Paperlogy',sans-serif;letter-spacing:-.05em;white-space:nowrap}
+.berry-preview-title em{margin-top:4cqw;font:400 2.7cqw/1.25 'Jua','Paperlogy',sans-serif;font-style:normal}
 @media(max-width:1000px){
   .meet-grid .card:nth-child(3) .image-wrap:after{display:none}
   .meet-grid .card:nth-child(3) .card-tag:after{content:' · 7가지 미션'}
