@@ -190,6 +190,8 @@ function syncAudio() {
   const ready = Number.isFinite(duration) && duration > 0;
   syncMediaControl(listenToggle, document.getElementById('audio-icon'), issueAudio.paused, '2월호 소개 음성');
   audioTime.textContent = formatTime(current);
+  const audioDuration = document.getElementById('audio-duration');
+  if (audioDuration) audioDuration.textContent = `/ ${ready ? formatTime(duration) : '0:00'}`;
   listenToggle.disabled = !ready;
   audioSeek.disabled = !ready;
   if (!ready) return;
