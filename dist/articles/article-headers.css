@@ -45,7 +45,7 @@ main .mast .header-lead{max-width:720px;margin:20px auto 0;padding-top:16px;bord
 .story-hero .story-hero-art{height:380px;min-height:0;margin-right:16px;border:9px solid white;box-shadow:16px 16px 0 #163b2c37;transform:rotate(1.5deg);overflow:hidden;background:#e5f3e0}
 .story-hero .story-hero-art img,.story-hero--farmer .story-hero-art img{width:100%;height:100%;max-height:none;border:0;box-shadow:none;object-fit:cover}
 .story-hero--isak .story-hero-art img{object-fit:contain}
-.story-hero--farmer .story-hero-art img{object-position:center 37%}
+.story-hero--farmer .story-hero-art img{object-position:center top}
 .story-hero .story-kicker{border:1px solid currentColor}
 .agri-hero{background:linear-gradient(110deg,#d67a82 0 56%,#fce5e3 56%)}
 .agri-hero .agri-hero-inner{max-width:1220px;min-height:460px;padding:36px 28px;gap:4%;grid-template-columns:1.04fr .96fr}
@@ -66,4 +66,12 @@ main .mast .head-frame{width:100%;height:380px;margin-right:16px;transform:rotat
 main .mast .portrait{width:100%;height:100%;margin:0;background:none}
 main .mast .portrait>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
 main .mast .section-chip{color:#fff}
+#content.baseball .hero-copy .kicker{margin:21px 0 12px}
+#content.baseball .hero-copy .hero-lead{margin-top:28px}
+#content.table-story .feature-split.interview-yellow{grid-template-columns:230px minmax(0,1fr);gap:48px;align-items:center}
+#content.table-story .feature-split.interview-yellow .photo{width:200px;max-width:200px;margin:0 auto}
+#content.table-story .feature-split.interview-yellow .photo img{display:block;width:200px;height:200px;min-height:0;object-fit:cover;border-radius:120px 120px 0 0}
+#content.baseball .trip-photo{margin:0}
+#content.baseball .trip-photo img{display:block;width:100%;max-height:240px;object-fit:cover}
 @media(max-width:760px){#content .hero{background:linear-gradient(var(--hero-left) 0 55%,var(--hero-right) 55%)!important}#content .hero-inner,#content.rice .hero-inner,#content.table-story .hero-inner,#content.healing .hero-inner{grid-template-columns:1fr!important;padding:28px 22px 40px;gap:18px;min-height:0!important}#content .hero-art,#content.table-story .hero-art,#content.baseball .hero-art{height:300px!important;max-width:480px;width:calc(100% - 20px);margin:0 auto 16px!important}#content .hero h1{font-size:clamp(32px,8vw,46px)!important}.story-hero--isak{background:linear-gradient(#6eb9ad 0 55%,#d8eee5 55%)}.story-hero--farmer{background:linear-gradient(#269049 0 55%,#dff0d2 55%)}.story-hero .story-hero-inner,.agri-hero .agri-hero-inner{grid-template-columns:1fr;padding:28px 22px 40px;gap:22px;min-height:0}.story-hero .story-hero-art,.agri-hero .agri-hero-art{height:300px;width:calc(100% - 20px);max-width:480px;margin:0 auto 16px}.agri-hero{background:linear-gradient(#d67a82 0 55%,#fce5e3 55%)}main .mast{grid-template-columns:1fr;padding:28px 22px 40px;gap:24px;background:linear-gradient(#2f914d 0 55%,#dfeeda 55%)}main .mast .head-frame{height:320px;max-width:480px;width:calc(100% - 20px);margin:0 auto 16px}}
+@media(max-width:760px){#content.table-story .feature-split.interview-yellow{grid-template-columns:1fr;gap:24px}#content.baseball .hero-copy .kicker{margin-top:14px}}

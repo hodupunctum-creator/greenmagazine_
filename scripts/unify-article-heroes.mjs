@@ -29,7 +29,7 @@ for (const name of fs.readdirSync(articles).filter(n => n.endsWith('.html'))) {
     html = html.replace('<p class="section-chip">Feel the Green · 농가 체감</p>', '<p class="section-chip">농가 체감</p>');
     const start = html.indexOf('<figure class="portrait">');
     const end = html.indexOf('</figure>', start) + '</figure>'.length;
-    if (start >= 0 && end > start && !html.slice(start, end).includes('class="head-frame"')) {
+    if (start >= 0 && end > start && !html.includes('<div class="head-frame">')) {
       const figure = html.slice(start, end);
       html = html.slice(0, start) + html.slice(end);
       const mastEnd = html.indexOf('</header>', html.indexOf('<header class="mast">'));
@@ -37,6 +37,7 @@ for (const name of fs.readdirSync(articles).filter(n => n.endsWith('.html'))) {
     }
   }
   if (!html.includes('font-paperlogy.css')) html = html.replace('</head>', '<link rel="stylesheet" href="../font-paperlogy.css?v=1215-1"></head>');
+  if (!html.includes('reader-display.css')) html = html.replace('</head>', '<link rel="stylesheet" href="reader-display.css?v=1215-1"></head>');
   fs.writeFileSync(file, html);
 }
 const index = path.join(root, 'index.html');
