@@ -1,0 +1,17 @@
+/* Editorial article openings: section label, headline and a short lead. */
+#content .hero-copy .category{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;width:max-content;max-width:100%;margin:0 0 18px;padding:7px 15px;border:1px solid currentColor;border-radius:999px;font-size:13px;font-weight:800;line-height:1.4;letter-spacing:0}
+#content .hero-copy .category>span{margin-left:4px;padding-left:9px;border-left:1px solid currentColor;font-size:13px;font-weight:700}
+#content .hero-copy .kicker{margin:0 0 10px;font-size:clamp(16px,1.5vw,20px);line-height:1.35}
+#content .hero-copy .byline{margin-top:13px;font-size:14px;line-height:1.55}
+#content .hero-copy .byline strong{font-size:16px}
+#content .hero-copy .hero-lead{max-width:580px;margin-top:19px;padding-top:15px;border-top:1px solid currentColor;font-size:15px;line-height:1.7;letter-spacing:-.015em;word-break:keep-all}
+#content .hero-inner{height:auto!important;min-height:440px!important}
+#content .hero-copy{padding-top:27px;padding-bottom:27px}
+#content.baseball .stadium-title>p:first-child{display:inline-block;width:max-content;max-width:100%;padding:7px 15px;border:1px solid #fff;border-radius:999px;font-size:13px;line-height:1.4}
+#content.baseball .stadium-title .hero-lead{max-width:350px;margin:16px 0 0;padding-top:12px;border-top:1px solid #fffc;color:#fff;font-size:14px;line-height:1.55}
+.agri-hero .agri-category,.story-hero .story-kicker{display:inline-block;width:max-content;max-width:100%;padding:7px 15px;border:1px solid currentColor;border-radius:999px;font-size:13px;line-height:1.4;font-weight:800}
+.agri-hero .agri-deck{max-width:550px;margin-top:17px;padding-top:15px;border-top:1px solid #784e4355}
+.story-hero .story-hero-copy>p:last-child{max-width:550px;margin-top:18px;padding-top:15px;border-top:1px solid currentColor;font-size:16px;line-height:1.65}
+main .mast .section-chip{display:inline-block;margin:0 0 15px;padding:7px 15px;border:1px solid currentColor;border-radius:999px;font:800 13px/1.4 Pretendard,Arial,sans-serif}
+main .mast .header-lead{max-width:720px;margin:20px auto 0;padding-top:16px;border-top:1px solid currentColor;font:500 16px/1.7 Pretendard,Arial,sans-serif;word-break:keep-all}
+@media(max-width:760px){#content .hero-inner{min-height:0!important}#content .hero-copy .hero-lead{font-size:14px}#content.baseball .stadium-title .hero-lead{display:none}.story-hero .story-hero-copy>p:last-child{font-size:15px}}
