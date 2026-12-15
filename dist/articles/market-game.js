@@ -43,7 +43,7 @@ const marketItems = [{"id": 0, "title": "굳지 않는 떡 기술", "short": "�
   $('help-game').onclick=()=>$('game-help').showModal();
   $('close-help').onclick=()=>$('game-help').close();
   $('continue-game').onclick=()=>$('game-help').close();
-  $('restart-game').onclick=reset; $('finish-replay').onclick=reset;
+  $('restart-game').onclick=reset; $('finish-event').onclick=()=>{ $('finish').close(); $('event-info').showModal(); };
   $('show-result').onclick=()=>$('finish').showModal();
   $('close-finish').onclick=()=>$('finish').close();
   $('close-discovery').onclick=()=>dialog.close();

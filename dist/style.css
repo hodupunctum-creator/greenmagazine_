@@ -468,6 +468,8 @@ img { display: block; width: 100%; }
 .section.enjoy .card{background:transparent}
 .section.enjoy .enjoy-banner{margin:clamp(1.5rem,3vw,2.8rem) 0 0;background:#fff0e9}
 .section.enjoy .berry-feature{background:#fff0e9}
+.berry-preview-link:has(.berry-cardnews-image){aspect-ratio:576/692;overflow:hidden}
+.berry-preview-link .berry-cardnews-image{width:100%;height:100%;object-fit:cover;transform:scale(1.035)}
 :root[data-theme='dark'] .section.feel{background:#19442f}
 :root[data-theme='dark'] .section.enjoy{background:var(--paper)}
 :root[data-theme='dark'] .section.enjoy .enjoy-banner,:root[data-theme='dark'] .section.enjoy .berry-feature{background:#352a2d}

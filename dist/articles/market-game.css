@@ -81,4 +81,7 @@
 .market-guide-doodle{position:absolute;right:1%;top:33%;width:clamp(94px,11vw,160px);height:auto;color:#f0e2ff;opacity:.5;transform:rotate(12deg);pointer-events:none}
 .market-guide .game-kicker,.market-guide h1,.market-guide>p,.market-event-callout{position:relative;z-index:1}
 @media(max-width:760px){.market-guide-doodle{right:2%;top:18%;width:105px;opacity:.24}}
+.market-guide-produce{position:absolute;right:0;bottom:17%;width:clamp(105px,11vw,155px);height:auto;color:#d9f3b8;opacity:.72;transform:rotate(-12deg);pointer-events:none}
+.market-guide .market-guide-produce{z-index:0}
+@media(max-width:760px){.market-guide-produce{right:1%;bottom:10%;width:92px;opacity:.33}}
 
