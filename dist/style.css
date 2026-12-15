@@ -369,6 +369,8 @@ img { display: block; width: 100%; }
 .feel-stage .card--feel-photo .card-link{position:static;display:inline;width:auto;height:auto;color:inherit;text-decoration:none}
 .feel-stage .card--feel-photo .card-tag{display:inline-flex;align-items:center;border-radius:20px;background:#fff;color:#1e5537!important;padding:5px 12px;font-size:13px!important;font-weight:800}
 .meet-grid .card-tag,.enjoy-spread .card-tag,.live-gallery .card-tag{display:inline-block;border-radius:20px;background:#e8f0e6;color:#1c633e;padding:4px 10px;font-size:12px;font-weight:750;line-height:1.3}
+.live-gallery .card-tag{background:#eee8f7;color:#60447f}
+:root[data-theme='dark'] .live-gallery .card-tag{background:#4c3c63;color:#f5edff}
 .meet-grid .card:nth-child(3) .image-wrap{overflow:visible}
 .meet-grid .card:nth-child(3) .image-wrap img{object-position:center 41%}
 .meet-grid .card:nth-child(3) .image-wrap:after{content:'';position:absolute;top:-12px;left:-10px;width:82px;height:82px;background:url('media/seven-missions-stamp.svg') center/contain no-repeat;transform:rotate(-12deg);filter:drop-shadow(0 2px 2px #0002);pointer-events:none}
