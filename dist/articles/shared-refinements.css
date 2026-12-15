@@ -34,3 +34,28 @@ main .related .related-grid h3{font:700 16px/1.45 Pretendard,Arial,sans-serif;co
 .agri-hero-art{max-width:320px}
 .agri-deck{font-size:15px}
 @media(max-width:760px){#content .hero-inner{min-height:0!important;height:auto!important}#content .hero-copy{padding:25px 24px}#content .hero-photo,#content.tech .hero-photo{height:300px}#content.healing .healing-art{height:320px}#content .related{margin:35px 16px 45px;padding:20px 16px}#content .related-grid,main .related .related-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#content .related-grid img,main .related .related-grid img{aspect-ratio:16/9;height:auto}.agri-hero-inner{min-height:0;padding:30px 24px;grid-template-columns:1fr}.agri-hero-art{max-width:260px}.agri-hero h1{font-size:40px}main .related{margin:35px 16px 45px;padding:20px 16px}}
+/* Keep the stadium illustration full bleed and leave clear space for the headline. */
+#content.baseball .stadium-title{z-index:2}
+#content.baseball .stadium-food{width:15%;transform:none}
+#content.baseball .spot-food-0{left:8%;top:29%}
+#content.baseball .spot-food-1{left:40%;top:29%}
+#content.baseball .spot-food-2{left:76%;top:27%}
+#content.baseball .spot-food-3{left:7%;top:50%}
+#content.baseball .spot-food-4{left:39%;top:50%}
+#content.baseball .spot-food-5{left:76%;top:49%}
+#content.baseball .spot-food-6{left:6%;top:71%}
+#content.baseball .spot-food-7{left:29%;top:71%}
+#content.baseball .spot-food-8{left:76%;top:70%}
+@media(max-width:760px){
+  #content.baseball .stadium-hero{min-height:650px}
+  #content.baseball .stadium-food{width:22%}
+  #content.baseball .spot-food-0{left:3%;top:35%}
+  #content.baseball .spot-food-1{left:39%;top:35%}
+  #content.baseball .spot-food-2{left:74%;top:34%}
+  #content.baseball .spot-food-3{left:3%;top:55%}
+  #content.baseball .spot-food-4{left:39%;top:55%}
+  #content.baseball .spot-food-5{left:74%;top:54%}
+  #content.baseball .spot-food-6{left:3%;top:75%}
+  #content.baseball .spot-food-7{left:39%;top:75%}
+  #content.baseball .spot-food-8{left:74%;top:74%}
+}
