@@ -407,3 +407,13 @@ img { display: block; width: 100%; }
 .tag{background:#fff;color:#195b3d;border:1px solid #c9dcc7;font-size:13px;padding:6px 12px}
 .enjoy-spread .card--enjoy-lead .image-wrap{background:#ffdf00}
 .enjoy-spread .card--enjoy-lead .image-wrap img[src*="beauty-8-0"]{object-fit:contain!important;object-position:center;width:100%;height:100%}
+/* Thumbnail refresh: Berry Code and food-led inner beauty art. */
+.enjoy-spread .card--enjoy-lead .image-wrap{background:#ffe400}
+.enjoy-spread .card--enjoy-lead .image-wrap img[src*="beauty-food-thumb"]{display:block;width:100%;height:100%;object-fit:cover!important;object-position:center}
+.berry-preview-link{display:block;min-width:0;aspect-ratio:4/3;overflow:hidden;background:#fdebf0;border-radius:3px}
+.berry-preview-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.berry-preview-link:focus-visible{outline:3px solid #c72c4d;outline-offset:4px}
+@media(max-width:1000px){
+  .meet-grid .card:nth-child(3) .image-wrap:after{display:none}
+  .meet-grid .card:nth-child(3) .card-tag:after{content:' · 7가지 미션'}
+}

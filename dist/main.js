@@ -55,7 +55,7 @@ const stories = [
   },
   {
     group: 'enjoy', navigation: 'enjoy', id: 'strawberry', href: 'https://hodupunctum-creator.github.io/greenmagazine/', category: '취향 저격 품종 찾기', title: '나만의 딸기 취향 찾기',
-    lead: '설향부터 금실까지, 여섯 가지 딸기', image: 'edition/strawberry.svg', alt: '신선한 딸기',
+    lead: '설향부터 금실까지, 여섯 가지 딸기', image: 'berry-code-thumbnail.png', alt: '신선한 딸기',
     body: '설향, 킹스베리, 아리향, 비타베리, 죽향, 금실. 비슷해 보이는 딸기도 품종마다 생김새와 향, 식감이 다릅니다.'
   },
   {
