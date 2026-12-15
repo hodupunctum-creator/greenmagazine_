@@ -441,7 +441,7 @@ img { display: block; width: 100%; }
 .section.feel .section-head h2{color:#fff}
 .section.feel .feel-stage{background:transparent}
 .section.feel .feature-band{background:transparent}
-.section.enjoy{background:#e8f3e2}
+.section.enjoy{background:var(--paper)}
 .section.enjoy .enjoy-panel{background:transparent;padding:0}
 .section.enjoy .enjoy-spread{max-width:none;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);align-items:start;gap:clamp(16px,2.5vw,34px)}
 .section.enjoy .card--enjoy-lead .image-wrap{aspect-ratio:4/3!important;background:#e9dfd0}
@@ -453,7 +453,7 @@ img { display: block; width: 100%; }
 .section.enjoy .enjoy-banner{margin:clamp(1.5rem,3vw,2.8rem) 0 0;background:#fff0e9}
 .section.enjoy .berry-feature{background:#fff0e9}
 :root[data-theme='dark'] .section.feel{background:#19442f}
-:root[data-theme='dark'] .section.enjoy{background:#203325}
+:root[data-theme='dark'] .section.enjoy{background:var(--paper)}
 :root[data-theme='dark'] .section.enjoy .enjoy-banner,:root[data-theme='dark'] .section.enjoy .berry-feature{background:#352a2d}
 :root[data-theme='dark'] .section.enjoy .berry-feature-copy{color:#fff0f3}
 :root[data-theme='dark'] .section.enjoy .berry-story-link{color:inherit}
