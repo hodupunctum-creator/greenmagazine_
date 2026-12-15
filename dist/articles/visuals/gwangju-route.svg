@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" role="img" aria-labelledby="title desc">
+<title id="title">광주 1박 로컬투어 안내</title><desc id="desc">무등산 브루어리, 창억떡, 삼애다원으로 이어지는 광주 여행 경로를 표현한 일러스트</desc>
+<rect width="760" height="250" rx="22" fill="#eaf2dc"/>
+<path d="M75 90 Q108 32 181 40 L240 15 291 45 360 20 425 52 508 36 576 66 651 52 685 106 666 154 706 190 632 223 565 202 478 232 412 206 341 228 270 198 193 218 132 178 74 168Z" fill="#c6dfac" stroke="#6d9b64" stroke-width="4"/>
+<path d="M120 171 C245 172 274 89 371 109 S523 192 645 79" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" stroke-dasharray="1 27"/>
+<path d="M120 171 C245 172 274 89 371 109 S523 192 645 79" fill="none" stroke="#2c7b52" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 10"/>
+<g font-family="Paperlogy,Arial,sans-serif" font-weight="700" text-anchor="middle" fill="#194e36">
+<circle cx="120" cy="171" r="16" fill="#e68855" stroke="#fff" stroke-width="5"/><text x="120" y="207" font-size="17">무등산 브루어리</text>
+<circle cx="375" cy="110" r="16" fill="#e68855" stroke="#fff" stroke-width="5"/><text x="375" y="76" font-size="17">창억떡</text>
+<circle cx="645" cy="79" r="16" fill="#e68855" stroke="#fff" stroke-width="5"/><text x="645" y="120" font-size="17">삼애다원</text>
+</g><text x="42" y="41" fill="#194e36" font-family="Paperlogy,Arial,sans-serif" font-size="24" font-weight="800">광주</text>
+</svg>

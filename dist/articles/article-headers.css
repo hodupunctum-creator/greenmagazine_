@@ -88,3 +88,51 @@ main .mast .section-chip{color:#fff}
 .story-hero--farmer .story-hero-art{width:min(100%,390px);height:auto;min-height:0;aspect-ratio:1;margin:0 auto;border:0;border-radius:18px;overflow:hidden;box-shadow:16px 16px 0 #163b2c37}
 .story-hero--farmer .story-hero-art img{display:block;width:100%;height:100%;max-height:none;object-fit:cover;object-position:center;background:transparent}
 @media(max-width:760px){.story-hero--farmer .story-hero-art{width:min(calc(100% - 20px),390px);height:auto;margin:0 auto 16px}}
+
+/* February editorial adjustments */
+#content.tech .hero-inner{border-left:0!important}
+#content.table-story .hero-art{width:min(100%,390px);height:390px!important;min-height:0;margin:0 auto!important;padding:12px;background:#fff9e9;border-radius:18px;justify-self:center;overflow:hidden}
+#content.table-story .hero-art:before{content:none!important;display:none!important}
+#content.table-story .hero-art .plant-art{display:block;width:100%;height:100%;object-fit:contain!important;mix-blend-mode:normal!important}
+#content.table-story .pollination-art{display:block;max-width:400px;width:100%;margin:30px auto;mix-blend-mode:normal!important}
+.story-hero--isak .story-hero-art{width:min(100%,405px);height:auto;aspect-ratio:1130/1060;margin:0 auto;justify-self:center}
+.story-hero--isak .story-hero-art img{display:block;width:100%;height:100%;object-fit:cover}
+#content.table-story .metrics[data-visual]{gap:16px;padding:22px 0;background:transparent}
+#content.table-story .metrics[data-visual]>div{position:relative;min-width:0;padding:22px 22px 30px;background:#fffdf6;border:1px solid #ecdcb8;border-radius:16px;box-shadow:0 8px 22px #7b531017;overflow:hidden}
+#content.table-story .metrics[data-visual]>div:after{content:"";display:block;width:var(--fill,65%);height:7px;margin-top:19px;background:linear-gradient(90deg,#f4b848,#e47725);border-radius:99px}
+#content.table-story .metrics[data-visual="loss"]>div:after{background:linear-gradient(90deg,#f3b661,#d56d51)}
+#content.rice .process>div{gap:20px}
+#content.rice .process article{padding:14px 14px 20px;background:#fffaf0;border:1px solid #efd8ae;border-radius:16px;box-shadow:0 8px 22px #76451b12}
+#content.rice .process article img{display:block;width:100%;height:145px;margin:0 0 17px;object-fit:cover;border-radius:10px}
+@media(max-width:760px){#content.table-story .hero-art{width:min(calc(100% - 20px),390px);height:auto!important;aspect-ratio:1}.story-hero--isak .story-hero-art{width:min(calc(100% - 20px),405px);height:auto}.story-hero--isak .story-hero-art img{height:100%}}
+
+/* Preserve the complete fruit composition in Trend Green. */
+#content.beauty .hero-art{height:auto!important;aspect-ratio:1586/1086;background:#ffe500}
+#content.beauty .hero-art .beauty-hero-image{display:block;width:100%;height:100%!important;object-fit:contain!important}
+#content.beauty .type-band{overflow:hidden;padding:0;white-space:nowrap}
+#content.beauty .type-band-track{display:flex;width:max-content;animation:beauty-flow 22s linear infinite}
+#content.beauty .type-band-track span{display:block;flex:none;padding-right:.35em}
+@keyframes beauty-flow{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){#content.beauty .type-band-track{animation:none}}
+
+/* Let the Onyu garden photograph fill a smaller, clean frame. */
+#content.healing .hero-art{width:min(100%,470px);height:340px!important;margin-inline:auto!important;justify-self:center;border-radius:15px}
+#content.healing .healing-art{width:100%;height:100%!important;padding:0!important;background:none!important}
+#content.healing .healing-photo{display:block;width:100%;height:100%!important;object-fit:cover;object-position:center 62%}
+#content.healing .botanical{display:none!important}
+#content.healing .garden-spaces>div{padding:20px;background:#f4f7ed;border:1px solid #dbe7c7;border-radius:14px;box-shadow:0 8px 20px #264e2910}
+#content.healing .garden-spaces>div:before{content:'✿';display:grid;place-items:center;width:39px;height:39px;margin-bottom:14px;border-radius:50%;background:#e7edcc;color:#b56c22;font-size:24px}
+#content.healing .garden-spaces>div:nth-child(2):before{content:'❀'}
+#content.healing .garden-spaces>div:nth-child(3):before{content:'✺'}
+#content.healing .garden-spaces>div:nth-child(4):before{content:'✿'}
+#content.healing .healing-split .photo{max-width:390px;justify-self:center}
+#content.healing .healing-split .photo img{width:100%;height:auto!important;min-height:0!important;border-radius:14px}
+#content.healing .pullquote{position:relative;overflow:hidden;background:#f8f0d9;border:1px solid #d8a558;border-radius:22px}
+#content.healing .pullquote:before,#content.healing .pullquote:after{content:'';position:absolute;top:0;bottom:0;width:130px;background:url('visuals/marigold-drawing.webp') center/contain no-repeat;opacity:.42;pointer-events:none}
+#content.healing .pullquote:before{left:0;transform:rotate(-15deg)}
+#content.healing .pullquote:after{right:0;transform:scaleX(-1) rotate(-15deg)}
+#content.baseball .gwangju-route{max-width:760px;margin:28px auto 34px}
+#content.baseball .gwangju-route img{display:block;width:100%;border-radius:20px}
+#content.baseball .gwangju-route figcaption{margin-top:9px;color:#4b6c52;font-size:12px;text-align:center}
+#content .related-grid img,.story-related-grid img,.agri-related-grid img{display:block;width:100%;height:180px!important;aspect-ratio:16/9!important;object-fit:cover!important;border-radius:9px}
+@media(max-width:760px){#content.beauty .hero-art{width:min(calc(100% - 20px),480px);height:auto!important;aspect-ratio:1586/1086}#content.healing .hero-art{width:min(calc(100% - 20px),470px);height:300px!important}#content.healing .pullquote:before,#content.healing .pullquote:after{width:60px;opacity:.22}}

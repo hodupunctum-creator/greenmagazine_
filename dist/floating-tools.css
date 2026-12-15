@@ -31,3 +31,4 @@
 @media(max-width:900px){.masthead-inner{grid-template-columns:120px minmax(0,1fr) 210px;gap:10px}.masthead .mega-trigger{font-size:12px;padding-inline:2px}}
 @media(max-width:760px){.masthead-inner{grid-template-columns:minmax(0,1fr) 205px;gap:3px 10px}.masthead .brand{grid-column:1/-1;grid-row:1}.masthead nav{grid-column:1;grid-row:2}.reading-tools{grid-column:2;grid-row:2}.audio-tool{gap:5px}.audio-player{padding-right:6px}}
 @media(max-width:540px){.masthead-inner{grid-template-columns:1fr}.masthead nav{grid-column:1;grid-row:2}.reading-tools{grid-column:1;grid-row:3;justify-self:end;width:min(225px,100%);border:0;padding:0 0 5px}.floating-tools{top:auto;bottom:14px;right:10px;transform:none;gap:7px}.floating-tool-control{width:40px;height:40px}.floating-tool-control svg{width:19px;height:19px}.floating-tooltip{font-size:12px}}
+.article-utilities{display:none!important}

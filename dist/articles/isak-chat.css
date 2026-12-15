@@ -29,3 +29,5 @@
 :root[data-text='large'] .isak-bubble>p,:root[data-text='large'] .isak-chat-intro{font-size:1.15rem}
 :root[data-text='large'] .isak-tip ul{font-size:1rem}
 @media(max-width:640px){.isak-chat-section{padding:1.25rem .8rem}.isak-chat-section .story-section-head{display:block}.isak-chat-section .story-section-head span{display:block;margin-bottom:.4rem}.isak-chat{gap:1.75rem}.isak-message--question{max-width:88%}.isak-avatar{width:2.6rem;height:2.6rem;font-size:.7rem}.isak-bubble{padding:1rem}.isak-bubble h3{font-size:1.32rem}}
+.isak-avatar{overflow:hidden;background:#e8f7e8}
+.isak-avatar img{display:block;width:100%;height:100%;object-fit:contain}
