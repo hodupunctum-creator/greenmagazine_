@@ -38,14 +38,14 @@ main .related .related-grid h3{font:700 16px/1.45 Pretendard,Arial,sans-serif;co
 #content.baseball .stadium-title{z-index:2}
 #content.baseball .stadium-food{width:15%;transform:none}
 #content.baseball .spot-food-0{left:8%;top:29%}
-#content.baseball .spot-food-1{left:40%;top:29%}
-#content.baseball .spot-food-2{left:76%;top:27%}
+#content.baseball .spot-food-1{left:38%;top:29%}
+#content.baseball .spot-food-2{left:69%;top:27%}
 #content.baseball .spot-food-3{left:7%;top:50%}
-#content.baseball .spot-food-4{left:39%;top:50%}
-#content.baseball .spot-food-5{left:76%;top:49%}
+#content.baseball .spot-food-4{left:38%;top:50%}
+#content.baseball .spot-food-5{left:69%;top:49%}
 #content.baseball .spot-food-6{left:6%;top:71%}
 #content.baseball .spot-food-7{left:29%;top:71%}
-#content.baseball .spot-food-8{left:76%;top:70%}
+#content.baseball .spot-food-8{left:70%;top:70%}
 @media(max-width:760px){
   #content.baseball .stadium-hero{min-height:650px}
   #content.baseball .stadium-food{width:22%}
