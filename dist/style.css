@@ -454,6 +454,8 @@ img { display: block; width: 100%; }
 :root[data-theme='dark'] .section.feel{background:#1c3040}
 :root[data-theme='dark'] .section.enjoy{background:#203325}
 :root[data-theme='dark'] .section.enjoy .enjoy-banner,:root[data-theme='dark'] .section.enjoy .berry-feature{background:#352a2d}
+:root[data-theme='dark'] .section.enjoy .berry-feature-copy{color:#fff0f3}
+:root[data-theme='dark'] .section.enjoy .berry-story-link{color:inherit}
 
 /* Reader preferences apply to the whole navigation as well as article content. */
 :root[data-theme='dark'] .masthead,
@@ -485,4 +487,10 @@ img { display: block; width: 100%; }
 .agri-feature-facts span{display:inline-block;padding:5px 9px;border:1px solid #a74f58;border-radius:999px;color:#7d303a;background:#fff7f3;font-size:12px;font-weight:800}
 @media(max-width:640px){.agri-feature-facts{gap:4px;margin-top:8px}.agri-feature-facts span{font-size:9px;padding:3px 5px}}
 
-.live-gallery .image-wrap img[src*='tomato-farmers-header']{object-fit:contain!important;background:#dfeeda}
+.live-gallery .image-wrap img[src*='tomato-farmers-thumbnail-wide']{object-fit:cover!important;object-position:center;background:#dfeeda}
+
+/* Keep the phone feature readable when the site-wide text size is enlarged. */
+:root[data-text='large'] .agri-feature{height:auto;min-height:300px;overflow:visible;padding-block:28px}
+:root[data-text='large'] .agri-poster{align-self:center;margin-block:0}
+@media(max-width:760px){:root[data-text='large'] .agri-feature{min-height:245px}}
+@media(max-width:460px){:root[data-text='large'] .agri-feature{min-height:220px}}
