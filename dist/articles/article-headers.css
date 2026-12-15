@@ -27,6 +27,9 @@ main .mast .header-lead{max-width:720px;margin:20px auto 0;padding-top:16px;bord
 #content.fact{--hero-left:#c9774e;--hero-right:#f5e4d9;--hero-ink:#fff}
 #content.baseball{--hero-left:#2e914d;--hero-right:#dcedcf;--hero-ink:#fff}
 #content .hero{background:linear-gradient(110deg,var(--hero-left) 0 56%,var(--hero-right) 56%)!important;min-height:0!important}
+/* Let every article opening span the viewport like the farm interview. */
+#content .hero,.story-page>.story-hero,.agri-detail>.agri-hero{width:100%;max-width:none;margin-inline:0}
+#content .hero-inner{margin-inline:auto}
 #content .hero::after,#content .hero-copy::before,#content .hero-copy::after{display:none!important}
 #content .hero-inner,#content.rice .hero-inner,#content.table-story .hero-inner,#content.healing .hero-inner{max-width:1220px;min-height:460px!important;height:auto!important;display:grid;grid-template-columns:1.04fr .96fr!important;gap:4%;padding:34px 28px;align-items:center}
 #content .hero-copy,#content.healing .hero-copy,#content.beauty .hero-copy{padding:18px 10px!important;background:none!important;color:var(--hero-ink)!important}
