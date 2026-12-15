@@ -451,6 +451,25 @@ img { display: block; width: 100%; }
 :root[data-theme='dark'] .section.feel{background:#1b2922}
 :root[data-theme='dark'] .section.enjoy{background:#203325}
 :root[data-theme='dark'] .section.enjoy .enjoy-banner,:root[data-theme='dark'] .section.enjoy .berry-feature{background:#352a2d}
+
+/* Reader preferences apply to the whole navigation as well as article content. */
+:root[data-theme='dark'] .masthead,
+:root[data-theme='dark'] .first-screen .masthead{background:rgba(25,42,32,.97)!important;border-bottom:1px solid #55715d!important;color:#eaf1e9!important}
+:root[data-theme='dark'] .masthead-inner{background:transparent!important}
+:root[data-theme='dark'] .mega-menu{background:rgba(25,42,32,.98)!important;color:#eaf1e9!important}
+:root[data-text='large'] .masthead .mega-trigger{font-size:18px!important}
+:root[data-text='large'] .mega-column-title{font-size:18px!important}
+:root[data-text='large'] .mega-links a,
+:root[data-text='large'] .mega-links button{font-size:16px!important;line-height:1.6!important}
+:root[data-text='large'] .reading-tools :is(a,button,.audio-label,.audio-time){font-size:16px!important}
+:root[data-text='large'] .masthead .brand-issue{font-size:13px!important}
+:root[data-text='large'] .section .card-tag,
+:root[data-text='large'] .section .card-subcopy{font-size:15px!important}
+:root[data-text='large'] .section .card h3{font-size:clamp(19px,1.7vw,25px)!important}
+:root[data-text='large'] .section .card-lead{font-size:18px!important}
+:root[data-text='large'] .footer-address p,
+:root[data-text='large'] .contact-item :is(p,span){font-size:16px!important}
+@media(max-width:640px){:root[data-text='large'] .masthead .mega-trigger{font-size:13px!important}:root[data-text='large'] .mega-links a,:root[data-text='large'] .mega-links button{font-size:15px!important}:root[data-text='large'] .section .card h3{font-size:16px!important}}
 .live-gallery .card-subcopy{margin:.45rem 0 0;color:#526659;font-size:clamp(.75rem,1vw,.9rem);line-height:1.55;word-break:keep-all}
 .live-gallery .card h3{line-height:1.4}
 @media(max-width:640px){.section.enjoy .enjoy-spread{grid-template-columns:1fr 1fr;gap:12px}.section.enjoy .card--enjoy-lead .image-wrap{aspect-ratio:4/5!important}.section.enjoy .card--enjoy-brief .image-wrap{aspect-ratio:8/5!important}.section.enjoy .card-copy{padding:9px 0}.section.enjoy .card h3{font-size:14px}.section.enjoy .card-lead{font-size:11px}}
