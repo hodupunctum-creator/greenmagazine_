@@ -1,8 +1,7 @@
 /* Separate comparison concept: the original index.html remains unchanged. */
 html{scroll-behavior:smooth}
-.first-screen{height:100vh;height:100svh;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.first-screen{height:100vh;height:100svh;display:grid;grid-template-rows:minmax(0,1fr)}
 .first-screen .hero{width:100%;height:100%;min-height:0;margin:0}
-.first-screen .keywords{width:100%;margin:0}
 .first-screen .hero-copy{padding:1rem 1.25rem 3.5rem}
 .first-screen .hero h1{font-size:clamp(2.7rem,7vw,7rem)}
 .first-screen .hero video{object-position:center}
@@ -14,7 +13,7 @@ html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* Let the main video run behind the softly separated menu bar. */
-.first-screen{position:relative;grid-template-rows:minmax(0,1fr) auto}
+.first-screen{position:relative;grid-template-rows:minmax(0,1fr)}
 .first-screen .masthead{position:absolute;top:0;left:0;right:0;z-index:50;background:#f8faf7d9;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff77}
 .first-screen .masthead-inner{background:transparent}
 .first-screen .hero{grid-row:1}

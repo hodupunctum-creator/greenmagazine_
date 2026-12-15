@@ -75,23 +75,11 @@ const stories = [
   }
 ];
 
-const tagRows = [
-  ['BeeSion', '꽃가루받이', '굳지않는떡', '숨은농업과학찾기', '먹는뷰티'],
-  ['야구푸드', '취향저격딸기', '치유농장', '그린팩트체크', '꿀벌응애']
-];
-
 function element(tagName, className, text) {
   const node = document.createElement(tagName);
   if (className) node.className = className;
   if (text) node.textContent = text;
   return node;
-}
-
-for (const [index, tags] of tagRows.entries()) {
-  const track = document.querySelector(`[data-tag-row="${index}"]`);
-  const group = element('div', 'ticker-group');
-  group.append(...tags.map((tag) => element('span', 'tag', `#${tag}`)));
-  track.append(group);
 }
 
 const dialog = document.getElementById('article');
@@ -280,15 +268,6 @@ for (const story of stories) {
 }
 
 const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-const keywords = document.querySelector('.keywords');
-const tickerToggle = document.getElementById('ticker-toggle');
-
-function setTickerPaused(paused) {
-  keywords.classList.toggle('is-paused', paused);
-  if (tickerToggle) syncMediaControl(tickerToggle, document.getElementById('ticker-icon'), paused, '해시태그 움직임');
-}
-
-if (tickerToggle) tickerToggle.addEventListener('click', () => setTickerPaused(!keywords.classList.contains('is-paused')));
 
 const video = document.getElementById('hero-video');
 const videoToggle = document.getElementById('video-toggle');
@@ -309,8 +288,6 @@ videoToggle.addEventListener('click', () => {
 });
 
 function applyMotionPreference() {
-  keywords.classList.toggle('was-reduced', motion.matches);
-  setTickerPaused(true);
   if (motion.matches) video.pause();
   else playVideo();
 }

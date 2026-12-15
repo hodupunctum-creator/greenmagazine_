@@ -45,8 +45,8 @@ img { display: block; width: 100%; }
 .masthead { position: relative; z-index: 5; background: var(--surface); }
 .masthead-inner { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: center; gap: .45rem clamp(1rem, 4vw, 3.25rem); padding: .95rem 0 .48rem; border-bottom: 1px solid var(--line); }
 .brand { display: flex; flex-direction: column; align-items: flex-start; gap: .15rem; width: clamp(8.25rem, 15.5vw, 11.75rem); }
-.brand img { height: auto; mix-blend-mode: multiply; }
-:root[data-theme='dark'] .brand img { filter: invert(1) grayscale(1); mix-blend-mode: screen; }
+.brand img { display: block; width: 100%; aspect-ratio: 188 / 42; height: auto; object-fit: cover; object-position: center; }
+:root[data-theme='dark'] .brand img { filter: invert(1) grayscale(1); }
 .brand-issue { padding-inline-start: .32rem; font-size: .83rem; letter-spacing: .01em; }
 .masthead nav { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: center; }
 .menu { position: relative; min-width: 0; }
