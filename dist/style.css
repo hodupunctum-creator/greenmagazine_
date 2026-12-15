@@ -437,8 +437,9 @@ img { display: block; width: 100%; }
 
 /* December editorial polish: complete section backgrounds and clear hierarchy. */
 .hero video{transform:scale(1.23);transform-origin:center top;object-position:center 43%}
-.section.feel{background:#f3f6f0;padding-bottom:clamp(1.25rem,2.75vw,2.2rem)}
+.section.feel{background:#e7f0f6;padding-bottom:clamp(1.25rem,2.75vw,2.2rem)}
 .section.feel .feel-stage{background:transparent}
+.section.feel .feature-band{background:transparent}
 .section.enjoy{background:#e8f3e2}
 .section.enjoy .enjoy-panel{background:transparent;padding:0}
 .section.enjoy .enjoy-spread{max-width:none;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);align-items:start;gap:clamp(16px,2.5vw,34px)}
@@ -450,7 +451,7 @@ img { display: block; width: 100%; }
 .section.enjoy .card{background:transparent}
 .section.enjoy .enjoy-banner{margin:clamp(1.5rem,3vw,2.8rem) 0 0;background:#fff0e9}
 .section.enjoy .berry-feature{background:#fff0e9}
-:root[data-theme='dark'] .section.feel{background:#1b2922}
+:root[data-theme='dark'] .section.feel{background:#1c3040}
 :root[data-theme='dark'] .section.enjoy{background:#203325}
 :root[data-theme='dark'] .section.enjoy .enjoy-banner,:root[data-theme='dark'] .section.enjoy .berry-feature{background:#352a2d}
 
