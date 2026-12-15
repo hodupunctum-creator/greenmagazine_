@@ -459,3 +459,6 @@ img { display: block; width: 100%; }
 .section.enjoy{padding-block:clamp(3rem,5vw,4.5rem)}
 .section.enjoy .section-head{margin-bottom:clamp(1.5rem,2.5vw,2.5rem)}
 @media(max-width:640px){.section.enjoy{padding-block:2.25rem}.section.enjoy .section-head{margin-bottom:1.4rem}}
+.agri-feature-facts{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 0}
+.agri-feature-facts span{display:inline-block;padding:5px 9px;border:1px solid #a74f58;border-radius:999px;color:#7d303a;background:#fff7f3;font-size:12px;font-weight:800}
+@media(max-width:640px){.agri-feature-facts{gap:4px;margin-top:8px}.agri-feature-facts span{font-size:9px;padding:3px 5px}}

@@ -20,8 +20,8 @@ const stories = [
     body: '벌통 속에 숨은 작은 해충을 찾아 나선 AI 탐정 비전. 꿀벌응애와 이를 찾아내는 농업기술을 살펴봅니다.'
   },
   {
-    group: 'meet', navigation: 'meet', category: 'AI 이삭이, 이 달의 영농 키워드', title: '이삭이가 콕 집은 2월 영농 이슈',
-    lead: '이달의 영농 키워드', image: 'bee-poster.webp?v=2', alt: '들판에서 벌통을 살피는 양봉 작업자',
+    group: 'meet', navigation: 'meet', href: 'isak.html', category: 'AI 이삭이, 이달의 영농 키워드', title: 'AI 이삭이와 살펴보는 2월 영농 이슈',
+    lead: '고추 파종·겨울 딸기·병해충 관리', image: 'isak-phone-2027.png', alt: 'AI 이삭이 영농 브리핑 화면',
     body: '계절이 바뀌기 시작하는 2월, 농가에서 살펴볼 영농 이슈를 소개합니다.'
   },
   {
@@ -64,9 +64,9 @@ const stories = [
     body: '온유원에서는 겨울에도 꽃차를 만날 수 있습니다. 농장의 풍경과 꽃을 매개로 일상에 쉼을 더하는 치유농장 이야기입니다.'
   },
   {
-    group: 'live', navigation: 'live', id: 'aquaponics', category: '귀농·귀촌 스토리', title: '아쿠아포닉스로 귀농의 길을 열다',
-    lead: '서유채농장 홍민정 대표', image: 'farmer.webp', alt: '서유채농장의 시설과 재배 작물',
-    body: '물고기 양식과 작물 재배를 연결하는 아쿠아포닉스. 이 방식으로 농사를 짓는 서유채농장 홍민정 대표의 귀농 이야기를 소개합니다.'
+    group: 'live', navigation: 'live', id: 'aquaponics', href: 'tomato.html', category: '귀농·귀촌 스토리', title: '친구 따라 귀농한 MZ 여성농부의 토마토 판로 개척기',
+    lead: '친구 따라 귀농한', image: 'tomato-farmer-2027.png', alt: '토마토 바구니를 든 여성농부',
+    body: '고우나·채은 씨가 농장에서 배우고 온라인 직거래로 판로를 만들어 가는 이야기.'
   },
   {
     group: 'live', navigation: 'live', id: 'strawberry-price', href: 'fact-check.html', category: '그린 팩트체크', title: '올봄 농산물 값 폭등할까?',

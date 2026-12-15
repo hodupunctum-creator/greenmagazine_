@@ -45,3 +45,13 @@
 .agri-end a:hover{color:#d6f0b9}
 @media(max-width:760px){.agri-hero-inner{min-height:0;padding:48px 22px 60px;grid-template-columns:1fr;gap:42px}.agri-hero h1{font-size:48px}.agri-deck{font-size:15px}.agri-hero-art{width:min(74%,380px)}.story-index{justify-content:flex-start;padding:17px 22px;gap:12px 20px}.story-index span{flex-basis:100%}.chapter{padding:70px 20px 45px}.chapter-heading{margin-bottom:48px}.chapter-heading h2{font-size:37px}.scene,.scene:nth-of-type(even){direction:ltr;grid-template-columns:1fr;gap:23px;margin-bottom:65px}.scene-art{max-width:540px;width:100%;margin:auto}.scene-copy{max-width:540px;width:100%;margin:auto}.scene-number{margin-bottom:14px}.scene-copy h3{font-size:34px}.scene-copy>p:last-child{font-size:16px}.fact-strip{margin-bottom:55px}.agri-end{margin-top:40px;padding:45px 22px}}
 @media(max-width:460px){.agri-hero h1{font-size:41px}.agri-subtitle{font-size:19px}.chapter-heading h2{font-size:32px}.fact-strip{gap:8px}.fact-strip>div{padding:18px 14px}.fact-strip strong{font-size:38px}.fact-strip p{font-size:13px}.scene-art{padding:7px}.agri-end a{margin:9px 0}}
+.agri-dossier{background:#ffeded;padding:70px 28px}
+.agri-dossier-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1fr .76fr;gap:50px;align-items:start}
+.agri-dossier-eyebrow{color:#b3453d;font-size:13px;font-weight:900;letter-spacing:.15em}
+.agri-dossier h2{font-size:clamp(35px,4vw,58px);line-height:1.2;letter-spacing:-.06em;margin:18px 0}
+.agri-dossier-copy>p:not(.agri-dossier-eyebrow){max-width:600px;font-size:17px;line-height:1.8}
+.agri-case-file{display:block;width:100%;margin:35px 0 0;border-radius:18px}
+.agri-dossier-side{padding-top:115px}
+.agri-dossier-side>p{font-size:15px;font-weight:900;color:#a7443f;text-align:center}
+.agri-dossier-side img{display:block;width:100%;margin-top:20px;border-radius:16px}
+@media(max-width:760px){.agri-dossier{padding:48px 20px}.agri-dossier-inner{grid-template-columns:1fr;gap:20px}.agri-dossier-side{padding-top:0}.agri-dossier h2{font-size:36px}}

@@ -20,8 +20,8 @@ const stories = [
     body: '벌통 속에 숨은 작은 해충을 찾아 나선 AI 탐정 비전. 꿀벌응애와 이를 찾아내는 농업기술을 살펴봅니다.'
   },
   {
-    group: 'meet', navigation: 'meet', category: 'AI 이삭이, 이 달의 영농 키워드', title: '이삭이가 콕 집은 2월 영농 이슈',
-    lead: '이달의 영농 키워드', image: 'bee-poster.webp?v=2', alt: '들판에서 벌통을 살피는 양봉 작업자',
+    group: 'meet', navigation: 'meet', href: 'articles/isak.html', category: 'AI 이삭이, 이달의 영농 키워드', title: 'AI 이삭이와 살펴보는 2월 영농 이슈',
+    lead: '고추 파종·겨울 딸기·병해충 관리', image: 'isak-phone-2027.png', alt: 'AI 이삭이 휴대전화 화면과 세 가지 2월 영농 이슈',
     body: '계절이 바뀌기 시작하는 2월, 농가에서 살펴볼 영농 이슈를 소개합니다.'
   },
   {
@@ -64,9 +64,9 @@ const stories = [
     body: '온유원에서는 겨울에도 꽃차를 만날 수 있습니다. 농장의 풍경과 꽃을 매개로 일상에 쉼을 더하는 치유농장 이야기입니다.'
   },
   {
-    group: 'live', navigation: 'live', id: 'aquaponics', category: '귀농·귀촌 스토리', title: '친구 따라 귀농한 MZ 여성농부의 토마토 판로 개척기',
-    lead: '친구 따라 귀농한', image: 'tomato-farmer-placeholder.png', alt: '토마토 농장을 살피는 여성 농부의 연출 이미지',
-    body: '토마토 판로를 개척하는 MZ 여성농부의 이야기를 준비하고 있습니다. 취재 사진과 원고가 확정되면 이곳에 반영됩니다.'
+    group: 'live', navigation: 'live', id: 'aquaponics', href: 'articles/tomato.html', category: '귀농·귀촌 스토리', title: '친구 따라 귀농한 MZ 여성농부의 토마토 판로 개척기',
+    lead: '친구 따라 귀농한', image: 'tomato-farmer-2027.png', alt: '수확한 토마토 바구니를 든 여성농부',
+    body: '고우나·채은 씨가 농장에서 배우고 온라인 직거래로 판로를 만들어 가는 이야기.'
   },
   {
     group: 'live', navigation: 'live', id: 'strawberry-price', href: 'articles/fact-check.html', category: '그린 팩트체크', title: '올봄 농산물 값 폭등할까?',
@@ -227,7 +227,7 @@ fetch(issueAudio.dataset.src)
 function createStoryCard(story) {
   if (story.layout === 'feel-banner') {
     const banner = element('article', 'agri-feature');
-    banner.innerHTML = `<a class="agri-poster" href="articles/agri-tech.html" aria-label="전지적 농업기술 시점 상세페이지"><img src="media/beesion-detective-poster.png" alt="AI 탐정 비전의 특별한 수사, 딸기와 꿀벌, 돋보기를 든 탐정 캐릭터" loading="lazy"></a><div class="agri-copy"><p class="feature-label">전지적 농업기술 시점</p><h3>벌통 속 숨은 해충,<br>AI 탐정 비전의 특별한 수사</h3><p class="feature-tags">#스마트양봉 #꿀벌응애 #BeeSion</p><a class="feature-action" href="articles/agri-tech.html">이야기 살펴보기 <span aria-hidden="true">→</span></a></div>`;
+    banner.innerHTML = `<a class="agri-poster" href="articles/agri-tech.html" aria-label="전지적 농업기술 시점 상세페이지"><img src="media/beesion-detective-poster.png" alt="AI 탐정 비전의 특별한 수사, 딸기와 꿀벌, 돋보기를 든 탐정 캐릭터" loading="lazy"></a><div class="agri-copy"><p class="feature-label">전지적 농업기술 시점</p><h3>벌통 속 숨은 해충,<br>AI 탐정 비전의 특별한 수사</h3><p class="agri-feature-facts"><span>30초 탐색</span><span>97.8% 검출</span><span>16개 항목 점검</span></p><p class="feature-tags">#스마트양봉 #꿀벌응애 #BeeSion</p><a class="feature-action" href="articles/agri-tech.html">이야기 살펴보기 <span aria-hidden="true">→</span></a></div>`;
     return banner;
   }
   const card = element('article', story.layout ? `card card--${story.layout}` : 'card');
