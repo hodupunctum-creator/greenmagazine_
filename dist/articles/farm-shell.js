@@ -65,7 +65,7 @@ const stories = [
   },
   {
     group: 'live', navigation: 'live', id: 'aquaponics', href: 'tomato.html', category: '귀농·귀촌 스토리', title: '친구 따라 귀농한 MZ 여성농부의 토마토 판로 개척기',
-    lead: '친구 따라 귀농한', image: 'tomato-farmer-2027.png', alt: '토마토 바구니를 든 여성농부',
+    lead: '친구 따라 귀농한', image: 'tomato-farmers-header.jpg', alt: '토마토를 함께 들고 있는 고우나·채은 씨',
     body: '고우나·채은 씨가 농장에서 배우고 온라인 직거래로 판로를 만들어 가는 이야기.'
   },
   {
