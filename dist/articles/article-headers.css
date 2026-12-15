@@ -136,3 +136,28 @@ main .mast .section-chip{color:#fff}
 #content.baseball .gwangju-route figcaption{margin-top:9px;color:#4b6c52;font-size:12px;text-align:center}
 #content .related-grid img,.story-related-grid img,.agri-related-grid img{display:block;width:100%;height:180px!important;aspect-ratio:16/9!important;object-fit:cover!important;border-radius:9px}
 @media(max-width:760px){#content.beauty .hero-art{width:min(calc(100% - 20px),480px);height:auto!important;aspect-ratio:1586/1086}#content.healing .hero-art{width:min(calc(100% - 20px),470px);height:300px!important}#content.healing .pullquote:before,#content.healing .pullquote:after{width:60px;opacity:.22}}
+
+/* Keep the pollination illustration full bleed at its natural portrait ratio. */
+#content.table-story .hero-art{width:min(100%,320px);height:auto!important;aspect-ratio:394/484;padding:0;background:#ffed98}
+#content.table-story .hero-art .plant-art{object-fit:cover!important}
+
+/* These source images contain fine print; display them at a readable native scale. */
+.story-hero--isak .story-hero-art{width:min(100%,325px);border-radius:16px}
+.story-hero--isak .story-hero-art img{object-fit:contain}
+#content.tech figure.photo.wide:has(img[src*="screen.webp"]){max-width:504px;margin-inline:auto}
+#content.tech figure.photo.wide:has(img[src*="screen.webp"]) img{width:100%;height:auto}
+
+/* A narrower comic strip is easier to read while scrolling. */
+.agri-detail .scene,.agri-detail .scene:nth-of-type(even){width:min(100%,660px)}
+
+/* Apply the same recommendation cards to the separately authored farm page. */
+main .related{max-width:1120px;margin:64px auto;padding:30px 28px;background:#f7faf5;border-top:1px solid #b5d3bd}
+main .related h2{margin:0;font-family:'Paperlogy',sans-serif;font-size:23px;color:#153c2b}
+main .related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+main .related-grid>a{display:block;min-width:0;padding:0 0 14px;background:white;border:0;text-decoration:none;color:#18291f}
+main .related-grid img{display:block;width:100%;height:180px;aspect-ratio:16/9;object-fit:cover;margin:0 0 10px;border-radius:9px 9px 0 0}
+main .related-grid span,main .related-grid h3{display:block;margin-inline:12px}
+main .related-grid span{font-size:12px;line-height:1.5;color:#317851;font-weight:700}
+main .related-grid h3{margin-top:5px;font-size:17px;line-height:1.45;font-weight:800}
+@media(max-width:760px){#content.table-story .hero-art{width:min(78vw,320px);height:auto!important;aspect-ratio:394/484}.story-hero--isak .story-hero-art{width:min(78vw,325px);height:auto}.agri-detail .scene,.agri-detail .scene:nth-of-type(even){width:min(100%,560px)}main .related-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){main .related{padding:24px 16px}main .related-grid{grid-template-columns:1fr}main .related-grid img{height:auto;aspect-ratio:16/9}}
