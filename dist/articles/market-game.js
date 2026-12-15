@@ -13,14 +13,14 @@ const marketItems = [{"id": 0, "title": "굳지 않는 떡 기술", "short": "�
     try { localStorage.setItem(key, JSON.stringify([...found])); } catch {}
   }
   function position() {
-    const bx = Math.max(0,(width*zoom-scene.clientWidth)/2+15), by = Math.max(0,(width*1540/1089*zoom-scene.clientHeight)/2+15);
+    const bx = Math.max(0,(width*zoom-scene.clientWidth)/2+15), by = Math.max(0,(width*1470/1070*zoom-scene.clientHeight)/2+15);
     px = Math.max(-bx,Math.min(bx,px)); py = Math.max(-by,Math.min(by,py));
     paper.style.width = Math.round(width * zoom) + 'px';
     paper.style.transform = `translate(calc(-50% + ${Math.round(px)}px),calc(-50% + ${Math.round(py)}px))`;
     $('zoom-value').textContent = Math.round(zoom*100)+'%';
     $('zoom-out').disabled = zoom <= 1; $('zoom-in').disabled = zoom >= 4;
   }
-  function fit() { width = Math.max(10,Math.min(scene.clientWidth-24,(scene.clientHeight-24)*1089/1540)); paper.style.width=width+'px'; position(); }
+  function fit() { width = Math.max(10,Math.min(scene.clientWidth-24,(scene.clientHeight-24)*1070/1470)); paper.style.width=width+'px'; position(); }
   function resize() { $('market-game').style.setProperty('--header-height',document.querySelector('.masthead').offsetHeight+'px'); if (!$('play-screen').hidden) fit(); }
   new ResizeObserver(resize).observe(document.querySelector('.masthead'));
   new ResizeObserver(() => { if (!$('play-screen').hidden) fit(); }).observe(scene);
@@ -46,7 +46,7 @@ const marketItems = [{"id": 0, "title": "굳지 않는 떡 기술", "short": "�
   $('close-discovery').onclick=()=>dialog.close();
   $('discovery-next').onclick=()=>{ dialog.close(); if(found.size===7) $('finish').showModal(); };
   clues.forEach((e,i)=>e.onclick=()=>show(i));
-  $('hint-place').onclick=()=>{ dialog.close(); const t=marketItems[current]; zoom=2.5; px=-(t.x/100-.5)*width*zoom; py=-(t.y/100-.5)*width*1540/1089*zoom; position(); spots.forEach(e=>e.classList.remove('hinted')); spots[current].classList.add('hinted'); clearTimeout(hintTimer); hintTimer=setTimeout(()=>spots.forEach(e=>e.classList.remove('hinted')),4000); };
+  $('hint-place').onclick=()=>{ dialog.close(); const t=marketItems[current]; zoom=2.5; px=-(t.x/100-.5)*width*zoom; py=-(t.y/100-.5)*width*1470/1070*zoom; position(); spots.forEach(e=>e.classList.remove('hinted')); spots[current].classList.add('hinted'); clearTimeout(hintTimer); hintTimer=setTimeout(()=>spots.forEach(e=>e.classList.remove('hinted')),4000); };
   function changeZoom(value) { const old=zoom; zoom=Math.max(1,Math.min(4,value)); px*=zoom/old; py*=zoom/old; position(); }
   $('zoom-in').onclick=()=>changeZoom(zoom*1.4); $('zoom-out').onclick=()=>changeZoom(zoom/1.4);
   $('zoom-reset').onclick=()=>{zoom=1;px=py=0;position();};
