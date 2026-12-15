@@ -431,17 +431,17 @@ img { display: block; width: 100%; }
 .berry-preview-title strong{font:800 7.1cqw/1.12 'Paperlogy',sans-serif;letter-spacing:-.075em;white-space:nowrap}
 .berry-preview-title em{margin-top:3.8cqw;font:600 2.8cqw/1.4 'Paperlogy',sans-serif;font-style:normal;word-break:keep-all}
 /* The test preview uses the same variety cards and red grid as the test page. */
-.berry-preview-link{display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;padding:5%;border-radius:18px;background-color:#ef5865;background-image:linear-gradient(#ffffff2b 1px,transparent 1px),linear-gradient(90deg,#ffffff2b 1px,transparent 1px);background-size:6% 6%;color:#fff}
+.berry-preview-link{display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;padding:4% 5%;border-radius:18px;background-color:#ef5865;background-image:linear-gradient(#ffffff2b 1px,transparent 1px),linear-gradient(90deg,#ffffff2b 1px,transparent 1px);background-size:6% 6%;color:#fff}
 .berry-preview-link::before,.berry-preview-link::after{content:none}
 .berry-preview-eyebrow{display:flex;justify-content:space-between;gap:8px;padding-bottom:2.6%;border-bottom:1px solid #ffffffa8;color:#fff;font:700 2.6cqw/1.2 'Paperlogy',sans-serif}
 .berry-preview-eyebrow i{font-style:normal}
 .berry-preview-title{position:static;display:block;align-self:stretch;text-align:left;color:#fff}
 .berry-preview-title small{margin:0 0 2%;padding:0;background:none;color:#fff;font:700 3cqw/1.2 'Paperlogy',sans-serif}
-.berry-preview-title strong{display:block;color:#fff;font:800 8.1cqw/1.12 'Paperlogy',sans-serif;letter-spacing:-.06em;text-shadow:2px 3px 0 #742936}
+.berry-preview-title strong{display:block;color:#fff;font:800 7.6cqw/1.1 'Paperlogy',sans-serif;letter-spacing:-.06em;text-shadow:2px 3px 0 #742936}
 .berry-preview-title em{display:block;margin-top:2%;color:#fff;font:600 3cqw/1.3 'Paperlogy',sans-serif}
-.berry-preview-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2%;min-height:0;height:34%}
-.berry-preview-options>span{display:flex;flex-direction:column;align-items:center;min-width:0;padding:5% 5% 4%;background:#fff;color:#c92748;border-radius:6px;box-shadow:0 6px 12px #64221e25}
-.berry-preview-options img{display:block;width:100%;height:74%;min-height:0;object-fit:contain}
+.berry-preview-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2%;min-height:0;height:29%;margin-bottom:2%}
+.berry-preview-options>span{display:flex;flex-direction:column;align-items:center;min-width:0;padding:3% 5% 2%;background:#fff;color:#c92748;border-radius:6px;box-shadow:0 6px 12px #64221e25}
+.berry-preview-options img{display:block;width:100%;height:67%;min-height:0;object-fit:contain}
 .berry-preview-options b{font:800 2.9cqw/1.2 'Paperlogy',sans-serif}
 .section.enjoy .enjoy-banner,.section.enjoy .berry-feature{border-radius:22px;overflow:hidden}
 @media(max-width:1000px){
