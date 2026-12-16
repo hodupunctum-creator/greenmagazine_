@@ -14,18 +14,9 @@
 #content.celebrity-story .celeb-qa article{padding:27px 0;border-top:1px solid #aacbb0}
 #content.celebrity-story .celeb-qa h3{font-size:clamp(21px,2vw,26px);line-height:1.45;color:#276b46;margin:0 0 14px}
 #content.celebrity-story .celeb-qa p{margin:0;font-size:18px;line-height:1.8}
-#content.celebrity-story .celeb-source{max-width:1120px;margin:80px auto 30px;padding:0 30px}
-#content.celebrity-story .celeb-source-heading{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}
-#content.celebrity-story .celeb-source h2{font-size:clamp(26px,3vw,39px)}
-#content.celebrity-story .celeb-source-heading a{color:#276b46;font-size:14px;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
-#content.celebrity-story .celeb-source-pages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-#content.celebrity-story .celeb-source-page{width:100%;aspect-ratio:2244/3071;background-image:url('../media/celebrity-table-spread.jpg');background-size:200% 100%;background-repeat:no-repeat;border:1px solid #e4e8e0}
-#content.celebrity-story .celeb-source-page:first-child{background-position:left center}
-#content.celebrity-story .celeb-source-page:last-child{background-position:right center}
-#content.celebrity-story .celeb-source-note{margin:16px 0 0;color:#6b796e;font-size:14px;line-height:1.6}
 #content.celebrity-story .related{max-width:1120px;margin:50px auto 70px}
 #content.celebrity-story .related-grid img{aspect-ratio:16/9;object-fit:cover}
-@media(max-width:760px){#content.celebrity-story .hero-art{height:320px!important;width:min(calc(100% - 40px),480px);margin:0 auto 30px!important}#content.celebrity-story .celeb-source-pages{grid-template-columns:1fr;max-width:600px;margin-inline:auto}#content.celebrity-story .celeb-source-heading{align-items:start;flex-direction:column}}
+@media(max-width:760px){#content.celebrity-story .hero-art{height:320px!important;width:min(calc(100% - 40px),480px);margin:0 auto 30px!important}}
 @media(max-width:440px){#content.celebrity-story .hero-art{height:260px!important}#content.celebrity-story .hero h1{font-size:38px!important}}
-:root[data-theme='dark'] #content.celebrity-story .celeb-section h2,:root[data-theme='dark'] #content.celebrity-story .celeb-source h2{color:#ebf4e8}
+:root[data-theme='dark'] #content.celebrity-story .celeb-section h2{color:#ebf4e8}
 :root[data-theme='dark'] #content.celebrity-story .celeb-qa article{border-color:#5a7860}
