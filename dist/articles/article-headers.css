@@ -242,3 +242,25 @@ main .related-grid h3{margin-top:5px;font-size:17px;line-height:1.45;font-weight
 /* Make both the technology photo and its frame visibly rounded. */
 #content.tech .hero .hero-art{border:0!important;border-radius:22px!important;overflow:hidden!important;transform:none!important;box-shadow:16px 16px 0 #163b2c37!important}
 #content.tech .hero .hero-art .hero-photo{border:0!important;border-radius:22px!important}
+
+/* Keep every article's related stories at the same width and card scale. */
+main .related{box-sizing:border-box;width:min(1120px,calc(100% - 48px));max-width:1120px;margin:64px auto;padding:30px 28px;background:#f7faf5;border-top:1px solid #b5d3bd}
+main .related>.related-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+main .related>.related-head h2{margin:0;font-family:'Paperlogy',sans-serif!important;font-size:23px!important;font-weight:800!important;line-height:1.35;color:#153c2b!important}
+main .related>.related-head>a{display:inline-block;flex:none;padding:0!important;border:0!important;border-bottom:1px solid currentColor!important;background:none;color:#526d61;font:400 14px/1.5 'Paperlogy',sans-serif!important;text-decoration:none}
+main .related .related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+main .related .related-grid>a{display:block;min-width:0;padding:0 0 14px!important;border:0!important;border-radius:9px 9px 0 0;background:#fff;color:#18291f;text-decoration:none;font-family:'Paperlogy',sans-serif!important}
+main .related .related-grid img{width:100%;height:auto!important;aspect-ratio:19/10!important;object-fit:cover!important;margin:0 0 10px!important;padding:0!important;border-radius:9px 9px 0 0}
+main .related .related-grid span,main .related .related-grid h3{display:block;margin-inline:12px;font-family:'Paperlogy',sans-serif!important}
+main .related .related-grid span{font-size:12px;line-height:1.5;font-weight:700;color:#317851}
+main .related .related-grid h3{margin-top:5px;font-size:17px;line-height:1.45;font-weight:800}
+.story-main>.related{width:calc(100% + 56px);margin-inline:-28px}
+@media(max-width:760px){main .related{width:calc(100% - 32px);padding:24px 16px}main .related .related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.story-main>.related{width:calc(100% + 40px);margin-inline:-20px}}
+@media(max-width:540px){main .related .related-grid{grid-template-columns:1fr}main .related>.related-head{align-items:flex-start;flex-wrap:wrap}}
+html[data-theme='dark'] main .related{background:#1d3027;border-top-color:#4f765e}
+html[data-theme='dark'] main .related>.related-head h2,html[data-theme='dark'] main .related .related-grid h3{color:#f0f7ef!important}
+html[data-theme='dark'] main .related>.related-head>a{color:#bbdac5}
+html[data-theme='dark'] main .related .related-grid>a{background:#294137;color:#f0f7ef}
+html[data-theme='dark'] main .related .related-grid span{color:#aee0b3}
+main .related .related-grid img[src*="fact-hero"]{object-fit:contain!important;background:#f3f7ed}
+main .related .related-grid img[src*="market-illustration"]{object-fit:contain!important;background:#d9eef3}
