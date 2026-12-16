@@ -104,3 +104,6 @@
 .game-board .market-guide{grid-column:2;grid-row:1 / span 2}
 @media(max-width:760px){.game-board{row-gap:12px}.game-board .scene{grid-column:1;grid-row:1}.game-board .map-tools{grid-column:1;grid-row:2;justify-self:end}.game-board .market-guide{grid-column:1;grid-row:3;margin-top:10px}}
 
+/* Prevent the clue tray's minimum content width from stretching the mobile game. */
+@media(max-width:760px){.play-screen{width:100%;min-width:0;grid-template-columns:minmax(0,1fr)}.game-board{width:100%;min-width:0;grid-template-columns:minmax(0,1fr)}.game-board .scene,.game-board .market-guide,.game-board .map-tools,.mission-tray{min-width:0;max-width:100%}.mission-tray{overflow:hidden}}
+
