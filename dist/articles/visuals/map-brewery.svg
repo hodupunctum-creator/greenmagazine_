@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" role="img" aria-labelledby="title">
+<title id="title">밀 이삭 옆의 광주 맥주잔</title>
+<path d="M16 83c26 8 66 9 91-1" fill="none" stroke="#d87936" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+<path d="M25 79C14 62 16 42 25 26m0 13-9-11m9 19-12-7m11-8 10-11m-10 20 11-9" fill="none" stroke="#a8813c" stroke-width="3" stroke-linecap="round"/>
+<path d="M18 26c-4-3-5-7-3-10 5 1 8 5 9 10m-10 14c-6-2-8-6-7-10 6 0 10 3 12 8m14-17c1-6 5-9 9-9 0 6-3 11-9 13m2 10c2-6 6-9 10-8-1 6-5 10-11 11" fill="#efbf64" stroke="#a8813c" stroke-width="1.4"/>
+<path d="M47 31h42l-3 43a9 9 0 0 1-9 8H59a9 9 0 0 1-9-8Z" fill="#f7bd4f" stroke="#ad5b29" stroke-width="3" stroke-linejoin="round"/>
+<path d="M88 38h7c11 0 14 8 11 17-3 8-9 11-18 9" fill="none" stroke="#ad5b29" stroke-width="5"/>
+<path d="M49 36h36m-30 7h27m-25 7h24" stroke="#ffdf83" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+<path d="M45 32c-5-5-3-12 3-13 2-7 11-9 17-4 5-7 15-6 18 1 9-1 15 6 12 13-2 5-7 8-12 6-4 5-11 5-15 0-5 6-13 6-17 1-4 2-8 0-9-4Z" fill="#fff8e9" stroke="#ad5b29" stroke-width="2.4"/>
+<path d="M58 40v11m15-12v8" stroke="#fff8e9" stroke-width="6" stroke-linecap="round"/>
+</svg>

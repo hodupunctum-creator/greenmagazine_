@@ -133,7 +133,6 @@ main .mast .section-chip{color:#fff}
 #content.healing .pullquote:after{right:0;transform:scaleX(-1) rotate(-15deg)}
 #content.baseball .gwangju-route{max-width:760px;margin:28px auto 34px}
 #content.baseball .gwangju-route img{display:block;width:100%;border-radius:20px}
-#content.baseball .gwangju-route figcaption{margin-top:9px;color:#4b6c52;font-size:12px;text-align:center}
 #content .related-grid img,.story-related-grid img,.agri-related-grid img{display:block;width:100%;height:180px!important;aspect-ratio:16/9!important;object-fit:cover!important;border-radius:9px}
 @media(max-width:760px){#content.beauty .hero-art{width:min(calc(100% - 20px),480px);height:auto!important;aspect-ratio:1586/1086}#content.healing .hero-art{width:min(calc(100% - 20px),470px);height:300px!important}#content.healing .pullquote:before,#content.healing .pullquote:after{width:60px;opacity:.22}}
 
@@ -212,8 +211,8 @@ main .related-grid h3{margin-top:5px;font-size:17px;line-height:1.45;font-weight
 /* Keep the approved map artwork intact; only replace its symbols. */
 #content.baseball .gwangju-map-art{position:relative;aspect-ratio:598/422;overflow:hidden;border:1px solid #f0d8c5;border-radius:18px;background:#fff;box-shadow:0 14px 28px #915c3217}
 #content.baseball .gwangju-map-art>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;border:0;box-shadow:none;border-radius:0}
-#content.baseball .map-spot{position:absolute;display:grid;place-items:center;width:6.4%;aspect-ratio:1;transform:translate(-50%,-50%);border:2px solid #ed8738;border-radius:50%;background:#fffaf3;box-shadow:0 2px 5px #9c5b2826}
-#content.baseball .map-spot svg{display:block;width:72%;height:72%}
+#content.baseball .map-spot{position:absolute;display:block;width:11%;aspect-ratio:6/5;transform:translate(-50%,-50%);filter:drop-shadow(0 2px 2px #9c5b2833)}
+#content.baseball .map-spot img{display:block;width:100%;height:100%;object-fit:contain;border:0;border-radius:0;box-shadow:none}
 #content.baseball .map-spot--beer{left:78%;top:56%}
 #content.baseball .map-spot--tteok{left:74%;top:35.5%}
 #content.baseball .map-spot--tea{left:91.5%;top:68%}

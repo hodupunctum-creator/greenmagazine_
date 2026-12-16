@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" role="img" aria-labelledby="title">
+<title id="title">찻잎을 곁들인 찻주전자와 잔</title>
+<path d="M13 82c29 9 68 9 94-1" fill="none" stroke="#d87936" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+<path d="M22 75c-2-19 0-37 8-51m-4 21c-10-5-13-12-11-19 10 2 15 8 14 17m2-8c1-10 7-15 15-16-1 10-6 16-15 17m-5 22c-10-3-15-9-15-16 11 1 16 6 17 15" fill="#a7ba7e" stroke="#577f63" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M45 42c1-12 10-19 22-19s21 7 22 19l-5 25c-2 10-8 15-17 15s-15-5-17-15Z" fill="#e0e9ce" stroke="#50735d" stroke-width="3"/>
+<path d="M48 43c10 4 28 4 38 0m-31-23h24m-12-7v7" fill="none" stroke="#50735d" stroke-width="3" stroke-linecap="round"/>
+<path d="M45 48c-10-1-15-5-18-10 0 12 6 18 20 19m40-13h4c17 0 19 18 3 20" fill="#e0e9ce" stroke="#50735d" stroke-width="3" stroke-linejoin="round"/>
+<path d="M53 61c8 5 21 5 28 0" fill="none" stroke="#8bad74" stroke-width="3" stroke-linecap="round"/>
+<path d="M79 70h27l-2 9c-1 5-5 8-11 8s-10-3-11-8Z" fill="#f8f2dc" stroke="#50735d" stroke-width="2.5"/>
+<path d="M106 73h3c7 0 6 8-3 8" fill="none" stroke="#50735d" stroke-width="2.5"/>
+</svg>
