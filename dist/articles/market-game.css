@@ -89,3 +89,8 @@
 .game-board .scene-paper{z-index:1;box-shadow:none}
 .game-board .map-tools,.game-board .game-toast{z-index:2}
 
+/* A calm backing lets the illustrated market remain the focus. */
+.game-board .scene::before{background:#f3eef8;background-image:none}
+.progress-label #restart-game{display:inline-flex;align-items:center;justify-content:center;min-height:30px;margin-top:5px;padding:4px 10px;border:1px solid #bba7cf;border-radius:999px;background:#fff;color:#5d3b7b;font-weight:800;text-decoration:none}
+.progress-label #restart-game:hover,.progress-label #restart-game:focus-visible{background:#f3eafb;border-color:#7957a2}
+

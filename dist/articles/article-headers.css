@@ -175,3 +175,33 @@ main .related-grid h3{margin-top:5px;font-size:17px;line-height:1.45;font-weight
 /* One frame around the technology interview portrait, matching the farm interview. */
 #content.tech .hero-art{background:transparent}
 #content.tech .hero-art .hero-photo{display:block;border:0!important;object-fit:cover!important;object-position:center 50%!important}
+
+/* Show the source photos no larger than their useful resolution. */
+#content.tech .feature-split.mint .photo{width:min(100%,350px);margin-inline:auto}
+#content.tech .feature-split.mint .photo img{display:block;width:100%;height:auto!important;min-height:0!important;object-fit:contain}
+#content.tech figure.photo.wide:has(img[src*="field.webp"]){max-width:860px;margin-inline:auto}
+
+/* Keep the pollination art on a clean panel and remove chart decoration. */
+#content.table-story .hero-art{background:#fff8df!important}
+#content.table-story .hero-art::before,#content.table-story .hero-art::after{content:none!important;display:none!important}
+#content.table-story .hero-art .plant-art{border:0!important;box-shadow:none!important;transform:none!important;clip-path:none!important}
+#content.table-story .metrics[data-visual]>div::after{content:none!important;display:none!important}
+#content.table-story .metrics[data-visual]>div{padding-bottom:22px}
+#content.table-story .metrics[data-visual="loss"] .crop-icon{display:block;width:58px;height:58px;margin:0 0 12px;color:#704117}
+#content.table-story .metrics[data-visual="loss"] .crop-icon svg{display:block;width:100%;height:100%}
+@media(max-width:760px){#content.tech .feature-split.mint .photo{max-width:320px}#content.tech figure.photo.wide:has(img[src*="field.webp"]){max-width:100%}}
+
+/* The Isak header uses a readable phone illustration built from page elements. */
+.story-hero--isak .story-hero-art.isak-hero-graphic{position:relative;width:min(100%,440px);height:380px;aspect-ratio:auto;background:linear-gradient(145deg,#76c4b3,#51a997);border-radius:18px;overflow:hidden}
+.isak-hero-graphic .isak-phone{position:absolute;left:31%;top:7%;width:43%;height:88%;padding:8px;background:#172923;border:4px solid #ecf4ef;border-radius:33px;transform:rotate(8deg);box-shadow:0 15px 20px #12473945}
+.isak-hero-graphic .isak-phone-screen{height:100%;padding:28px 12px 12px;background:#f8fcf8;border-radius:23px;text-align:center;color:#17392e}
+.isak-hero-graphic .isak-phone-screen::before{content:"";position:absolute;top:18px;left:44%;width:22%;height:9px;border-radius:12px;background:#172923}
+.isak-hero-graphic .isak-phone-screen strong{display:block;font-size:16px;line-height:1.2}
+.story-hero--isak .isak-hero-graphic .isak-phone-screen img{display:block;width:85px;height:85px;max-height:none;margin:25px auto 14px;object-fit:contain}
+.isak-hero-graphic .isak-phone-screen span{display:block;font-size:13px;font-weight:800;line-height:1.45}
+.isak-hero-graphic .isak-phone-screen small{display:block;margin-top:18px;padding:7px 3px;border-radius:8px;background:#e9f6ee;font-size:11px;line-height:1.4}
+.isak-hero-graphic .isak-hero-note{position:absolute;z-index:1;padding:11px 13px;border:1px solid #fff9;border-radius:13px;background:#fff7df;color:#2b3c2d;box-shadow:0 5px 12px #123d2b35;font-size:14px;font-weight:800;line-height:1.3}
+.isak-hero-graphic .isak-hero-note--one{left:4%;top:24%;transform:rotate(-7deg)}
+.isak-hero-graphic .isak-hero-note--two{right:3%;top:53%;background:#ffe6dd;transform:rotate(5deg)}
+.isak-hero-graphic .isak-hero-note--three{left:5%;bottom:8%;background:#d5f2e4;transform:rotate(4deg)}
+@media(max-width:760px){.story-hero--isak .story-hero-art.isak-hero-graphic{width:min(calc(100% - 20px),440px);height:320px}.isak-hero-graphic .isak-hero-note{font-size:12px}}
