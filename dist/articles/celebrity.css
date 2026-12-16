@@ -3,7 +3,7 @@
 #content.celebrity-story .hero-inner{min-height:460px!important}
 #content.celebrity-story .hero h1{font-size:clamp(36px,3.6vw,50px)!important}
 #content.celebrity-story .hero-art{height:auto!important;aspect-ratio:1549/933;border-radius:12px;transform:rotate(1deg)}
-#content.celebrity-story .celeb-hero-photo{width:100%;height:100%;background:#253429 url('../media/cha-young-hoon-thumbnail.png') center/cover no-repeat}
+#content.celebrity-story .celeb-hero-photo{display:block;width:100%;height:100%;object-fit:cover;background:#253429}
 #content.celebrity-story .intro strong{color:#286b48}
 #content.celebrity-story .celeb-section{max-width:840px}
 #content.celebrity-story .celeb-overline{font-size:14px!important;font-weight:800;letter-spacing:.08em;color:#34734f;margin-bottom:15px}
