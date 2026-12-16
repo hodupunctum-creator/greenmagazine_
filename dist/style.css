@@ -547,6 +547,6 @@ img { display: block; width: 100%; }
 .section.enjoy .berry-feature a.berry-phone-link{position:relative;display:block;box-sizing:border-box;width:min(100%,280px);height:330px;aspect-ratio:auto;padding:0;border:10px solid #28272c;border-bottom:0;border-radius:42px 42px 0 0;overflow:hidden;background:#f8abb6;box-shadow:0 0 0 2px #77747a,12px 12px 22px #573d4530;justify-self:center;align-self:end;isolation:isolate}
 .section.enjoy .berry-feature a.berry-phone-link::before{content:none}
 .section.enjoy .berry-feature a.berry-phone-link::after{content:'';position:absolute;z-index:2;top:0;left:50%;width:38%;height:19px;transform:translateX(-50%);border-radius:0 0 14px 14px;background:#17171b}
-.section.enjoy .berry-feature a.berry-phone-link .berry-cardnews-image{position:absolute;inset:0;display:block;width:100%;height:auto;max-width:none;object-fit:contain;object-position:center top;transform:none;border-radius:30px 30px 0 0}
+.section.enjoy .berry-feature a.berry-phone-link .berry-cardnews-image{position:absolute;top:7px;left:-9px;display:block;width:calc(100% + 18px);height:auto;max-width:none;object-fit:contain;object-position:center top;transform:none;border-radius:30px 30px 0 0}
 .section.enjoy .berry-feature-copy{align-self:center;padding-bottom:30px}
 @media(max-width:640px){.section.enjoy .berry-feature{grid-template-columns:1fr;gap:20px;min-height:0;padding:24px 20px 0}.section.enjoy .berry-feature a.berry-phone-link{order:1;height:290px;width:min(100%,250px)}.section.enjoy .berry-feature-copy{order:0;padding-bottom:0}}
