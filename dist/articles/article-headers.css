@@ -165,10 +165,6 @@ main .related-grid h3{margin-top:5px;font-size:17px;line-height:1.45;font-weight
 .story-hero--isak .story-hero-art img{object-fit:cover}
 @media(max-width:760px){#content.table-story .hero-art{width:min(calc(100% - 20px),390px);height:auto!important;aspect-ratio:1}.story-hero--isak .story-hero-art{width:min(calc(100% - 20px),340px);height:auto;aspect-ratio:1}}
 #content.baseball .stadium-section,#content.baseball .trip{position:relative}
-#content.baseball .stadium-section::before,#content.baseball .trip::before{content:'';position:absolute;background-position:center;background-repeat:no-repeat;background-size:contain;pointer-events:none;z-index:1}
-#content.baseball .stadium-section::before{right:5%;top:12px;width:clamp(110px,13vw,170px);height:170px;background-image:url('visuals/baseball-runner-cutout.png')}
-#content.baseball .trip::before{right:3%;top:18px;width:clamp(140px,17vw,210px);height:120px;background-image:url('visuals/baseball-fielder-cutout.png')}
-@media(max-width:760px){#content.baseball .stadium-section::before,#content.baseball .trip::before{display:none}}
 @media(max-width:540px){main .related{padding:24px 16px}main .related-grid{grid-template-columns:1fr}main .related-grid img{height:auto;aspect-ratio:16/9}}
 
 /* One frame around the technology interview portrait, matching the farm interview. */
@@ -189,16 +185,12 @@ main .related-grid h3{margin-top:5px;font-size:17px;line-height:1.45;font-weight
 #content.table-story .metrics[data-visual="loss"] .crop-icon{display:block;width:58px;height:58px;margin:0 0 12px;color:#704117}
 #content.table-story .metrics[data-visual="loss"] .crop-icon svg{display:block;width:100%;height:100%}
 
-/* Add baseball motion across the food and local tour chapters. */
-#content.baseball .stadium-section::before{right:2%;top:10px;width:clamp(170px,19vw,245px);height:180px}
-#content.baseball .stadium-section::after,#content.baseball .trip::after{content:"";position:absolute;z-index:0;pointer-events:none;background-repeat:no-repeat;background-position:center;background-size:contain}
-#content.baseball .stadium-section::after{right:1%;top:56%;width:clamp(145px,18vw,225px);height:150px;background-image:url('visuals/baseball-fielder-cutout.png')}
-#content.baseball .trip::before{right:2%;top:8px;width:clamp(160px,20vw,255px);height:160px}
-#content.baseball .trip::after{left:0;bottom:25px;width:clamp(125px,15vw,195px);height:145px;background-image:url('visuals/baseball-runner-cutout.png');opacity:.9}
-#content.baseball .stadium-section>h2,#content.baseball .trip>h2,#content.baseball .trip>.trip-lead{position:relative;z-index:2}
+/* Baseball artwork has its own space between chapters, away from article text. */
+#content.baseball .baseball-doodle-band{display:flex;justify-content:center;align-items:center;width:min(calc(100% - 48px),1000px);margin:18px auto 30px;padding:14px 0}
+#content.baseball .baseball-doodle-band img{display:block;width:min(100%,440px);height:auto}
 #content.baseball .gwangju-route{max-width:620px}
 #content.baseball .gwangju-route img{border:1px solid #f2d6bf;box-shadow:0 14px 28px #915c3217}
-@media(max-width:760px){#content.baseball .stadium-section::before,#content.baseball .stadium-section::after,#content.baseball .trip::before,#content.baseball .trip::after{display:none}}
+@media(max-width:760px){#content.baseball .baseball-doodle-band{width:calc(100% - 48px);margin:12px auto 20px;padding:8px 0}#content.baseball .baseball-doodle-band img{width:min(100%,340px)}}
 
 /* Keep the small artwork centered inside the loss cards. */
 #content.table-story .metrics[data-visual="loss"]>div{text-align:center}
