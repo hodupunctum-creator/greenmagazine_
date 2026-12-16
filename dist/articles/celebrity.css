@@ -8,6 +8,8 @@
 #content.celebrity-story .celeb-section{max-width:840px}
 #content.celebrity-story .celeb-overline{font-size:14px!important;font-weight:800;letter-spacing:.08em;color:#34734f;margin-bottom:15px}
 #content.celebrity-story .celeb-section h2{margin-bottom:26px}
+#content.celebrity-story .celeb-meeting-photo{width:min(100%,960px);margin:56px auto;overflow:hidden;border-radius:14px}
+#content.celebrity-story .celeb-meeting-photo img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 75%}
 #content.celebrity-story .celeb-quote{max-width:900px}
 #content.celebrity-story .celeb-quote p{font-size:clamp(25px,2.8vw,38px);line-height:1.58}
 #content.celebrity-story .celeb-qa{display:grid;grid-template-columns:1fr;gap:0;margin-top:30px}
@@ -17,6 +19,7 @@
 #content.celebrity-story .related{max-width:1120px;margin:50px auto 70px}
 #content.celebrity-story .related-grid img{aspect-ratio:16/9;object-fit:cover}
 @media(max-width:760px){#content.celebrity-story .hero-art{height:auto!important;width:min(calc(100% - 40px),480px);margin:0 auto 30px!important}}
+@media(max-width:760px){#content.celebrity-story .celeb-meeting-photo{margin:36px auto;border-radius:10px}#content.celebrity-story .celeb-meeting-photo img{aspect-ratio:4/3;object-position:center 72%}}
 @media(max-width:440px){#content.celebrity-story .hero h1{font-size:38px!important}}
 :root[data-theme='dark'] #content.celebrity-story .celeb-section h2{color:#ebf4e8}
 :root[data-theme='dark'] #content.celebrity-story .celeb-qa article{border-color:#5a7860}
