@@ -171,3 +171,7 @@ main .related-grid h3{margin-top:5px;font-size:17px;line-height:1.45;font-weight
 #content.baseball .trip::before{right:3%;top:18px;width:clamp(140px,17vw,210px);height:120px;background-image:url('visuals/baseball-fielder-cutout.png')}
 @media(max-width:760px){#content.baseball .stadium-section::before,#content.baseball .trip::before{display:none}}
 @media(max-width:540px){main .related{padding:24px 16px}main .related-grid{grid-template-columns:1fr}main .related-grid img{height:auto;aspect-ratio:16/9}}
+
+/* One frame around the technology interview portrait, matching the farm interview. */
+#content.tech .hero-art{background:transparent}
+#content.tech .hero-art .hero-photo{display:block;border:0!important;object-fit:cover!important;object-position:center 50%!important}
