@@ -535,3 +535,9 @@ img { display: block; width: 100%; }
 .section.feel .agri-copy{min-width:0}
 @media(max-width:760px){.section.feel .agri-feature{grid-template-columns:minmax(160px,34%) minmax(0,1fr);gap:20px}.section.feel .agri-poster{width:min(100%,220px)}}
 @media(max-width:460px){.section.feel .agri-feature{grid-template-columns:minmax(105px,34%) minmax(0,1fr);gap:12px}.section.feel .agri-poster{width:100%}}
+
+/* Bring the strawberry feature card closer to the thumbnail's scale. */
+.section.enjoy .enjoy-banner{max-width:1020px;margin-left:auto;margin-right:auto}
+.section.enjoy .berry-feature{min-height:340px;padding:clamp(22px,3vw,34px) clamp(26px,4vw,44px);grid-template-columns:minmax(230px,.82fr) minmax(0,1.18fr);gap:clamp(20px,3vw,38px)}
+.section.enjoy .berry-feature .berry-preview-link{width:min(100%,235px)}
+@media(max-width:640px){.section.enjoy .berry-feature{grid-template-columns:1fr;gap:20px;min-height:0;padding:26px 20px}.section.enjoy .berry-feature .berry-preview-link{width:min(100%,235px)}}
