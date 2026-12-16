@@ -5,7 +5,7 @@
 
   const icons = {
     text: '<text x="2" y="17" font-size="14" font-weight="800" fill="currentColor" stroke="none">가</text><path d="M17 7v8M13 11h8"/>',
-    theme: '<path d="M12 3a9 9 0 1 0 9 9A9 9 0 0 0 12 3Z"/><path d="M12 3v18"/>',
+    theme: '<circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor" stroke="none"/>',
     subscribe: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/>',
     issue: '<path d="M5 3.5h11l3 3V20H5z"/><path d="M16 3.5V7h3M8 11h8M8 15h8"/>',
     headphones: '<path d="M3 13v-2a9 9 0 0 1 18 0v2M3 13h3v7H5a2 2 0 0 1-2-2zm18 0h-3v7h1a2 2 0 0 0 2-2z"/>',

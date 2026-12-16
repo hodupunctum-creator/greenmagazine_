@@ -264,3 +264,5 @@ html[data-theme='dark'] main .related .related-grid>a{background:#294137;color:#
 html[data-theme='dark'] main .related .related-grid span{color:#aee0b3}
 main .related .related-grid img[src*="fact-hero"]{object-fit:contain!important;background:#f3f7ed}
 #content .related .related-grid img[src*="market-illustration"],main .related .related-grid img[src*="market-illustration"]{object-fit:cover!important;object-position:center 36%;background:transparent}
+
+main .related .related-grid img[src*="isak-phone-2027"]{object-fit:contain!important;background:#d9eee5}
