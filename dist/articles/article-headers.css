@@ -204,6 +204,24 @@ main .related-grid h3{margin-top:5px;font-size:17px;line-height:1.45;font-weight
 #content.baseball .map-spot--beer{left:64%;top:61%}
 #content.baseball .map-spot--tteok{left:74%;top:35.5%}
 #content.baseball .map-spot--tea{left:94%;top:73%}
+
+/* One landscape thumbnail size across every article recommendation. */
+#content .related-grid img,main .related-grid img,.story-related-grid img{display:block;width:100%;height:auto!important;aspect-ratio:19/10!important;object-fit:cover!important;object-position:center;padding:0!important;margin:0 0 10px!important;background:transparent;border-radius:9px 9px 0 0}
+.story-related-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.story-related-grid a{min-width:0;padding:0 0 14px}
+.story-related-grid span,.story-related-grid strong{margin-inline:12px}
+#content .related-grid img[src*="researcher.webp"],main .related-grid img[src*="researcher.webp"]{object-position:center 31%}
+#content .related-grid img[src*="beauty-food-thumb"],main .related-grid img[src*="beauty-food-thumb"]{object-fit:contain!important;background:#ffe500}
+#content .related-grid img[src*="baseball-feature"],main .related-grid img[src*="baseball-feature"]{object-fit:contain!important;background:#248e42}
+#content .related-grid img[src*="fact-hero"],main .related-grid img[src*="fact-hero"],.story-related-grid img[src*="fact-hero"]{object-fit:contain!important;background:#f3f7ed}
+#content .related-grid img[src*="market-illustration"],main .related-grid img[src*="market-illustration"],.story-related-grid img[src*="market-illustration"]{object-fit:contain!important;background:#d9eef3}
+@media(max-width:760px){.story-related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.story-related-grid{grid-template-columns:1fr}}
+
+/* Match the technology interview photo to the farmer story's rounded frame. */
+#content.tech .hero-art{width:min(100%,390px);height:auto!important;aspect-ratio:1;min-height:0;margin:0 auto!important;padding:0!important;justify-self:center;border:0!important;border-radius:18px;overflow:hidden;box-shadow:16px 16px 0 #163b2c37;transform:none!important;background:transparent}
+#content.tech .hero-art .hero-photo{display:block;width:100%;height:100%!important;object-fit:cover!important;object-position:center 55%!important}
+@media(max-width:760px){#content.tech .hero-art{width:min(calc(100% - 20px),390px);height:auto!important;margin:0 auto 16px!important}}
 @media(max-width:760px){#content.tech .feature-split.mint .photo{max-width:320px}#content.tech figure.photo.wide:has(img[src*="field.webp"]){max-width:100%}}
 
 /* The Isak header uses a readable phone illustration built from page elements. */
