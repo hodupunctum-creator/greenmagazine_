@@ -213,9 +213,9 @@ main .related-grid h3{margin-top:5px;font-size:17px;line-height:1.45;font-weight
 #content.baseball .gwangju-map-art>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;border:0;box-shadow:none;border-radius:0}
 #content.baseball .map-spot{position:absolute;display:block;width:11%;aspect-ratio:6/5;transform:translate(-50%,-50%);filter:drop-shadow(0 2px 2px #9c5b2833)}
 #content.baseball .map-spot img{display:block;width:100%;height:100%;object-fit:contain;border:0;border-radius:0;box-shadow:none}
-#content.baseball .map-spot--beer{left:78%;top:56%}
+#content.baseball .map-spot--beer{left:62%;top:60%}
 #content.baseball .map-spot--tteok{left:74%;top:35.5%}
-#content.baseball .map-spot--tea{left:91.5%;top:68%}
+#content.baseball .map-spot--tea{left:92%;top:83%}
 @media(max-width:760px){#content.tech .feature-split.mint .photo{max-width:320px}#content.tech figure.photo.wide:has(img[src*="field.webp"]){max-width:100%}}
 
 /* The Isak header uses a readable phone illustration built from page elements. */
