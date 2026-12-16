@@ -546,13 +546,13 @@ img { display: block; width: 100%; }
   .section.feel .feel-stage .card--feel-photo .card-tag{font-size:12px!important;padding:4px 9px}
 }
 
-/* Show only the photo side of the supplied Celebrity Table spread. */
-.enjoy-spread .card--enjoy-lead .image-wrap.celebrity-thumb{display:block;width:100%;height:auto;aspect-ratio:1.4!important;overflow:hidden;background:#24342d;text-decoration:none}
-.celebrity-thumb-photo{display:block;width:100%;height:100%;background:#1c2522 url("media/celebrity-table-thumbnail.png") center/cover no-repeat}
+/* Show the supplied Cha Young-hoon photo in the Celebrity Table card. */
+.enjoy-spread .card--enjoy-lead .image-wrap.celebrity-thumb{display:block;width:100%;height:auto;aspect-ratio:1.6!important;overflow:hidden;background:#24342d;text-decoration:none}
+.celebrity-thumb-photo{display:block;width:100%;height:100%;background:#1c2522 url("media/cha-young-hoon-thumbnail.png") center/cover no-repeat}
 .enjoy-spread .card--enjoy-lead .card-copy{padding:14px 18px 20px}
 .enjoy-spread .card--enjoy-lead .card-copy h3{font-size:clamp(18px,1.6vw,23px);line-height:1.4}
 .enjoy-spread .card--enjoy-lead .card-lead{margin-top:6px;font-size:14px;color:#537259}
-@media(max-width:760px){.enjoy-spread:has(.celebrity-thumb){grid-template-columns:minmax(0,1fr)}.enjoy-spread .card--enjoy-lead .image-wrap.celebrity-thumb{aspect-ratio:1.4!important}}
+@media(max-width:760px){.enjoy-spread:has(.celebrity-thumb){grid-template-columns:minmax(0,1fr)}.enjoy-spread .card--enjoy-lead .image-wrap.celebrity-thumb{aspect-ratio:1.6!important}}
 :root[data-theme='dark'] .enjoy-spread .card--enjoy-lead .card-lead{color:#d0e5cf}
 
 /* Bring the strawberry feature card closer to the thumbnail's scale. */
