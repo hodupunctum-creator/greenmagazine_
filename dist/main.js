@@ -41,7 +41,7 @@ const stories = [
   },
   {
     group: 'enjoy', navigation: 'enjoy', id: 'celebrity', href: 'articles/celebrity.html', category: '셀럽의 식탁', title: '동백꽃 필 무렵부터 모·자·무·싸까지, 스타 PD가 건네는 한 끼의 위로',
-    lead: '차영훈 감독이 그리는 사람과 식탁의 이야기', image: 'celebrity-table-spread.jpg', alt: '차영훈 감독과 드라마 작품을 담은 셀럽의 식탁 시안'
+    lead: '차영훈 감독이 그리는 사람과 식탁의 이야기', image: 'celebrity-table-thumbnail.png', alt: '차영훈 감독과 드라마 작품을 담은 사진'
   },
   {
     group: 'enjoy', navigation: 'enjoy', id: 'beauty', href: 'articles/beauty.html', category: '트렌드 × 그린', title: '바르지 말고 드세요! 먹는 뷰티가 뜬다',

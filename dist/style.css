@@ -547,12 +547,12 @@ img { display: block; width: 100%; }
 }
 
 /* Show only the photo side of the supplied Celebrity Table spread. */
-.enjoy-spread .card--enjoy-lead .image-wrap.celebrity-thumb{display:block;width:100%;height:auto;aspect-ratio:1.1!important;overflow:hidden;background:#24342d;text-decoration:none}
-.celebrity-thumb-photo{display:block;width:100%;height:100%;background:#1c2522 url("media/celebrity-table-spread.jpg") 14% 18%/300% auto no-repeat}
+.enjoy-spread .card--enjoy-lead .image-wrap.celebrity-thumb{display:block;width:100%;height:auto;aspect-ratio:1.4!important;overflow:hidden;background:#24342d;text-decoration:none}
+.celebrity-thumb-photo{display:block;width:100%;height:100%;background:#1c2522 url("media/celebrity-table-thumbnail.png") center/cover no-repeat}
 .enjoy-spread .card--enjoy-lead .card-copy{padding:14px 18px 20px}
 .enjoy-spread .card--enjoy-lead .card-copy h3{font-size:clamp(18px,1.6vw,23px);line-height:1.4}
 .enjoy-spread .card--enjoy-lead .card-lead{margin-top:6px;font-size:14px;color:#537259}
-@media(max-width:760px){.enjoy-spread:has(.celebrity-thumb){grid-template-columns:minmax(0,1fr)}.enjoy-spread .card--enjoy-lead .image-wrap.celebrity-thumb{aspect-ratio:1.1!important}}
+@media(max-width:760px){.enjoy-spread:has(.celebrity-thumb){grid-template-columns:minmax(0,1fr)}.enjoy-spread .card--enjoy-lead .image-wrap.celebrity-thumb{aspect-ratio:1.4!important}}
 :root[data-theme='dark'] .enjoy-spread .card--enjoy-lead .card-lead{color:#d0e5cf}
 
 /* Bring the strawberry feature card closer to the thumbnail's scale. */
