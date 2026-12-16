@@ -263,4 +263,4 @@ html[data-theme='dark'] main .related>.related-head>a{color:#bbdac5}
 html[data-theme='dark'] main .related .related-grid>a{background:#294137;color:#f0f7ef}
 html[data-theme='dark'] main .related .related-grid span{color:#aee0b3}
 main .related .related-grid img[src*="fact-hero"]{object-fit:contain!important;background:#f3f7ed}
-main .related .related-grid img[src*="market-illustration"]{object-fit:contain!important;background:#d9eef3}
+#content .related .related-grid img[src*="market-illustration"],main .related .related-grid img[src*="market-illustration"]{object-fit:cover!important;object-position:center 36%;background:transparent}

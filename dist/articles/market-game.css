@@ -94,3 +94,6 @@
 .progress-label #restart-game{display:inline-flex;align-items:center;justify-content:center;min-height:30px;margin-top:5px;padding:4px 10px;border:1px solid #bba7cf;border-radius:999px;background:#fff;color:#5d3b7b;font-weight:800;text-decoration:none}
 .progress-label #restart-game:hover,.progress-label #restart-game:focus-visible{background:#f3eafb;border-color:#7957a2}
 
+/* Let the market illustration sit directly on the game background. */
+.game-board .scene::before{display:none}
+
