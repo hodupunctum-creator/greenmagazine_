@@ -40,8 +40,8 @@ const stories = [
     body: '아프리카의 논에서 만나는 한국의 벼농사 기술을 소개합니다.'
   },
   {
-    group: 'enjoy', navigation: 'enjoy', id: 'celebrity', category: '셀럽의 식탁', title: '셀럽의 식탁',
-    lead: '콘텐츠 준비 중', body: '원고가 확정되면 이곳에서 읽을 수 있습니다.', pending: true
+    group: 'enjoy', navigation: 'enjoy', id: 'celebrity', href: 'celebrity.html', category: '셀럽의 식탁', title: '동백꽃 필 무렵부터 모·자·무·싸까지, 스타 PD가 건네는 한 끼의 위로',
+    lead: '차영훈 감독이 그리는 사람과 식탁의 이야기'
   },
   {
     group: 'enjoy', navigation: 'enjoy', id: 'beauty', href: 'beauty.html', category: '트렌드 × 그린', title: '바르지 말고 드세요! 먹는 뷰티가 뜬다',
