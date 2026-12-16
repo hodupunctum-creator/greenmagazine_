@@ -49,6 +49,57 @@
   document.body.append(dock);
   document.querySelectorAll('.top-link').forEach((link) => link.remove());
 
+  // Measure each visible text size before enlargement. Fixed CSS sizes used to
+  // make some large headings smaller when the reader setting was switched on.
+  const textButton = document.getElementById('text-toggle');
+  const originalFonts = new Map();
+  let textRefreshQueued = false;
+  const textElements = () => [...document.body.querySelectorAll('*')].filter((element) =>
+    !element.closest('svg, script, style, noscript') &&
+    (element.matches('h1,h2,h3,h4,h5,h6,p,li,a,button,label,figcaption,blockquote,small,dt,dd,th,td,summary,input,textarea') ||
+      [...element.childNodes].some((node) => node.nodeType === Node.TEXT_NODE && node.textContent.trim()))
+  );
+  function refreshTextSize() {
+    textRefreshQueued = false;
+    const enlarged = document.documentElement.dataset.text === 'large';
+    for (const [element, original] of originalFonts) {
+      if (!element.isConnected) { originalFonts.delete(element); continue; }
+      if (original.value) element.style.setProperty('font-size', original.value, original.priority);
+      else element.style.removeProperty('font-size');
+    }
+    if (enlarged) {
+      delete document.documentElement.dataset.text;
+      const sizes = textElements().map((element) => [element, parseFloat(getComputedStyle(element).fontSize)]);
+      for (const [element, base] of sizes) {
+        if (!originalFonts.has(element)) originalFonts.set(element, {
+          value: element.style.getPropertyValue('font-size'),
+          priority: element.style.getPropertyPriority('font-size')
+        });
+        if (Number.isFinite(base)) element.style.setProperty('font-size', `${Math.round(base * 1.22 * 10) / 10}px`, 'important');
+      }
+      document.documentElement.dataset.text = 'large';
+    }
+    if (textButton) {
+      const label = enlarged ? '글자 크기 원래대로' : '글자 크기 키우기';
+      textButton.setAttribute('aria-label', label);
+      textButton.setAttribute('title', label);
+      const tooltip = textButton.parentElement?.querySelector('.floating-tooltip');
+      if (tooltip && tooltip.textContent !== label) tooltip.textContent = label;
+    }
+  }
+  function queueTextRefresh() {
+    if (textRefreshQueued) return;
+    textRefreshQueued = true;
+    requestAnimationFrame(refreshTextSize);
+  }
+  if (textButton) {
+    textButton.addEventListener('click', refreshTextSize);
+    new MutationObserver((changes) => {
+      if (document.documentElement.dataset.text === 'large' && changes.some((change) => change.addedNodes.length)) queueTextRefresh();
+    }).observe(document.body, { childList: true, subtree: true });
+    refreshTextSize();
+  }
+
   tools.querySelectorAll('a').forEach((link) => link.remove());
   tools.querySelector('.audio-label')?.remove();
   const audioTool = tools.querySelector('.audio-tool');
