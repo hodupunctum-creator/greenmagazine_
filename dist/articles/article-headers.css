@@ -238,3 +238,7 @@ main .related-grid h3{margin-top:5px;font-size:17px;line-height:1.45;font-weight
 .isak-hero-graphic .isak-hero-note--two{right:3%;top:53%;background:#ffe6dd;transform:rotate(5deg)}
 .isak-hero-graphic .isak-hero-note--three{left:5%;bottom:8%;background:#d5f2e4;transform:rotate(4deg)}
 @media(max-width:760px){.story-hero--isak .story-hero-art.isak-hero-graphic{width:min(calc(100% - 20px),440px);height:320px}.isak-hero-graphic .isak-hero-note{font-size:12px}}
+
+/* Make both the technology photo and its frame visibly rounded. */
+#content.tech .hero .hero-art{border:0!important;border-radius:22px!important;overflow:hidden!important;transform:none!important;box-shadow:16px 16px 0 #163b2c37!important}
+#content.tech .hero .hero-art .hero-photo{border:0!important;border-radius:22px!important}
