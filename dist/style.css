@@ -544,7 +544,7 @@ img { display: block; width: 100%; }
 
 /* The phone itself clips the card news, keeping its border in front. */
 .section.enjoy .berry-feature{min-height:380px;align-items:center;padding-block:30px 0;overflow:hidden}
-.section.enjoy .berry-feature a.berry-phone-link{position:relative;display:block;box-sizing:border-box;width:min(100%,280px);height:330px;aspect-ratio:auto;padding:0;border:10px solid #28272c;border-bottom:0;border-radius:42px 42px 0 0;overflow:hidden;background:#f8abb6;box-shadow:0 0 0 2px #77747a,12px 12px 22px #573d4530;justify-self:center;align-self:end;isolation:isolate}
+.section.enjoy .berry-feature a.berry-phone-link{position:relative;display:block;box-sizing:border-box;width:min(100%,280px);height:330px;aspect-ratio:auto;margin:0 auto;padding:0;border:10px solid #28272c;border-bottom:0;border-radius:42px 42px 0 0;overflow:hidden;background:#f8abb6;box-shadow:none;justify-self:center;align-self:end;isolation:isolate}
 .section.enjoy .berry-feature a.berry-phone-link::before{content:none}
 .section.enjoy .berry-feature a.berry-phone-link::after{content:'';position:absolute;z-index:2;top:0;left:50%;width:38%;height:19px;transform:translateX(-50%);border-radius:0 0 14px 14px;background:#17171b}
 .section.enjoy .berry-feature a.berry-phone-link .berry-cardnews-image{position:absolute;top:7px;left:-9px;display:block;width:calc(100% + 18px);height:auto;max-width:none;object-fit:contain;object-position:center top;transform:none;clip-path:inset(5px 0 0 0);border-radius:30px 30px 0 0}
