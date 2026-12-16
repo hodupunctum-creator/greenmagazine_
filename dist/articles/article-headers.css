@@ -185,13 +185,8 @@ main .related-grid h3{margin-top:5px;font-size:17px;line-height:1.45;font-weight
 #content.table-story .metrics[data-visual="loss"] .crop-icon{display:block;width:58px;height:58px;margin:0 0 12px;color:#704117}
 #content.table-story .metrics[data-visual="loss"] .crop-icon svg{display:block;width:100%;height:100%}
 
-/* Keep the baseball illustration with chapter one, clear of the article copy. */
-#content.baseball .stadium-heading{display:flex;align-items:center;justify-content:center;gap:26px;max-width:800px;margin:0 auto 48px}
-#content.baseball .stadium-heading h2{flex:0 1 445px;margin:0;font-size:clamp(30px,3.1vw,43px);line-height:1.28;text-align:left}
-#content.baseball .stadium-heading-art{display:block;flex:0 0 min(38%,300px);width:min(38%,300px);height:auto;object-fit:contain}
 #content.baseball .gwangju-route{max-width:620px}
 #content.baseball .gwangju-route img{border:1px solid #f2d6bf;box-shadow:0 14px 28px #915c3217}
-@media(max-width:760px){#content.baseball .stadium-heading{flex-direction:column;gap:12px;margin-bottom:34px}#content.baseball .stadium-heading h2{flex:auto;text-align:center;font-size:30px}#content.baseball .stadium-heading-art{flex:auto;width:min(68vw,270px)}}
 
 /* Keep the small artwork centered inside the loss cards. */
 #content.table-story .metrics[data-visual="loss"]>div{text-align:center}
