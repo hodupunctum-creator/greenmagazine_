@@ -1,0 +1,24 @@
+#content .berry-test-embed {
+  max-width: 1240px;
+  margin: 42px auto 90px;
+  background: #fde9ed;
+  overflow: hidden;
+}
+#content .berry-test-heading {
+  padding: clamp(24px, 4vw, 50px) clamp(20px, 4vw, 52px) 0;
+}
+#content .berry-test-heading .overline { margin-bottom: 8px; color: #d31945; }
+#content .berry-test-heading h2 { color: #491724; }
+#content .berry-test-heading p:last-child { margin-top: 10px; font-size: 17px; line-height: 1.5; }
+#content #berry-test-frame {
+  display: block;
+  width: 100%;
+  height: 840px;
+  border: 0;
+  background: #fde9ed;
+}
+#content #berry-test { scroll-margin-top: 90px; }
+@media (max-width: 640px) {
+  #content .berry-test-embed { margin: 20px 0 55px; }
+  #content .berry-test-heading p:last-child { font-size: 15px; }
+}

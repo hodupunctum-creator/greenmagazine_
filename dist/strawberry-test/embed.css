@@ -1,0 +1,28 @@
+html.embedded, html.embedded body { min-height: 0; }
+html.embedded body { background: #fde9ed; background-image: none; }
+html.embedded body > a, html.embedded .top { display: none !important; }
+html.embedded #start {
+  min-height: 0;
+  width: 100%;
+  padding: clamp(28px, 4vw, 52px);
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: center;
+}
+html.embedded .col { padding-top: 0; }
+html.embedded .badge { color: #d31945; }
+html.embedded .t1 { color: #491724; -webkit-text-stroke: 0; text-shadow: none; }
+html.embedded .lead, html.embedded .desc { color: #491724; }
+html.embedded .go { background: #d31945; color: #fff; }
+html.embedded .chip { color: #76535a; }
+html.embedded #quiz { min-height: 0; padding: 35px 16px 50px; }
+html.embedded #res { padding: 30px 16px 50px; }
+html.embedded .credit { color: #76535a; }
+@media (max-width: 900px) {
+  html.embedded #start { grid-template-columns: 1fr; }
+  html.embedded .pics { margin-top: 20px; }
+}
+@media (max-width: 460px) {
+  html.embedded #start { padding: 25px 16px; }
+  html.embedded .t1 { font-size: 40px; }
+  html.embedded .p { min-height: 230px; }
+}
