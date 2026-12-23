@@ -187,7 +187,7 @@ const $=id=>document.getElementById(id);
 const show=id=>{document.querySelectorAll('.scr').forEach(s=>s.classList.toggle('on',s.id===id));scrollTo(0,0)};
 
 const POS=[[S,'6%','5%',0,-3,170],[J,'37%','13%',0,2,150],[B,'67%','5%',0,-2,160],[K,'6%',0,'5%',3,170],[G,'37%',0,'13%',-2,150],[A,'67%',0,'5%',2,160]];
-$('pics').innerHTML=POS.map(([n,t,l,r,rot,w])=>`<figure class="p" style="top:${t};${l?`left:${l}`:`right:${r}`};--r:${rot}deg;--w:${w}px"><img src="../articles/visuals/berry-${IMG[n]}.webp" alt="${n} 딸기"><figcaption><span class="tag">${n}</span><small>${V[n][0]}</small><p>${V[n][1]}</p></figcaption></figure>`).join('');
+$('pics').innerHTML=POS.map(([n,t,l,r,rot,w])=>`<figure class="p" style="top:${t};${l?`left:${l}`:`right:${r}`};--r:${rot}deg;--w:${w}px"><img src="../articles/visuals/berry-${IMG[n]}.webp" alt="${n} 딸기"><figcaption><span class="tag">${n}</span></figcaption></figure>`).join('');
 
 
 /* decorative shapes, drawn here (original, not traced) */
