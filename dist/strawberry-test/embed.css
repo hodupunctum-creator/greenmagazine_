@@ -7,7 +7,9 @@ html.embedded #start {
   padding: clamp(28px, 4vw, 52px);
   grid-template-columns: minmax(0, 1fr);
   place-items: center;
+  overflow: hidden;
 }
+html.embedded #start > .deco { display: block; }
 html.embedded .col { width: min(100%, 680px); padding-top: 0; text-align: center; }
 html.embedded .badge { color: #d31945; }
 html.embedded .t1 { color: #491724; -webkit-text-stroke: 0; text-shadow: none; }
