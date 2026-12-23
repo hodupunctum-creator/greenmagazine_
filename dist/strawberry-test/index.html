@@ -110,7 +110,7 @@ button{font-family:inherit}
 @media(max-width:820px){.sh{--s:calc(var(--sm,.6)*var(--s0))!important}.sh.dh{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
-<link rel="stylesheet" href="editorial.css?v=1"><script>if(new URLSearchParams(location.search).has("embed"))document.documentElement.classList.add("embedded")</script><link rel="stylesheet" href="embed.css?v=1"></head>
+<link rel="stylesheet" href="editorial.css?v=2"><script>if(new URLSearchParams(location.search).has("embed"))document.documentElement.classList.add("embedded")</script><link rel="stylesheet" href="embed.css?v=2"></head>
 <body>
 <a href="../index.html" style="display:block;padding:10px 4vw;background:#fde9ed;color:#2b1a1e;font:600 14px BSans,sans-serif">그린매거진 메인으로</a>
 <div class="top"><b>그린매거진</b><i></i><span>취향저격 딸기 품종 테스트</span></div>
@@ -125,7 +125,7 @@ button{font-family:inherit}
     <button type="button" class="go" id="goBtn">시작하기</button>
     <span class="chip">1분이면 끝나요!</span>
   </div>
-  <div class="pics" id="pics"></div>
+
 </section>
 
 <section class="scr" id="quiz">
@@ -182,8 +182,7 @@ const measure=()=>post('resize',{height:Math.ceil(document.body.scrollHeight+2)}
 const show=id=>{document.querySelectorAll('.scr').forEach(s=>s.classList.toggle('on',s.id===id));if(embedded){post('screen');requestAnimationFrame(measure)}else scrollTo(0,0)};
 if(embedded){new ResizeObserver(measure).observe(document.body);window.addEventListener('load',measure);window.addEventListener('resize',measure);requestAnimationFrame(measure)}
 
-const POS=[[S,'6%','5%',0,-3,170],[J,'37%','13%',0,2,150],[B,'67%','5%',0,-2,160],[K,'6%',0,'5%',3,170],[G,'37%',0,'13%',-2,150],[A,'67%',0,'5%',2,160]];
-$('pics').innerHTML=POS.map(([n,t,l,r,rot,w])=>`<figure class="p" style="top:${t};${l?`left:${l}`:`right:${r}`};--r:${rot}deg;--w:${w}px"><img src="../articles/visuals/berry-${IMG[n]}.webp" alt="${n} 딸기"><figcaption><span class="tag">${n}</span><small>${V[n][0]}</small><p>${V[n][1]}</p></figcaption></figure>`).join('');
+
 
 
 /* decorative shapes, drawn here (original, not traced) */

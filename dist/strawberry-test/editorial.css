@@ -13,3 +13,9 @@ body>a{background:transparent!important;color:#fff!important}.top{position:relat
 .rw{gap:30px}.card,.map{border-radius:0;box-shadow:5px 6px 0 #a42b3420}.map{position:relative}.credit{color:white}.vl div{border-radius:0}.rn{color:#d31945}.tip{background:#ffe5e4}.btn{border-radius:30px}.ban img{max-height:290px;object-fit:cover}.map p{margin-bottom:15px}
 @media(max-width:900px){#start{grid-template-columns:1fr;padding:32px 24px;gap:30px;max-width:680px}.col{padding:0}.t1{font-size:clamp(40px,9vw,64px)}.pics{max-width:none;margin:0;gap:28px 16px}.p{min-height:185px}.rw{grid-template-columns:1fr}}
 @media(max-width:460px){.p{display:block;padding:20px 14px;min-height:270px}.p img{height:80px;width:55px;float:left;margin-right:8px}.p figcaption p{clear:both;padding-top:10px}.tag{font-size:21px}.qw{padding:32px 20px 24px}.top{font-size:12px}.t1{-webkit-text-stroke:1.5px #38171f}}
+
+/* Keep the quiz introduction focused after removing duplicate variety cards. */
+#start{grid-template-columns:1fr;place-items:center}
+#start .col{max-width:680px;text-align:center}
+#start .go{max-width:420px;margin-inline:auto}
+.map::before{width:30%;left:35%}
