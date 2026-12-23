@@ -186,9 +186,12 @@ img { display: block; width: 100%; }
 .footer-social a { display: grid; justify-items: center; gap: .4rem; font-size: .875rem; }
 .footer-social svg { width: 2.8rem; height: 2.8rem; padding: .55rem; border: 1px solid #ffffff70; border-radius: 50%; fill: none; stroke: currentColor; stroke-width: 1.5; }
 .footer-social a:hover svg { background: #ffffff20; }
+.footer-social .blog-link img { width: 2.8rem; height: 2.8rem; padding: .3rem; border-radius: .55rem; background: #fff; object-fit: contain; }
+.footer-social .blog-link:hover img { transform: translateY(-2px); }
 .footer-bottom { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 2rem; padding-block: 2.2rem; }
-.footer-agency { font-size: 1.6rem; font-weight: 800; white-space: nowrap; }
-.footer-agency span { display: block; margin-top: .25rem; font-size: .75rem; font-weight: 400; }
+.footer-agency { display: inline-flex; align-items: center; width: max-content; max-width: 100%; }
+.footer-agency img { width: min(220px, 100%); height: auto; }
+:root[data-theme='dark'] .footer-agency { padding: .4rem .55rem; border-radius: .45rem; background: #fff; }
 .footer-address p { margin: .2rem 0; font-size: .875rem; line-height: 1.65; }
 .footer-address .copyright { margin-top: .5rem; font-size: .75rem; opacity: .7; }
 .footer-subscribe { display: flex; align-items: center; justify-content: center; gap: .6rem; padding: .8rem 1rem; border: 1px solid var(--accent); border-radius: 0; color: var(--ink); font-size: .875rem; font-weight: 700; white-space: nowrap; }
