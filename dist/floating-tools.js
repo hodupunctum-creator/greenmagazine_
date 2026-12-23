@@ -114,7 +114,8 @@
       const duration = document.createElement('span');
       duration.id = 'audio-duration';
       duration.className = 'audio-duration';
-      duration.textContent = '/ 0:00';
+      const seconds = Number(document.getElementById('issue-audio')?.dataset.duration) || 0;
+      duration.textContent = `/ ${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
       time.after(duration);
     }
   }
