@@ -204,8 +204,8 @@ function syncAudio() {
   syncMediaControl(listenToggle, document.getElementById('audio-icon'), issueAudio.paused, '2월호 소개 음성');
   audioTime.textContent = formatTime(current);
   const audioDuration = document.getElementById('audio-duration');
-  if (audioDuration) audioDuration.textContent = `/ ${ready ? formatTime(duration) : '0:00'}`;
-  listenToggle.disabled = !ready;
+  if (audioDuration) audioDuration.textContent = `/ ${formatTime(ready ? duration : Number(issueAudio.dataset.duration) || 0)}`;
+  listenToggle.disabled = false;
   audioSeek.disabled = !ready;
   if (!ready) return;
   audioSeek.max = String(duration);
@@ -226,18 +226,13 @@ issueAudio.addEventListener('error', showReadingError);
 audioSeek.addEventListener('input', () => { issueAudio.currentTime = audioSeek.valueAsNumber; });
 listenToggle.addEventListener('click', () => {
   readingStatus.hidden = true;
-  if (issueAudio.paused) issueAudio.play().catch(showReadingError);
+  if (issueAudio.paused) {
+    if (!issueAudio.src) issueAudio.src = issueAudio.dataset.src;
+    issueAudio.play().catch(showReadingError);
+  }
   else issueAudio.pause();
 });
 syncAudio();
-// Load the short introduction once so seeking works without HTTP range support.
-fetch(issueAudio.dataset.src)
-  .then((response) => {
-    if (!response.ok) throw new Error('Could not load issue audio');
-    return response.blob();
-  })
-  .then((audioFile) => { issueAudio.src = URL.createObjectURL(audioFile); })
-  .catch(showReadingError);
 
 function createStoryCard(story) {
   if (story.layout === 'feel-banner') {
