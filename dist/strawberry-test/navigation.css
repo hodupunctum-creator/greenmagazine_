@@ -1,9 +1,0 @@
-.mag-nav{position:relative;z-index:20;display:flex;align-items:center;gap:clamp(18px,3vw,42px);min-height:72px;padding:12px clamp(18px,4vw,64px);background:#fff;border-bottom:1px solid #e4ebe5;color:#204733}
-.mag-nav a{text-decoration:none;white-space:nowrap}
-.mag-nav a:hover{color:#168451}
-.mag-nav a:focus-visible{outline:3px solid #168451;outline-offset:4px}
-.mag-nav__brand{flex:none;display:block;line-height:0}
-.mag-nav__brand img{display:block;width:162px;height:auto}
-.mag-nav__links{display:flex;align-items:center;justify-content:center;gap:clamp(16px,2.5vw,34px);flex:1;font-size:15px;font-weight:750}
-.mag-nav__issue{flex:none;border:1px solid #a6bdad;padding:9px 13px;font-size:13px;font-weight:650}
-@media(max-width:800px){.mag-nav{flex-wrap:wrap;gap:8px 15px;padding:11px 16px}.mag-nav__brand img{width:137px}.mag-nav__issue{margin-left:auto;padding:6px 9px;font-size:12px}.mag-nav__links{order:3;justify-content:flex-start;width:100%;flex:none;gap:22px;overflow-x:auto;padding:7px 0 3px;font-size:13px;scrollbar-width:thin}}
