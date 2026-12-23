@@ -186,8 +186,8 @@ img { display: block; width: 100%; }
 .footer-social a { display: grid; justify-items: center; gap: .4rem; font-size: .875rem; }
 .footer-social svg { width: 2.8rem; height: 2.8rem; padding: .55rem; border: 1px solid #ffffff70; border-radius: 50%; fill: none; stroke: currentColor; stroke-width: 1.5; }
 .footer-social a:hover svg { background: #ffffff20; }
-.footer-social .blog-link img { width: 2.8rem; height: 2.8rem; padding: .3rem; border-radius: .55rem; background: #fff; object-fit: contain; }
-.footer-social .blog-link:hover img { transform: translateY(-2px); }
+.footer-social .blog-link svg { stroke-linecap: round; stroke-linejoin: round; }
+.footer-social .blog-link svg text { fill: currentColor; stroke: none; font-family: Arial, sans-serif; font-size: 7.8px; font-weight: 800; letter-spacing: -.35px; text-anchor: middle; }
 .footer-bottom { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 2rem; padding-block: 2.2rem; }
 .footer-agency { display: inline-flex; align-items: center; width: max-content; max-width: 100%; }
 .footer-agency img { width: min(220px, 100%); height: auto; }
