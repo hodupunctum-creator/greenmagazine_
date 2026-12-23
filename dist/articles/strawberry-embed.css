@@ -19,6 +19,6 @@
 }
 #content #berry-test { scroll-margin-top: 90px; }
 @media (max-width: 640px) {
-  #content .berry-test-embed { margin: 20px 0 55px; }
+  #content .berry-test-embed { margin: 20px 0 55px; padding-right: 32px; }
   #content .berry-test-heading p:last-child { font-size: 15px; }
 }
